@@ -1,0 +1,133 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "title": "Family (Die Familie)",
+  "title_ur": "خاندان (Die Familie)",
+  "goal": "Name your family members, say how many siblings you have, and use 'mein' and 'meine' (my).",
+  "goal_ur": "اپنے خاندان کے افراد کے نام سیکھیں، بتائیں کہ آپ کے کتنے بہن بھائی ہیں اور 'mein' اور 'meine' (میرا/میری) استعمال کریں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "die Familie", "en": "the family", "ur": "خاندان، گھر والے", "example_de": "Das ist meine Familie.", "example_en": "This is my family.", "example_ur": "یہ میرا خاندان ہے۔", "image": "family.webp" },
+    { "de": "der Vater", "en": "the father", "ur": "والد، ابو", "example_de": "Mein Vater ist fünfzig Jahre alt.", "example_en": "My father is fifty years old.", "example_ur": "میرے والد کی عمر پچاس سال ہے۔" },
+    { "de": "die Mutter", "en": "the mother", "ur": "والدہ، امی", "example_de": "Meine Mutter ist vierzig Jahre alt.", "example_en": "My mother is forty years old.", "example_ur": "میری والدہ کی عمر چالیس سال ہے۔" },
+    { "de": "die Eltern", "en": "the parents (always plural)", "ur": "والدین (ہمیشہ جمع)", "example_de": "Meine Eltern sind in Lahore.", "example_en": "My parents are in Lahore.", "example_ur": "میرے والدین لاہور میں ہیں۔", "image": "parents.webp" },
+    { "de": "der Bruder", "en": "the brother", "ur": "بھائی", "example_de": "Ich habe einen Bruder.", "example_en": "I have a brother.", "example_ur": "میرا ایک بھائی ہے۔" },
+    { "de": "die Schwester", "en": "the sister", "ur": "بہن", "example_de": "Ich habe eine Schwester.", "example_en": "I have a sister.", "example_ur": "میری ایک بہن ہے۔" },
+    { "de": "die Geschwister", "en": "the siblings (brothers and sisters)", "ur": "بہن بھائی", "example_de": "Ich habe zwei Geschwister.", "example_en": "I have two siblings.", "example_ur": "میرے دو بہن بھائی ہیں۔", "image": "siblings.webp" },
+    { "de": "der Sohn", "en": "the son", "ur": "بیٹا", "example_de": "Mein Sohn ist zehn Jahre alt.", "example_en": "My son is ten years old.", "example_ur": "میرا بیٹا دس سال کا ہے۔" },
+    { "de": "die Tochter", "en": "the daughter", "ur": "بیٹی", "example_de": "Meine Tochter ist fünf Jahre alt.", "example_en": "My daughter is five years old.", "example_ur": "میری بیٹی پانچ سال کی ہے۔" },
+    { "de": "das Kind", "en": "the child", "ur": "بچہ", "example_de": "Das Kind ist sieben Jahre alt.", "example_en": "The child is seven years old.", "example_ur": "بچہ سات سال کا ہے۔", "image": "child.webp" },
+    { "de": "die Großmutter", "en": "the grandmother", "ur": "دادی یا نانی (جرمن میں دونوں کے لیے ایک ہی لفظ)", "example_de": "Meine Großmutter ist achtzig Jahre alt.", "example_en": "My grandmother is eighty years old.", "example_ur": "میری دادی/نانی اسی سال کی ہیں۔", "image": "grandparents.webp" },
+    { "de": "der Großvater", "en": "the grandfather", "ur": "دادا یا نانا (جرمن میں دونوں کے لیے ایک ہی لفظ)", "example_de": "Mein Großvater ist siebzig Jahre alt.", "example_en": "My grandfather is seventy years old.", "example_ur": "میرے دادا/نانا ستر سال کے ہیں۔" },
+    { "de": "der Mann", "en": "the man, the husband", "ur": "آدمی، شوہر", "example_de": "Das ist mein Mann.", "example_en": "This is my husband.", "example_ur": "یہ میرے شوہر ہیں۔" },
+    { "de": "die Frau", "en": "the woman, the wife (also 'Mrs.')", "ur": "عورت، بیوی (اور 'مسز' کے معنی میں بھی)", "example_de": "Das ist meine Frau.", "example_en": "This is my wife.", "example_ur": "یہ میری بیوی ہیں۔" }
+  ],
+  "grammar": [
+    {
+      "title": "mein or meine? (my)",
+      "title_ur": "mein یا meine؟ (میرا / میری)",
+      "explanation": "Every German noun has a gender: der (masculine), die (feminine) or das (neuter). That is why you should always learn a noun together with its article. The word 'my' changes with it: use 'mein' for der- and das-words, and 'meine' for die-words and for all plurals. Likewise, 'your' (informal) is 'dein' / 'deine'.",
+      "explanation_ur": "جرمن میں ہر اسم کی ایک جنس ہوتی ہے: der (مذکر)، die (مؤنث) یا das (نیوٹر)۔ اسی لیے ہر اسم کو اس کے article کے ساتھ یاد کریں۔ لفظ 'میرا/میری' بھی اسی کے مطابق بدلتا ہے: der اور das والے الفاظ کے ساتھ 'mein' اور die والے الفاظ اور تمام جمع الفاظ کے ساتھ 'meine' آتا ہے۔ اسی طرح 'تمہارا/تمہاری' کے لیے 'dein' / 'deine' ہے۔",
+      "examples": [
+        { "de": "mein Vater (der Vater)", "en": "my father", "ur": "میرے والد" },
+        { "de": "meine Mutter (die Mutter)", "en": "my mother", "ur": "میری والدہ" },
+        { "de": "mein Kind (das Kind)", "en": "my child", "ur": "میرا بچہ" },
+        { "de": "meine Eltern (plural)", "en": "my parents", "ur": "میرے والدین" }
+      ]
+    },
+    {
+      "title": "Having a brother or a sister: ein / eine / einen",
+      "title_ur": "بھائی یا بہن کا ہونا: ein / eine / einen",
+      "explanation": "To say what family you have, use 'haben' with a/an: 'ein' for das-words, 'eine' for die-words. But watch out: for der-words (masculine) it changes to 'einen' after 'haben'. So: Ich habe einen Bruder (der Bruder), Ich habe eine Schwester (die Schwester), Ich habe ein Kind (das Kind). With other verbs, the er/sie/es form usually ends in -t: Mein Bruder heißt Ali.",
+      "explanation_ur": "یہ بتانے کے لیے کہ آپ کے کون سے رشتے دار ہیں، 'haben' کے ساتھ 'ایک' استعمال کریں: das والے لفظ کے ساتھ 'ein' اور die والے لفظ کے ساتھ 'eine'۔ مگر دھیان رہے: der والے (مذکر) الفاظ کے لیے 'haben' کے بعد 'ein' کی جگہ 'einen' آتا ہے۔ یعنی: Ich habe einen Bruder (der Bruder)، Ich habe eine Schwester (die Schwester)، Ich habe ein Kind (das Kind)۔ دوسرے افعال کے ساتھ er/sie/es کی شکل عموماً -t پر ختم ہوتی ہے: Mein Bruder heißt Ali۔",
+      "examples": [
+        { "de": "Ich habe einen Bruder.", "en": "der Bruder becomes 'einen'", "ur": "der Bruder کے لیے 'einen' آتا ہے" },
+        { "de": "Ich habe eine Schwester.", "en": "die Schwester stays 'eine'", "ur": "die Schwester کے لیے 'eine' ہی رہتا ہے" },
+        { "de": "Ich habe ein Kind.", "en": "das Kind stays 'ein'", "ur": "das Kind کے لیے 'ein' ہی رہتا ہے" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Hast du Geschwister, Ayesha?", "en": "Do you have siblings, Ayesha?", "ur": "عائشہ، کیا تمہارے بہن بھائی ہیں؟" },
+    { "speaker": "Ayesha", "de": "Ja, ich habe einen Bruder und eine Schwester.", "en": "Yes, I have a brother and a sister.", "ur": "جی ہاں، میرا ایک بھائی اور ایک بہن ہے۔" },
+    { "speaker": "Max", "de": "Wie heißen sie?", "en": "What are their names?", "ur": "ان کے نام کیا ہیں؟" },
+    { "speaker": "Ayesha", "de": "Mein Bruder heißt Ali und meine Schwester heißt Sara.", "en": "My brother is called Ali and my sister is called Sara.", "ur": "میرے بھائی کا نام علی اور میری بہن کا نام سارہ ہے۔" },
+    { "speaker": "Ayesha", "de": "Und du, Max? Hast du Geschwister?", "en": "And you, Max? Do you have siblings?", "ur": "اور تم، میکس؟ کیا تمہارے بہن بھائی ہیں؟" },
+    { "speaker": "Max", "de": "Ja, ich habe eine Schwester. Sie heißt Anna.", "en": "Yes, I have a sister. Her name is Anna.", "ur": "جی ہاں، میری ایک بہن ہے۔ اس کا نام انا ہے۔" },
+    { "speaker": "Ayesha", "de": "Wie alt ist sie?", "en": "How old is she?", "ur": "اس کی عمر کتنی ہے؟" },
+    { "speaker": "Max", "de": "Sie ist sechzehn Jahre alt.", "en": "She is sixteen years old.", "ur": "اس کی عمر سولہ سال ہے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which word means 'sister'?",
+      "options": ["Bruder", "Schwester", "Tochter", "Mutter"],
+      "answer": "Schwester",
+      "explanation": "'die Schwester' means sister.",
+      "explanation_ur": "'die Schwester' کا مطلب بہن ہے۔",
+      "hint_ur": "یہ لفظ sch سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'die Eltern' mean?",
+      "options": ["the siblings", "the parents", "the grandparents", "the children"],
+      "answer": "the parents",
+      "explanation": "'die Eltern' means parents and is always plural.",
+      "explanation_ur": "'die Eltern' کا مطلب والدین ہے اور یہ ہمیشہ جمع ہوتا ہے۔",
+      "hint_ur": "ماں اور باپ دونوں کے لیے ایک لفظ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich habe ____ Bruder.'",
+      "options": ["ein", "eine", "einen", "einer"],
+      "answer": "einen",
+      "explanation": "'der Bruder' is masculine, so after 'haben' we use 'einen'.",
+      "explanation_ur": "'der Bruder' مذکر ہے، اس لیے 'haben' کے بعد 'einen' آتا ہے۔",
+      "hint_ur": "der والے الفاظ کے ساتھ ein کے آخر میں en لگتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Das ist ____ Mutter.'",
+      "options": ["mein", "meine", "meinen", "meines"],
+      "answer": "meine",
+      "explanation": "'die Mutter' is feminine, so we use 'meine'.",
+      "explanation_ur": "'die Mutter' مؤنث ہے، اس لیے 'meine' آتا ہے۔",
+      "hint_ur": "die والے الفاظ کے ساتھ آخر میں e لگتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das ist ____ Vater. (my)",
+      "answer": "mein",
+      "explanation": "'der Vater' is masculine, so we use 'mein'.",
+      "explanation_ur": "'der Vater' مذکر ہے، اس لیے 'mein' آتا ہے۔",
+      "hint_ur": "چار حروف کا لفظ، آخر میں e نہیں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich habe ____ Schwester. (a)",
+      "answer": "eine",
+      "explanation": "'die Schwester' is feminine, so we use 'eine'.",
+      "explanation_ur": "'die Schwester' مؤنث ہے، اس لیے 'eine' آتا ہے۔",
+      "hint_ur": "die والے لفظ کے لیے ein کے آخر میں e لگائیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I have two siblings.",
+      "answer": "Ich habe zwei Geschwister",
+      "acceptable": ["ich habe zwei geschwister", "Ich habe zwei Geschwister."],
+      "explanation": "Use 'haben' and the plural noun 'Geschwister' with the number 'zwei'.",
+      "explanation_ur": "'haben' کے ساتھ عدد 'zwei' اور جمع لفظ 'Geschwister' استعمال کریں۔",
+      "hint_ur": "جملہ Ich habe سے شروع ہو گا۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: My father is forty years old.",
+      "answer": "Mein Vater ist vierzig Jahre alt",
+      "acceptable": ["mein vater ist vierzig jahre alt", "Mein Vater ist vierzig Jahre alt."],
+      "explanation": "'Vater' is a der-word, so 'mein'. Age uses 'sein': ist ... Jahre alt.",
+      "explanation_ur": "'Vater' der والا لفظ ہے اس لیے 'mein' آتا ہے۔ عمر کے لیے 'sein' آتا ہے: ist ... Jahre alt۔",
+      "hint_ur": "Mein Vater سے شروع کریں اور عمر کے لیے ist استعمال کریں۔"
+    }
+  ]
+}

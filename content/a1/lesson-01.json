@@ -1,0 +1,109 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "title": "Greetings & Politeness",
+  "title_ur": "سلام دعا اور آداب",
+  "goal": "Greet people at different times of the day, say goodbye, and use basic polite words in German.",
+  "goal_ur": "دن کے مختلف اوقات میں جرمن زبان میں سلام کرنا، خدا حافظ کہنا اور بنیادی آداب کے الفاظ استعمال کرنا سیکھیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Hallo", "en": "Hello", "ur": "ہیلو", "example_de": "Hallo, Anna!", "example_en": "Hello, Anna!", "example_ur": "ہیلو، انا!", "image": "hallo.webp" },
+    { "de": "Guten Morgen", "en": "Good morning", "ur": "صبح بخیر", "example_de": "Guten Morgen, Herr Keller!", "example_en": "Good morning, Mr. Keller!", "example_ur": "صبح بخیر، مسٹر کیلر!", "image": "morgen.webp" },
+    { "de": "Guten Tag", "en": "Good day / Hello (daytime)", "ur": "دن بخیر (دن کے وقت سلام)", "example_de": "Guten Tag, Frau Weber.", "example_en": "Good day, Mrs. Weber.", "example_ur": "دن بخیر، مسز ویبر۔" },
+    { "de": "Guten Abend", "en": "Good evening", "ur": "شام بخیر", "example_de": "Guten Abend, Max!", "example_en": "Good evening, Max!", "example_ur": "شام بخیر، میکس!", "image": "abend.webp" },
+    { "de": "Gute Nacht", "en": "Good night", "ur": "شب بخیر", "example_de": "Gute Nacht, Mama.", "example_en": "Good night, Mom.", "example_ur": "شب بخیر، امی۔", "image": "nacht.webp" },
+    { "de": "Auf Wiedersehen", "en": "Goodbye (formal)", "ur": "خدا حافظ (رسمی)", "example_de": "Auf Wiedersehen, Frau Weber.", "example_en": "Goodbye, Mrs. Weber.", "example_ur": "خدا حافظ، مسز ویبر۔" },
+    { "de": "Tschüss", "en": "Bye (informal)", "ur": "الوداع (بے تکلف)", "example_de": "Tschüss, Anna!", "example_en": "Bye, Anna!", "example_ur": "الوداع، انا!" },
+    { "de": "Wie geht es Ihnen?", "en": "How are you? (formal)", "ur": "آپ کیسے ہیں؟ (رسمی)", "example_de": "Guten Tag, Herr Keller. Wie geht es Ihnen?", "example_en": "Good day, Mr. Keller. How are you?", "example_ur": "دن بخیر، مسٹر کیلر۔ آپ کیسے ہیں؟" },
+    { "de": "Wie geht's?", "en": "How are you? (informal)", "ur": "کیسے ہو؟ (بے تکلف)", "example_de": "Hallo Max, wie geht's?", "example_en": "Hello Max, how are you?", "example_ur": "ہیلو میکس، کیسے ہو؟" },
+    { "de": "Gut, danke", "en": "Fine, thanks", "ur": "ٹھیک ہوں، شکریہ", "example_de": "Mir geht es gut, danke.", "example_en": "I am fine, thanks.", "example_ur": "میں ٹھیک ہوں، شکریہ۔" },
+    { "de": "Danke", "en": "Thank you", "ur": "شکریہ", "example_de": "Danke schön!", "example_en": "Thank you very much!", "example_ur": "بہت شکریہ!", "image": "danke.webp" },
+    { "de": "Bitte", "en": "Please / You're welcome", "ur": "براہِ مہربانی / آپ کا خیر مقدم", "example_de": "Ein Wasser, bitte.", "example_en": "A water, please.", "example_ur": "ایک پانی، براہِ مہربانی۔" },
+    { "de": "Entschuldigung", "en": "Excuse me / Sorry", "ur": "معاف کیجیے گا / معذرت", "example_de": "Entschuldigung, wo ist der Bahnhof?", "example_en": "Excuse me, where is the train station?", "example_ur": "معاف کیجیے گا، ریلوے اسٹیشن کہاں ہے؟" }
+  ],
+  "grammar": [
+    {
+      "title": "du vs. Sie: informal and formal",
+      "title_ur": "du اور Sie: بے تکلف اور رسمی انداز",
+      "explanation": "German has two ways to say 'you'. Use 'du' with friends, family, children and people your age in casual situations. Use 'Sie' (always with a capital S) with strangers, older people, teachers, and in offices or shops. When unsure, choose 'Sie'. It is always safe.",
+      "explanation_ur": "جرمن زبان میں 'آپ/تم' کے لیے دو الفاظ ہیں۔ دوستوں، گھر والوں، بچوں اور ہم عمر لوگوں سے بے تکلفی میں 'du' استعمال کریں۔ اجنبیوں، بڑوں، اساتذہ اور دفتر یا دکان میں 'Sie' استعمال کریں (جس کا S ہمیشہ بڑا لکھا جاتا ہے)۔ اگر یقین نہ ہو تو 'Sie' بولیں، یہ ہمیشہ محفوظ ہے۔",
+      "examples": [
+        { "de": "Wie geht es Ihnen?", "en": "How are you? (formal, to a teacher)", "ur": "آپ کیسے ہیں؟ (رسمی، استاد سے)" },
+        { "de": "Wie geht es dir?", "en": "How are you? (informal, to a friend)", "ur": "تم کیسے ہو؟ (بے تکلف، دوست سے)" }
+      ]
+    },
+    {
+      "title": "Greetings change with the time of day",
+      "title_ur": "وقت کے ساتھ سلام بدلتا ہے",
+      "explanation": "Use 'Guten Morgen' until about 10 or 11 am, 'Guten Tag' during the day, and 'Guten Abend' from around 6 pm. 'Gute Nacht' is only said when going to bed or when saying goodbye late at night, never as a greeting. All greetings start with a capital letter because they begin with the adjective 'gut' in a fixed phrase.",
+      "explanation_ur": "'Guten Morgen' تقریباً صبح 10 یا 11 بجے تک، 'Guten Tag' دن بھر، اور 'Guten Abend' شام 6 بجے کے بعد بولا جاتا ہے۔ 'Gute Nacht' صرف سونے سے پہلے یا رات گئے رخصت ہوتے وقت کہتے ہیں، سلام کے طور پر کبھی نہیں۔",
+      "examples": [
+        { "de": "Guten Morgen! Hast du gut geschlafen?", "en": "Good morning! Did you sleep well?", "ur": "صبح بخیر! کیا تم اچھی طرح سوئے؟" },
+        { "de": "Guten Abend, Frau Weber.", "en": "Good evening, Mrs. Weber.", "ur": "شام بخیر، مسز ویبر۔" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Guten Morgen, Max!", "en": "Good morning, Max!", "ur": "صبح بخیر، میکس!" },
+    { "speaker": "Max", "de": "Guten Morgen, Anna! Wie geht's?", "en": "Good morning, Anna! How are you?", "ur": "صبح بخیر، انا! کیسے ہو؟" },
+    { "speaker": "Anna", "de": "Gut, danke. Und dir?", "en": "Fine, thanks. And you?", "ur": "ٹھیک ہوں، شکریہ۔ اور تم؟" },
+    { "speaker": "Max", "de": "Auch gut, danke. Tschüss, Anna!", "en": "Also fine, thanks. Bye, Anna!", "ur": "میں بھی ٹھیک ہوں، شکریہ۔ الوداع، انا!" },
+    { "speaker": "Frau Weber", "de": "Guten Tag, Herr Keller. Wie geht es Ihnen?", "en": "Good day, Mr. Keller. How are you?", "ur": "دن بخیر، مسٹر کیلر۔ آپ کیسے ہیں؟" },
+    { "speaker": "Herr Keller", "de": "Gut, danke. Auf Wiedersehen, Frau Weber.", "en": "Fine, thanks. Goodbye, Frau Weber.", "ur": "ٹھیک ہوں، شکریہ۔ خدا حافظ، مسز ویبر۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What do you say when you meet someone at 8 am?",
+      "options": ["Guten Abend", "Guten Morgen", "Gute Nacht", "Tschüss"],
+      "answer": "Guten Morgen",
+      "explanation": "In the morning we say 'Guten Morgen'.",
+      "explanation_ur": "صبح کے وقت ہم 'Guten Morgen' کہتے ہیں۔",
+      "hint_ur": "صبح کا وقت سوچیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is formal (for your teacher)?",
+      "options": ["Wie geht's?", "Wie geht es dir?", "Wie geht es Ihnen?", "Hallo, wie geht's?"],
+      "answer": "Wie geht es Ihnen?",
+      "explanation": "'Ihnen' belongs to the formal 'Sie'.",
+      "explanation_ur": "'Ihnen' رسمی 'Sie' کا حصہ ہے، اس لیے استاد کے لیے یہی درست ہے۔",
+      "hint_ur": "بڑے حرف والا لفظ تلاش کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Danke' mean?",
+      "options": ["Please", "Sorry", "Thank you", "Goodbye"],
+      "answer": "Thank you",
+      "explanation": "'Danke' means thank you.",
+      "explanation_ur": "'Danke' کا مطلب ہے شکریہ۔",
+      "hint_ur": "کسی کے احسان پر کیا کہتے ہیں؟"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Guten ____! (Good evening)",
+      "answer": "Abend",
+      "explanation": "Good evening is 'Guten Abend'.",
+      "explanation_ur": "شام بخیر کو جرمن میں 'Guten Abend' کہتے ہیں۔",
+      "hint_ur": "شام کو جرمن میں کیا کہتے ہیں؟ A سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wie ____ es Ihnen?",
+      "answer": "geht",
+      "explanation": "The verb 'gehen' becomes 'geht' here: 'Wie geht es Ihnen?'",
+      "explanation_ur": "یہاں فعل 'gehen' کی شکل 'geht' بن جاتی ہے: 'Wie geht es Ihnen?'",
+      "hint_ur": "فعل gehen کی شکل، g سے شروع ہوتی ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Good evening",
+      "answer": "Guten Abend",
+      "acceptable": ["guten abend", "Guten Abend!"],
+      "explanation": "'Guten Abend' is used from the early evening onward.",
+      "explanation_ur": "'Guten Abend' شام کے وقت سے استعمال ہوتا ہے۔",
+      "hint_ur": "دو لفظ ہیں: Guten اور Abend۔"
+    }
+  ]
+}

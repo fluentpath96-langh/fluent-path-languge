@@ -1,0 +1,137 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "title": "The Alphabet & Pronunciation",
+  "title_ur": "جرمن حروفِ تہجی اور تلفظ",
+  "goal": "Learn the special letters ä, ö, ü and ß, understand the key pronunciation rules, and spell your name aloud in German.",
+  "goal_ur": "خاص حروف ä, ö, ü اور ß سیکھیں، تلفظ کے بنیادی اصول سمجھیں اور اپنا نام جرمن میں ہجے کر کے بتانا سیکھیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Äpfel", "en": "apples (ä sounds like the 'e' in 'bed')", "ur": "سیب (ä کی آواز انگریزی bed کے e جیسی ہے)", "example_de": "Das sind Äpfel.", "example_en": "These are apples.", "example_ur": "یہ سیب ہیں۔", "image": "apples.webp" },
+    { "de": "Österreich", "en": "Austria (ö: round your lips and say 'e')", "ur": "آسٹریا (ö: ہونٹ گول کر کے 'اے' بولیں)", "example_de": "Ich komme aus Österreich.", "example_en": "I come from Austria.", "example_ur": "میں آسٹریا سے ہوں۔" },
+    { "de": "Übung", "en": "exercise, practice (ü: round your lips and say 'ee')", "ur": "مشق (ü: ہونٹ گول کر کے 'ای' بولیں)", "example_de": "Das ist eine Übung.", "example_en": "This is an exercise.", "example_ur": "یہ ایک مشق ہے۔" },
+    { "de": "Straße", "en": "street (ß is a sharp 'ss')", "ur": "سڑک (ß کی آواز تیز 'ss' یعنی 'س' جیسی ہے)", "example_de": "Das ist eine Straße.", "example_en": "This is a street.", "example_ur": "یہ ایک سڑک ہے۔", "image": "street.webp" },
+    { "de": "Schule", "en": "school (sch sounds like 'sh')", "ur": "اسکول (sch کی آواز 'ش' جیسی ہے)", "example_de": "Das ist eine Schule.", "example_en": "This is a school.", "example_ur": "یہ ایک اسکول ہے۔", "image": "school.webp" },
+    { "de": "ich", "en": "I (soft ch, after i and e)", "ur": "میں (ہلکا ch، i اور e کے بعد)", "example_de": "Ich heiße Max.", "example_en": "My name is Max.", "example_ur": "میرا نام میکس ہے۔" },
+    { "de": "Buch", "en": "book (hard ch, after a, o, u)", "ur": "کتاب (سخت ch، a, o, u کے بعد، اردو 'خ' جیسا)", "example_de": "Das ist ein Buch.", "example_en": "This is a book.", "example_ur": "یہ ایک کتاب ہے۔", "image": "book.webp" },
+    { "de": "Wasser", "en": "water (w sounds like English 'v')", "ur": "پانی (w کی آواز انگریزی v جیسی ہے)", "example_de": "Ein Wasser, bitte.", "example_en": "A water, please.", "example_ur": "ایک پانی، براہِ مہربانی۔", "image": "water.webp" },
+    { "de": "Zeit", "en": "time (z sounds like 'ts', ei sounds like 'eye')", "ur": "وقت (z کی آواز 'تس' اور ei کی آواز 'آئی' جیسی ہے)", "example_de": "Ich habe Zeit.", "example_en": "I have time.", "example_ur": "میرے پاس وقت ہے۔" },
+    { "de": "Jahr", "en": "year (j sounds like English 'y')", "ur": "سال (j کی آواز 'ی' جیسی ہے)", "example_de": "Ich bin zwanzig Jahre alt.", "example_en": "I am twenty years old.", "example_ur": "میری عمر بیس سال ہے۔" },
+    { "de": "Vater", "en": "father (v is usually pronounced 'f')", "ur": "والد (v عام طور پر 'ف' کی آواز دیتا ہے)", "example_de": "Das ist mein Vater.", "example_en": "This is my father.", "example_ur": "یہ میرے والد ہیں۔" },
+    { "de": "Stadt", "en": "city (st at the start of a word sounds like 'sht')", "ur": "شہر (لفظ کے شروع میں st کی آواز 'شت' ہے)", "example_de": "Lahore ist eine Stadt.", "example_en": "Lahore is a city.", "example_ur": "لاہور ایک شہر ہے۔", "image": "city.webp" },
+    { "de": "Euro", "en": "euro (eu sounds like 'oy')", "ur": "یورو (eu کی آواز 'آئے' جیسی ہے)", "example_de": "Das kostet zehn Euro.", "example_en": "That costs ten euros.", "example_ur": "اس کی قیمت دس یورو ہے۔" },
+    { "de": "Wie schreibt man das?", "en": "How do you spell / write that?", "ur": "اس کے ہجے کیسے لکھتے ہیں؟", "example_de": "Entschuldigung, wie schreibt man das?", "example_en": "Excuse me, how do you spell that?", "example_ur": "معاف کیجیے گا، اس کے ہجے کیسے ہوں گے؟" }
+  ],
+  "grammar": [
+    {
+      "title": "Umlauts ä, ö, ü and the letter ß",
+      "title_ur": "اوملاؤٹ ä, ö, ü اور حرف ß",
+      "explanation": "German uses the same 26 letters as English plus ä, ö, ü and ß. Umlauts change the sound and often the meaning of a word: 'schon' means already, but 'schön' means beautiful. The letter ß is always a sharp 'ss' sound. If you cannot type these letters, you may write ae, oe, ue and ss instead (for example Strasse), and this site accepts that.",
+      "explanation_ur": "جرمن میں وہی 26 حروف ہیں جو انگریزی میں ہیں، ساتھ میں ä, ö, ü اور ß بھی ہیں۔ اوملاؤٹ آواز اور اکثر لفظ کا مطلب بدل دیتے ہیں: 'schon' کا مطلب 'پہلے سے' ہے جبکہ 'schön' کا مطلب 'خوبصورت' ہے۔ حرف ß ہمیشہ تیز 'ss' کی آواز دیتا ہے۔ اگر آپ یہ حروف ٹائپ نہ کر سکیں تو ae, oe, ue اور ss لکھ سکتے ہیں (مثلاً Strasse)، اور یہ سائٹ اسے قبول کرتی ہے۔",
+      "examples": [
+        { "de": "schon", "en": "already", "ur": "پہلے سے" },
+        { "de": "schön", "en": "beautiful", "ur": "خوبصورت" },
+        { "de": "Straße = Strasse", "en": "ß can be written as ss", "ur": "ß کو ss کی شکل میں بھی لکھا جا سکتا ہے" }
+      ]
+    },
+    {
+      "title": "Letters that sound different from English",
+      "title_ur": "وہ حروف جن کی آواز انگریزی سے مختلف ہے",
+      "explanation": "German is spelled almost exactly as it sounds, and every letter is pronounced. Learn these key differences: sch = 'sh', z = 'ts', w = 'v', v = usually 'f', j = 'y', ei = 'eye', ie = a long 'ee' (as in Bier), eu = 'oy'. The letters 'ch' have two sounds: soft after i and e (ich), and rough, like Urdu خ, after a, o and u (Buch). At the start of a word, 'st' and 'sp' sound like 'sht' and 'shp'.",
+      "explanation_ur": "جرمن لفظ تقریباً ویسے ہی لکھا جاتا ہے جیسا بولا جاتا ہے، اور ہر حرف بولا جاتا ہے۔ یہ اہم فرق یاد رکھیں: sch = 'ش'، z = 'تس'، w = 'وی' (v)، v = عام طور پر 'ف'، j = 'ی'، ei = 'آئی'، ie = لمبی 'ای' (جیسے Bier میں)، eu = 'آئے'۔ حروف 'ch' کی دو آوازیں ہیں: i اور e کے بعد ہلکی، 'ہ' اور 'ش' کے درمیان سرسراتی آواز (ich)، اور a, o, u کے بعد اردو 'خ' جیسی سخت آواز (Buch)۔ لفظ کے شروع میں 'st' اور 'sp' کی آواز 'شت' اور 'شپ' ہوتی ہے۔",
+      "examples": [
+        { "de": "Schule", "en": "sch sounds like 'sh': SHOO-le", "ur": "sch کی آواز 'ش' جیسی ہے: شُولے" },
+        { "de": "Wasser", "en": "w sounds like English 'v': VAH-ser", "ur": "w کی آواز 'وی' (v) جیسی ہے: واسر" },
+        { "de": "Vater", "en": "v is usually 'f': FAH-ter", "ur": "v عام طور پر 'ف' کی آواز دیتا ہے: فاتر" },
+        { "de": "Jahr", "en": "j sounds like English 'y': YAHR", "ur": "j کی آواز 'ی' جیسی ہے: یار" },
+        { "de": "Zeit", "en": "z sounds like 'ts' and ei like 'eye': TSITE", "ur": "z کی آواز 'تس' اور ei کی آواز 'آئی' ہے: تسائیٹ" },
+        { "de": "Stadt", "en": "st at the start sounds like 'sht': SHTAHT", "ur": "شروع میں st کی آواز 'شت' ہے: شتات" },
+        { "de": "ich / Buch", "en": "ch is soft after i and e (ich) and rough like Urdu kh after a, o, u (Buch)", "ur": "ch، i اور e کے بعد ہلکا (ich) اور a, o, u کے بعد اردو 'خ' جیسا (Buch) ہوتا ہے" },
+        { "de": "Euro", "en": "eu sounds like 'oy': OY-ro", "ur": "eu کی آواز 'آئے' جیسی ہے: آئے-رو" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Frau Weber", "de": "Guten Tag! Wie heißen Sie?", "en": "Good day! What is your name?", "ur": "دن بخیر! آپ کا نام کیا ہے؟" },
+    { "speaker": "Ali", "de": "Guten Tag! Ich heiße Ali Khan.", "en": "Good day! My name is Ali Khan.", "ur": "دن بخیر! میرا نام علی خان ہے۔" },
+    { "speaker": "Frau Weber", "de": "Entschuldigung, wie schreibt man das?", "en": "Excuse me, how do you spell that?", "ur": "معاف کیجیے گا، اس کے ہجے کیسے لکھتے ہیں؟" },
+    { "speaker": "Ali", "de": "Ali: A, L, I. Khan: K, H, A, N.", "en": "Ali: A, L, I. Khan: K, H, A, N.", "ur": "علی: A, L, I۔ خان: K, H, A, N۔" },
+    { "speaker": "Frau Weber", "de": "Danke, Ali. Und woher kommen Sie?", "en": "Thank you, Ali. And where are you from?", "ur": "شکریہ، علی۔ اور آپ کہاں سے ہیں؟" },
+    { "speaker": "Ali", "de": "Ich komme aus Pakistan.", "en": "I come from Pakistan.", "ur": "میں پاکستان سے ہوں۔" },
+    { "speaker": "Frau Weber", "de": "Super! Freut mich.", "en": "Great! Nice to meet you.", "ur": "بہت خوب! مل کر خوشی ہوئی۔" },
+    { "speaker": "Ali", "de": "Freut mich auch!", "en": "Nice to meet you too!", "ur": "مجھے بھی مل کر خوشی ہوئی!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How is the letter 'ß' pronounced?",
+      "options": ["like 'sh'", "like a sharp 'ss'", "like 'b'", "like 'ts'"],
+      "answer": "like a sharp 'ss'",
+      "explanation": "ß is always a sharp 'ss' sound, as in Straße.",
+      "explanation_ur": "ß ہمیشہ تیز 'ss' (یعنی 'س') کی آواز دیتا ہے، جیسے Straße میں۔",
+      "hint_ur": "Straße کے درمیان والی آواز سوچیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How does 'sch' sound in the word 'Schule'?",
+      "options": ["like 's-k'", "like 'sh'", "like the rough ch in Buch", "like 'ts'"],
+      "answer": "like 'sh'",
+      "explanation": "'sch' always sounds like 'sh' in German.",
+      "explanation_ur": "جرمن میں 'sch' ہمیشہ 'ش' جیسی آواز دیتا ہے۔",
+      "hint_ur": "اردو کا حرف ش یاد کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which German letter sounds like the English 'v'?",
+      "options": ["V", "W", "F", "J"],
+      "answer": "W",
+      "explanation": "German 'w' sounds like English 'v' (Wasser = VAH-ser).",
+      "explanation_ur": "جرمن 'w' کی آواز انگریزی 'v' جیسی ہے (Wasser = واسر)۔",
+      "hint_ur": "جرمن v کی آواز تو 'ف' ہوتی ہے، تو v والی آواز کون سا حرف دیتا ہے؟"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How does the letter 'z' sound in 'Zeit'?",
+      "options": ["like 'z' in zoo", "like 'ts'", "like 's'", "like 'sh'"],
+      "answer": "like 'ts'",
+      "explanation": "German 'z' sounds like 'ts': Zeit = TSITE.",
+      "explanation_ur": "جرمن 'z' کی آواز 'تس' جیسی ہے: Zeit = تسائیٹ۔",
+      "hint_ur": "یہ آواز دو حروف کا مجموعہ ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which word has the soft 'ch' sound?",
+      "options": ["Buch", "ich", "Schule", "Zeit"],
+      "answer": "ich",
+      "explanation": "After i the 'ch' is soft: ich. After a, o, u it is rough: Buch.",
+      "explanation_ur": "i کے بعد 'ch' ہلکا ہوتا ہے: ich۔ a, o, u کے بعد سخت ہوتا ہے: Buch۔",
+      "hint_ur": "ہلکا ch وہاں آتا ہے جہاں اس سے پہلے i ہو۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wie ____ man das?",
+      "answer": "schreibt",
+      "explanation": "'Wie schreibt man das?' means 'How do you spell that?'.",
+      "explanation_ur": "'Wie schreibt man das?' کا مطلب ہے 'اس کے ہجے کیسے لکھتے ہیں؟'۔",
+      "hint_ur": "اس فعل کا مطلب لکھنا ہے اور یہ sch سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich heiße Max. M, A, ____ (the last letter)",
+      "answer": "X",
+      "explanation": "The name Max is spelled M-A-X.",
+      "explanation_ur": "نام Max کے ہجے M-A-X ہیں۔",
+      "hint_ur": "نام کے آخری حرف کے بارے میں سوچیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Write 'Straße' using 'ss' instead of 'ß'",
+      "answer": "Strasse",
+      "acceptable": ["strasse", "Straße", "straße"],
+      "explanation": "ß can be replaced by ss: Strasse.",
+      "explanation_ur": "ß کی جگہ ss لکھا جا سکتا ہے: Strasse۔",
+      "hint_ur": "ß کی جگہ دو s لکھیں۔"
+    }
+  ]
+}

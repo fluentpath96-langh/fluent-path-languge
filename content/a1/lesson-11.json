@@ -1,0 +1,133 @@
+{
+  "id": "a1-11",
+  "level": "A1",
+  "title": "Articles: der, die, das",
+  "title_ur": "حروفِ تعریف: der, die, das",
+  "goal": "Understand the three genders of German nouns, learn common objects with their articles, and use ein/eine and er/sie/es correctly.",
+  "goal_ur": "جرمن اسموں کی تین اجناس سمجھیں، روزمرہ اشیاء کو ان کے articles کے ساتھ سیکھیں اور ein/eine اور er/sie/es درست استعمال کریں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Tisch", "en": "the table", "ur": "میز", "example_de": "Das ist ein Tisch.", "example_en": "This is a table.", "example_ur": "یہ ایک میز ہے۔", "image": "table.webp" },
+    { "de": "der Stuhl", "en": "the chair", "ur": "کرسی", "example_de": "Wo ist der Stuhl?", "example_en": "Where is the chair?", "example_ur": "کرسی کہاں ہے؟" },
+    { "de": "die Lampe", "en": "the lamp", "ur": "لیمپ، چراغ", "example_de": "Das ist eine Lampe.", "example_en": "This is a lamp.", "example_ur": "یہ ایک لیمپ ہے۔", "image": "lamp.webp" },
+    { "de": "die Tür", "en": "the door", "ur": "دروازہ", "example_de": "Die Tür ist hier.", "example_en": "The door is here.", "example_ur": "دروازہ یہاں ہے۔" },
+    { "de": "die Tasche", "en": "the bag", "ur": "تھیلا، بیگ", "example_de": "Das ist meine Tasche.", "example_en": "This is my bag.", "example_ur": "یہ میرا بیگ ہے۔" },
+    { "de": "das Buch", "en": "the book", "ur": "کتاب", "example_de": "Das ist ein Buch.", "example_en": "This is a book.", "example_ur": "یہ ایک کتاب ہے۔" },
+    { "de": "das Handy", "en": "the mobile phone", "ur": "موبائل فون", "example_de": "Wo ist das Handy?", "example_en": "Where is the mobile phone?", "example_ur": "موبائل فون کہاں ہے؟", "image": "phone.webp" },
+    { "de": "das Fenster", "en": "the window", "ur": "کھڑکی", "example_de": "Das Fenster ist hier.", "example_en": "The window is here.", "example_ur": "کھڑکی یہاں ہے۔" },
+    { "de": "der Apfel", "en": "the apple", "ur": "سیب", "example_de": "Das ist ein Apfel.", "example_en": "This is an apple.", "example_ur": "یہ ایک سیب ہے۔" },
+    { "de": "das Wasser", "en": "the water", "ur": "پانی", "example_de": "Das Wasser ist hier.", "example_en": "The water is here.", "example_ur": "پانی یہاں ہے۔" },
+    { "de": "die Katze", "en": "the cat", "ur": "بلی", "example_de": "Die Katze ist hier.", "example_en": "The cat is here.", "example_ur": "بلی یہاں ہے۔", "image": "cat.webp" },
+    { "de": "der Hund", "en": "the dog", "ur": "کتا", "example_de": "Das ist ein Hund.", "example_en": "This is a dog.", "example_ur": "یہ ایک کتا ہے۔", "image": "dog.webp" },
+    { "de": "das Auto", "en": "the car", "ur": "گاڑی", "example_de": "Das ist ein Auto.", "example_en": "This is a car.", "example_ur": "یہ ایک گاڑی ہے۔" },
+    { "de": "das Haus", "en": "the house", "ur": "گھر", "example_de": "Das ist ein Haus.", "example_en": "This is a house.", "example_ur": "یہ ایک گھر ہے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Three genders: der, die, das",
+      "title_ur": "تین اجناس: der, die, das",
+      "explanation": "Every German noun has a gender: masculine (der), feminine (die) or neuter (das). The gender usually has nothing to do with meaning, so always learn a noun together with its article: 'der Tisch', not just 'Tisch'. There are a few helpful hints: words ending in -e are mostly 'die' (die Lampe, die Tasche, die Katze), words ending in -in and -ung are 'die' (die Lehrerin), and words ending in -chen are always 'das'. The plural article is always 'die'.",
+      "explanation_ur": "ہر جرمن اسم کی ایک جنس ہوتی ہے: مذکر (der)، مؤنث (die) یا نیوٹر (das)۔ یہ جنس عموماً معنی سے تعلق نہیں رکھتی، اس لیے ہر اسم کو اس کے article کے ساتھ یاد کریں: صرف 'Tisch' نہیں بلکہ 'der Tisch'۔ چند مددگار اشارے ہیں: -e پر ختم ہونے والے الفاظ زیادہ تر 'die' ہوتے ہیں (die Lampe, die Tasche, die Katze)، -in اور -ung پر ختم ہونے والے الفاظ 'die' ہوتے ہیں (die Lehrerin)، اور -chen پر ختم ہونے والے الفاظ ہمیشہ 'das' ہوتے ہیں۔ جمع کا article ہمیشہ 'die' ہوتا ہے۔",
+      "examples": [
+        { "de": "der Tisch, der Stuhl, der Hund", "en": "masculine words: der", "ur": "مذکر الفاظ: der" },
+        { "de": "die Lampe, die Tür, die Katze", "en": "feminine words: die (many end in -e)", "ur": "مؤنث الفاظ: die (کئی -e پر ختم ہوتے ہیں)" },
+        { "de": "das Buch, das Handy, das Auto", "en": "neuter words: das", "ur": "نیوٹر الفاظ: das" }
+      ]
+    },
+    {
+      "title": "The / a, and er / sie / es",
+      "title_ur": "'the' / 'a' اور er / sie / es",
+      "explanation": "Use the indefinite article (ein, eine, ein) when you introduce something new: 'Das ist ein Hund.' Use the definite article (der, die, das) when it is known: 'Der Hund ist hier.' To avoid repeating a noun, replace it with a pronoun that matches the gender: der-word becomes 'er', die-word becomes 'sie', das-word becomes 'es'. Be careful: after 'Das ist ...' the masculine form stays 'ein' (Das ist ein Apfel), but after 'haben' it becomes 'einen' (Ich habe einen Apfel).",
+      "explanation_ur": "جب کوئی نئی چیز متعارف کرائیں تو غیر معین article (ein, eine, ein) استعمال کریں: 'Das ist ein Hund.'۔ جب چیز پہلے سے معلوم ہو تو معین article (der, die, das) آتا ہے: 'Der Hund ist hier.'۔ اسم کو بار بار دہرانے کے بجائے جنس کے مطابق ضمیر لگائیں: der والا لفظ 'er'، die والا لفظ 'sie' اور das والا لفظ 'es' بن جاتا ہے۔ دھیان رہے: 'Das ist ...' کے بعد مذکر کے لیے 'ein' ہی رہتا ہے (Das ist ein Apfel)، لیکن 'haben' کے بعد 'einen' آ جاتا ہے (Ich habe einen Apfel)۔",
+      "examples": [
+        { "de": "Das ist ein Hund. Der Hund ist hier.", "en": "ein = a (new), der = the (known)", "ur": "ein = ایک (نئی چیز)، der = وہ (معلوم چیز)" },
+        { "de": "Wo ist die Lampe? – Sie ist hier.", "en": "die-word becomes sie", "ur": "die والا لفظ sie بن جاتا ہے" },
+        { "de": "Wo ist das Buch? – Es ist hier.", "en": "das-word becomes es", "ur": "das والا لفظ es بن جاتا ہے" },
+        { "de": "Wo ist der Tisch? – Er ist hier.", "en": "der-word becomes er", "ur": "der والا لفظ er بن جاتا ہے" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Frau Weber", "de": "Was ist das, Ali?", "en": "What is this, Ali?", "ur": "علی، یہ کیا ہے؟" },
+    { "speaker": "Ali", "de": "Das ist ein Buch.", "en": "This is a book.", "ur": "یہ ایک کتاب ہے۔" },
+    { "speaker": "Frau Weber", "de": "Richtig! Und das?", "en": "Correct! And this?", "ur": "درست! اور یہ؟" },
+    { "speaker": "Ali", "de": "Das ist eine Lampe.", "en": "This is a lamp.", "ur": "یہ ایک لیمپ ہے۔" },
+    { "speaker": "Frau Weber", "de": "Sehr gut! Wo ist der Stuhl?", "en": "Very good! Where is the chair?", "ur": "بہت اچھے! کرسی کہاں ہے؟" },
+    { "speaker": "Ali", "de": "Er ist hier.", "en": "It is here.", "ur": "وہ یہاں ہے۔" },
+    { "speaker": "Frau Weber", "de": "Und wo ist das Handy?", "en": "And where is the mobile phone?", "ur": "اور موبائل فون کہاں ہے؟" },
+    { "speaker": "Ali", "de": "Es ist hier, Frau Weber. Danke!", "en": "It is here, Mrs. Weber. Thank you!", "ur": "وہ یہاں ہے، مسز ویبر۔ شکریہ!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which article goes with 'Lampe'?",
+      "options": ["der", "die", "das", "den"],
+      "answer": "die",
+      "explanation": "Words ending in -e are mostly feminine: die Lampe.",
+      "explanation_ur": "-e پر ختم ہونے والے الفاظ زیادہ تر مؤنث ہوتے ہیں: die Lampe۔",
+      "hint_ur": "-e پر ختم ہونے والا لفظ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which article goes with 'Buch'?",
+      "options": ["der", "die", "das", "den"],
+      "answer": "das",
+      "explanation": "'das Buch' is neuter.",
+      "explanation_ur": "'das Buch' نیوٹر ہے۔",
+      "hint_ur": "اس لفظ کو رٹنا پڑتا ہے، یاد کریں: das Buch۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which article goes with 'Tisch'?",
+      "options": ["der", "die", "das", "den"],
+      "answer": "der",
+      "explanation": "'der Tisch' is masculine.",
+      "explanation_ur": "'der Tisch' مذکر ہے۔",
+      "hint_ur": "اس لفظ کو بھی article کے ساتھ رٹنا ہے: der Tisch۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct word: 'Das ist ____ Apfel.'",
+      "options": ["ein", "eine", "einen", "einem"],
+      "answer": "ein",
+      "explanation": "After 'Das ist' the masculine form stays 'ein'. 'einen' appears after 'haben'.",
+      "explanation_ur": "'Das ist' کے بعد مذکر کے لیے 'ein' ہی رہتا ہے۔ 'einen' صرف 'haben' کے بعد آتا ہے۔",
+      "hint_ur": "یہاں haben نہیں، 'ist' ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "____ Katze ist hier. (the)",
+      "answer": "Die",
+      "explanation": "'die Katze' is feminine.",
+      "explanation_ur": "'die Katze' مؤنث ہے۔",
+      "hint_ur": "Katze -e پر ختم ہوتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wo ist das Buch? – ____ ist hier.",
+      "answer": "Es",
+      "explanation": "A das-word is replaced by 'es'.",
+      "explanation_ur": "das والے لفظ کی جگہ 'es' آتا ہے۔",
+      "hint_ur": "das کے لیے دو حروف کی ضمیر۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: This is a table.",
+      "answer": "Das ist ein Tisch",
+      "acceptable": ["das ist ein tisch", "Das ist ein Tisch."],
+      "explanation": "'Tisch' is a der-word, and after 'Das ist' it stays 'ein'.",
+      "explanation_ur": "'Tisch' der والا لفظ ہے اور 'Das ist' کے بعد 'ein' ہی رہتا ہے۔",
+      "hint_ur": "جملہ Das ist سے شروع ہو گا۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Where is the lamp?",
+      "answer": "Wo ist die Lampe",
+      "acceptable": ["wo ist die lampe", "Wo ist die Lampe?"],
+      "explanation": "'Lampe' is a die-word: Wo ist die Lampe?",
+      "explanation_ur": "'Lampe' die والا لفظ ہے: Wo ist die Lampe؟",
+      "hint_ur": "سوالیہ لفظ Wo سے شروع کریں۔"
+    }
+  ]
+}

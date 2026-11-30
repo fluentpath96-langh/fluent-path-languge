@@ -1,0 +1,132 @@
+{
+  "id": "a1-13",
+  "level": "A1",
+  "title": "Colours (Die Farben)",
+  "title_ur": "رنگ (Die Farben)",
+  "goal": "Learn the basic colours, describe objects with 'ist' + colour, and ask 'Welche Farbe hat ...?'.",
+  "goal_ur": "بنیادی رنگ سیکھیں، 'ist' + رنگ کے ساتھ اشیاء کا حال بیان کریں اور 'Welche Farbe hat ...؟' پوچھنا سیکھیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "die Farbe", "en": "the colour", "ur": "رنگ", "example_de": "Rot ist meine Farbe.", "example_en": "Red is my colour.", "example_ur": "سرخ میرا رنگ ہے۔" },
+    { "de": "Welche Farbe hat das Auto?", "en": "What colour is the car?", "ur": "گاڑی کا رنگ کیا ہے؟", "example_de": "Welche Farbe hat das Auto? – Das Auto ist blau.", "example_en": "What colour is the car? – The car is blue.", "example_ur": "گاڑی کا رنگ کیا ہے؟ – گاڑی نیلی ہے۔" },
+    { "de": "rot", "en": "red", "ur": "سرخ", "example_de": "Der Apfel ist rot.", "example_en": "The apple is red.", "example_ur": "سیب سرخ ہے۔", "image": "red.webp" },
+    { "de": "blau", "en": "blue", "ur": "نیلا", "example_de": "Die Tasche ist blau.", "example_en": "The bag is blue.", "example_ur": "بیگ نیلا ہے۔", "image": "blue.webp" },
+    { "de": "grün", "en": "green", "ur": "سبز", "example_de": "Das Auto ist grün.", "example_en": "The car is green.", "example_ur": "گاڑی سبز ہے۔", "image": "green.webp" },
+    { "de": "gelb", "en": "yellow", "ur": "پیلا", "example_de": "Das Haus ist gelb.", "example_en": "The house is yellow.", "example_ur": "گھر پیلا ہے۔", "image": "yellow.webp" },
+    { "de": "schwarz", "en": "black", "ur": "کالا", "example_de": "Die Katze ist schwarz.", "example_en": "The cat is black.", "example_ur": "بلی کالی ہے۔", "image": "black.webp" },
+    { "de": "weiß", "en": "white", "ur": "سفید", "example_de": "Das Buch ist weiß.", "example_en": "The book is white.", "example_ur": "کتاب سفید ہے۔", "image": "white.webp" },
+    { "de": "braun", "en": "brown", "ur": "بھورا", "example_de": "Der Hund ist braun.", "example_en": "The dog is brown.", "example_ur": "کتا بھورا ہے۔", "image": "brown.webp" },
+    { "de": "grau", "en": "grey", "ur": "سرمئی", "example_de": "Das Handy ist grau.", "example_en": "The mobile phone is grey.", "example_ur": "موبائل فون سرمئی ہے۔", "image": "grey.webp" },
+    { "de": "orange", "en": "orange", "ur": "نارنجی", "example_de": "Die Lampe ist orange.", "example_en": "The lamp is orange.", "example_ur": "لیمپ نارنجی ہے۔", "image": "orange.webp" },
+    { "de": "rosa", "en": "pink", "ur": "گلابی", "example_de": "Die Tasche ist rosa.", "example_en": "The bag is pink.", "example_ur": "بیگ گلابی ہے۔", "image": "pink.webp" },
+    { "de": "lila", "en": "purple", "ur": "جامنی", "example_de": "Die Blume ist lila.", "example_en": "The flower is purple.", "example_ur": "پھول جامنی ہے۔", "image": "purple.webp" },
+    { "de": "bunt", "en": "colourful", "ur": "رنگ برنگا", "example_de": "Der Papagei ist bunt.", "example_en": "The parrot is colourful.", "example_ur": "طوطا رنگ برنگا ہے۔", "image": "colourful.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "Colours after 'sein' never change",
+      "title_ur": "'sein' کے بعد رنگ کی شکل نہیں بدلتی",
+      "explanation": "When the colour comes after 'sein', it never changes: the colour word is the same for der-, die- and das-words and for the plural. Only the verb changes (ist for one thing, sind for several). The colours rosa, lila and orange never change in any situation. Colours are written with a small letter when they describe something (Der Apfel ist rot), but with a capital letter when they are used as a noun (Rot ist meine Farbe).",
+      "explanation_ur": "جب رنگ 'sein' کے بعد آئے تو اس کی شکل کبھی نہیں بدلتی: رنگ کا لفظ der, die, das والے الفاظ اور جمع کے لیے ایک ہی رہتا ہے۔ صرف فعل بدلتا ہے (ایک چیز کے لیے ist اور کئی چیزوں کے لیے sind)۔ رنگ rosa, lila اور orange کسی بھی صورت میں نہیں بدلتے۔ جب رنگ کسی چیز کی صفت ہو تو چھوٹے حرف سے لکھا جاتا ہے (Der Apfel ist rot)، لیکن جب اسم کے طور پر آئے تو بڑے حرف سے (Rot ist meine Farbe)۔",
+      "examples": [
+        { "de": "Der Apfel ist rot.", "en": "der-word + ist + colour", "ur": "der والا لفظ + ist + رنگ" },
+        { "de": "Die Tasche ist rot.", "en": "die-word: the colour stays the same", "ur": "die والا لفظ: رنگ وہی رہتا ہے" },
+        { "de": "Die Äpfel sind rot.", "en": "plural: only the verb changes (sind)", "ur": "جمع: صرف فعل بدلتا ہے (sind)" }
+      ]
+    },
+    {
+      "title": "Asking about colours and answering",
+      "title_ur": "رنگ کے بارے میں سوال اور جواب",
+      "explanation": "To ask for a colour, German says 'Welche Farbe hat ...?' (literally: which colour has ...?), and the answer uses 'ist': 'Das Auto ist blau.' For a yes/no question, the verb comes first: 'Ist der Apfel rot?' You can answer 'Ja, er ist rot.' or 'Nein, er ist grün.' To join two colours use 'und' (and): 'Die Katze ist schwarz und weiß.'",
+      "explanation_ur": "رنگ پوچھنے کے لیے جرمن میں کہتے ہیں 'Welche Farbe hat ...؟' (لفظی: کون سا رنگ رکھتا ہے ...؟) اور جواب میں 'ist' آتا ہے: 'Das Auto ist blau.'۔ ہاں/نہیں والے سوال میں فعل پہلے آتا ہے: 'Ist der Apfel rot؟'۔ جواب میں 'Ja, er ist rot.' یا 'Nein, er ist grün.' کہہ سکتے ہیں۔ دو رنگ جوڑنے کے لیے 'und' (اور) استعمال کریں: 'Die Katze ist schwarz und weiß.'۔",
+      "examples": [
+        { "de": "Welche Farbe hat die Tasche? – Sie ist blau.", "en": "question with 'haben', answer with 'sein'", "ur": "سوال میں 'haben' اور جواب میں 'sein'" },
+        { "de": "Ist der Apfel rot? – Nein, er ist grün.", "en": "yes/no question: verb first", "ur": "ہاں/نہیں والا سوال: فعل پہلے" },
+        { "de": "Die Katze ist schwarz und weiß.", "en": "two colours joined with 'und'", "ur": "دو رنگ 'und' سے جڑے ہیں" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Max, wo ist meine Tasche?", "en": "Max, where is my bag?", "ur": "میکس، میرا بیگ کہاں ہے؟" },
+    { "speaker": "Max", "de": "Welche Farbe hat sie?", "en": "What colour is it?", "ur": "اس کا رنگ کیا ہے؟" },
+    { "speaker": "Anna", "de": "Sie ist blau und weiß.", "en": "It is blue and white.", "ur": "وہ نیلا اور سفید ہے۔" },
+    { "speaker": "Max", "de": "Die Tasche hier ist rot. Ist das deine Tasche?", "en": "The bag here is red. Is that your bag?", "ur": "یہاں والا بیگ سرخ ہے۔ کیا یہ تمہارا بیگ ہے؟" },
+    { "speaker": "Anna", "de": "Nein, meine Tasche ist blau und weiß.", "en": "No, my bag is blue and white.", "ur": "نہیں، میرا بیگ نیلا اور سفید ہے۔" },
+    { "speaker": "Max", "de": "Ah, hier ist sie!", "en": "Ah, here it is!", "ur": "اچھا، یہ رہا!" },
+    { "speaker": "Anna", "de": "Danke, Max! Und mein Handy?", "en": "Thank you, Max! And my mobile phone?", "ur": "شکریہ، میکس! اور میرا موبائل فون؟" },
+    { "speaker": "Max", "de": "Dein Handy ist schwarz. Es ist hier!", "en": "Your mobile phone is black. It is here!", "ur": "تمہارا موبائل فون کالا ہے۔ وہ یہاں ہے!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What does 'gelb' mean?",
+      "options": ["red", "blue", "yellow", "green"],
+      "answer": "yellow",
+      "explanation": "'gelb' means yellow.",
+      "explanation_ur": "'gelb' کا مطلب پیلا ہے۔",
+      "hint_ur": "سورج یا کیلے کا رنگ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'black' in German?",
+      "options": ["weiß", "schwarz", "grau", "braun"],
+      "answer": "schwarz",
+      "explanation": "'schwarz' means black.",
+      "explanation_ur": "'schwarz' کا مطلب کالا ہے۔",
+      "hint_ur": "اس لفظ میں sch آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which question asks for a colour?",
+      "options": ["Wie heißt das Auto?", "Welche Farbe hat das Auto?", "Wo ist das Auto?", "Wie alt ist das Auto?"],
+      "answer": "Welche Farbe hat das Auto?",
+      "explanation": "'Farbe' means colour.",
+      "explanation_ur": "'Farbe' کا مطلب رنگ ہے۔",
+      "hint_ur": "لفظ Farbe تلاش کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Die Tasche ist rote.", "Die Tasche ist rot.", "Die Tasche sind rot.", "Die Tasche ist roten."],
+      "answer": "Die Tasche ist rot.",
+      "explanation": "After 'sein' the colour does not change.",
+      "explanation_ur": "'sein' کے بعد رنگ کی شکل نہیں بدلتی۔",
+      "hint_ur": "رنگ کے آخر میں کچھ نہیں لگتا۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Die Katze ist ____. (black)",
+      "answer": "schwarz",
+      "explanation": "'schwarz' means black.",
+      "explanation_ur": "'schwarz' کا مطلب کالا ہے۔",
+      "hint_ur": "sch سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Die Äpfel ____ rot.",
+      "answer": "sind",
+      "explanation": "The apples (plural) need 'sind'.",
+      "explanation_ur": "جمع (سیب) کے ساتھ 'sind' آتا ہے۔",
+      "hint_ur": "جمع کے لیے sein کی شکل۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: The dog is brown.",
+      "answer": "Der Hund ist braun",
+      "acceptable": ["der hund ist braun", "Der Hund ist braun."],
+      "explanation": "'Hund' is a der-word, and the colour stays 'braun'.",
+      "explanation_ur": "'Hund' der والا لفظ ہے اور رنگ 'braun' ہی رہتا ہے۔",
+      "hint_ur": "Der Hund سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: What colour is the car?",
+      "answer": "Welche Farbe hat das Auto",
+      "acceptable": ["welche farbe hat das auto", "Welche Farbe hat das Auto?"],
+      "explanation": "German says 'Welche Farbe hat ...?'.",
+      "explanation_ur": "جرمن میں کہتے ہیں 'Welche Farbe hat ...؟'۔",
+      "hint_ur": "Welche Farbe سے شروع کریں۔"
+    }
+  ]
+}

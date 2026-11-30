@@ -1,0 +1,144 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "title": "At the Café & Numbers",
+  "goal": "Order a drink and snack politely in a German café, ask for the bill, and understand numbers 1 through 10.",
+  "estimatedMinutes": 15,
+  "image": "cafe-hero.webp",
+  "vocabulary": [
+    {
+      "de": "der Kaffee",
+      "en": "the coffee",
+      "example_de": "Ein Kaffee, bitte.",
+      "example_en": "A coffee, please.",
+      "image": "kaffee.webp"
+    },
+    {
+      "de": "der Tee",
+      "en": "the tea",
+      "example_de": "Ich trinke gern Tee mit Zitrone.",
+      "example_en": "I like drinking tea with lemon.",
+      "image": "tee.webp"
+    },
+    {
+      "de": "das Wasser",
+      "en": "the water",
+      "example_de": "Ein Glas Wasser mit Kohlensäure.",
+      "example_en": "A glass of sparkling water.",
+      "image": "wasser.webp"
+    },
+    {
+      "de": "die Rechnung",
+      "en": "the bill / check",
+      "example_de": "Die Rechnung, bitte!",
+      "example_en": "The bill, please!",
+      "image": "rechnung.webp"
+    },
+    {
+      "de": "Ich möchte...",
+      "en": "I would like...",
+      "example_de": "Ich möchte einen Cappuccino, bitte.",
+      "example_en": "I would like a cappuccino, please.",
+      "image": "moechte.webp"
+    },
+    {
+      "de": "eins, zwei, drei",
+      "en": "one, two, three",
+      "example_de": "Zwei Espresso, bitte.",
+      "example_en": "Two espressos, please.",
+      "image": "zahlen.webp"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Polite Requests with 'möchte'",
+      "explanation": "To order politely, German speakers use 'ich möchte' (I would like) followed by the noun and 'bitte' (please). It is much friendlier than 'ich will' (I want).",
+      "examples": [
+        {
+          "de": "Ich möchte einen Kaffee, bitte.",
+          "en": "I would like a coffee, please."
+        },
+        {
+          "de": "Möchten Sie auch etwas trinken?",
+          "en": "Would you also like to drink something?"
+        }
+      ]
+    },
+    {
+      "title": "The Magic Word: 'bitte' and 'danke'",
+      "explanation": "'Bitte' means both 'please' and 'you're welcome'. 'Danke' or 'Vielen Dank' means 'thank you'. Always add 'bitte' when ordering!",
+      "examples": [
+        {
+          "de": "Ein Mineralwasser, bitte.",
+          "en": "A mineral water, please."
+        },
+        {
+          "de": "Danke sehr! - Bitte sehr!",
+          "en": "Thank you very much! - You're very welcome!"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kellner",
+      "de": "Guten Tag! Was darf es sein?",
+      "en": "Good day! What can I get for you?"
+    },
+    {
+      "speaker": "Sarah",
+      "de": "Hallo! Ich möchte einen Kaffee und ein Croissant, bitte.",
+      "en": "Hello! I would like a coffee and a croissant, please."
+    },
+    {
+      "speaker": "Kellner",
+      "de": "Sehr gerne. Mit Milch und Zucker?",
+      "en": "With pleasure. With milk and sugar?"
+    },
+    {
+      "speaker": "Sarah",
+      "de": "Nur mit etwas Milch, danke.",
+      "en": "Just with some milk, thank you."
+    },
+    {
+      "speaker": "Sarah",
+      "de": "Wir möchten zahlen, bitte.",
+      "en": "We would like to pay, please."
+    },
+    {
+      "speaker": "Kellner",
+      "de": "Das macht zusammen fünf Euro.",
+      "en": "That comes to five euros together."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you politely say 'I would like a tea, please'?",
+      "options": [
+        "Ich will ein Tee sofort",
+        "Ich möchte einen Tee, bitte",
+        "Gib mir Tee",
+        "Ich habe keinen Tee"
+      ],
+      "answer": "Ich möchte einen Tee, bitte",
+      "explanation": "'Ich möchte... bitte' is the polite standard way to order food and drinks."
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Die ___, bitte! Wir möchten zahlen.",
+      "answer": "Rechnung",
+      "explanation": "'Die Rechnung' is the German word for the restaurant/café bill."
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate to German: 'A water, please.'",
+      "answer": "Ein Wasser, bitte",
+      "acceptable": [
+        "Ein Wasser, bitte.",
+        "Ein Wasser bitte",
+        "Ein wasser bitte"
+      ]
+    }
+  ]
+}

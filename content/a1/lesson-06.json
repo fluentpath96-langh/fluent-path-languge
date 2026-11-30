@@ -1,0 +1,132 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "title": "The Verbs sein and haben",
+  "title_ur": "افعال sein اور haben",
+  "goal": "Learn the personal pronouns and the two most important German verbs: sein (to be) and haben (to have).",
+  "goal_ur": "ضمائر اور جرمن کے دو سب سے اہم افعال سیکھیں: sein (ہونا) اور haben (رکھنا)۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "ich bin", "en": "I am", "ur": "میں ہوں", "example_de": "Ich bin Ali.", "example_en": "I am Ali.", "example_ur": "میں علی ہوں۔" },
+    { "de": "du bist", "en": "you are (informal)", "ur": "تم ہو", "example_de": "Du bist zwanzig Jahre alt.", "example_en": "You are twenty years old.", "example_ur": "تمہاری عمر بیس سال ہے۔" },
+    { "de": "er ist, sie ist", "en": "he is, she is", "ur": "وہ ہے (مرد)، وہ ہے (عورت)", "example_de": "Er ist Max. Sie ist Anna.", "example_en": "He is Max. She is Anna.", "example_ur": "وہ میکس ہے۔ وہ انا ہے۔" },
+    { "de": "wir sind", "en": "we are", "ur": "ہم ہیں", "example_de": "Wir sind in Berlin.", "example_en": "We are in Berlin.", "example_ur": "ہم برلن میں ہیں۔", "image": "group.webp" },
+    { "de": "ihr seid", "en": "you are (plural, informal)", "ur": "تم سب ہو", "example_de": "Ihr seid in Lahore.", "example_en": "You (all) are in Lahore.", "example_ur": "تم سب لاہور میں ہو۔" },
+    { "de": "sie sind, Sie sind", "en": "they are, you are (formal)", "ur": "وہ سب ہیں، آپ ہیں (رسمی)", "example_de": "Sie sind aus Pakistan.", "example_en": "They are from Pakistan. / You are from Pakistan.", "example_ur": "وہ سب پاکستان سے ہیں۔ / آپ پاکستان سے ہیں۔" },
+    { "de": "ich habe", "en": "I have", "ur": "میرے پاس ہے", "example_de": "Ich habe Zeit.", "example_en": "I have time.", "example_ur": "میرے پاس وقت ہے۔" },
+    { "de": "du hast", "en": "you have (informal)", "ur": "تمہارے پاس ہے", "example_de": "Du hast Hunger.", "example_en": "You are hungry.", "example_ur": "تمہیں بھوک لگی ہے۔" },
+    { "de": "er hat, sie hat", "en": "he has, she has", "ur": "اس کے پاس ہے (مرد)، اس کے پاس ہے (عورت)", "example_de": "Max hat Durst.", "example_en": "Max is thirsty.", "example_ur": "میکس کو پیاس لگی ہے۔" },
+    { "de": "wir haben", "en": "we have", "ur": "ہمارے پاس ہے", "example_de": "Wir haben Zeit.", "example_en": "We have time.", "example_ur": "ہمارے پاس وقت ہے۔" },
+    { "de": "ihr habt", "en": "you have (plural, informal)", "ur": "تم سب کے پاس ہے", "example_de": "Ihr habt Hunger.", "example_en": "You (all) are hungry.", "example_ur": "تم سب کو بھوک لگی ہے۔" },
+    { "de": "sie haben, Sie haben", "en": "they have, you have (formal)", "ur": "ان کے پاس ہے، آپ کے پاس ہے (رسمی)", "example_de": "Haben Sie Zeit, Herr Keller?", "example_en": "Do you have time, Mr. Keller?", "example_ur": "مسٹر کیلر، کیا آپ کے پاس وقت ہے؟" },
+    { "de": "Ich bin müde.", "en": "I am tired.", "ur": "میں تھکا ہوا ہوں۔", "example_de": "Ich bin müde. Gute Nacht!", "example_en": "I am tired. Good night!", "example_ur": "میں تھکا ہوا ہوں۔ شب بخیر!", "image": "tired.webp" },
+    { "de": "Ich habe Hunger.", "en": "I am hungry. (literally: I have hunger)", "ur": "مجھے بھوک لگی ہے۔ (لفظی: میرے پاس بھوک ہے)", "example_de": "Ich habe Hunger. Ein Brot, bitte.", "example_en": "I am hungry. A bread, please.", "example_ur": "مجھے بھوک لگی ہے۔ ایک روٹی، براہِ مہربانی۔", "image": "hungry.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "Pronouns and the verb sein (to be)",
+      "title_ur": "ضمائر اور فعل sein (ہونا)",
+      "explanation": "The personal pronouns are: ich (I), du (you, informal), er (he), sie (she), es (it), wir (we), ihr (you all, informal), sie (they) and Sie (you, formal, always with a capital S). The verb 'sein' is irregular, so you must learn its forms by heart: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Important: German uses 'sein' for age, so say 'Ich bin zwanzig Jahre alt' (not 'I have twenty years').",
+      "explanation_ur": "ضمائر یہ ہیں: ich (میں)، du (تم)، er (وہ، مرد)، sie (وہ، عورت)، es (یہ/وہ، بے جان)، wir (ہم)، ihr (تم سب)، sie (وہ سب) اور Sie (آپ، رسمی، جس کا S ہمیشہ بڑا ہوتا ہے)۔ فعل 'sein' بے قاعدہ ہے، اس لیے اس کی شکلیں رٹنی پڑتی ہیں: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind۔ اہم بات: جرمن میں عمر بتانے کے لیے 'sein' استعمال ہوتا ہے، یعنی 'Ich bin zwanzig Jahre alt' کہیں، 'Ich habe zwanzig Jahre' نہیں۔",
+      "examples": [
+        { "de": "ich bin – du bist – er/sie/es ist", "en": "I am – you are – he/she/it is", "ur": "میں ہوں – تم ہو – وہ ہے" },
+        { "de": "wir sind – ihr seid – sie/Sie sind", "en": "we are – you all are – they are / you (formal) are", "ur": "ہم ہیں – تم سب ہو – وہ سب ہیں / آپ ہیں" },
+        { "de": "Ich bin zwanzig Jahre alt.", "en": "Age uses sein, not haben", "ur": "عمر کے لیے sein آتا ہے، haben نہیں" }
+      ]
+    },
+    {
+      "title": "The verb haben (to have)",
+      "title_ur": "فعل haben (رکھنا)",
+      "explanation": "The verb 'haben' is also irregular in two forms: du hast (the b disappears) and er/sie/es hat. All forms: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben. German often uses 'haben' where English uses 'to be': 'Ich habe Hunger' (literally: I have hunger) means 'I am hungry', and 'Ich habe Durst' means 'I am thirsty'.",
+      "explanation_ur": "فعل 'haben' کی بھی دو شکلیں بے قاعدہ ہیں: du hast (حرف b غائب ہو جاتا ہے) اور er/sie/es hat۔ تمام شکلیں: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben۔ جرمن میں جہاں انگریزی میں 'to be' آتا ہے وہاں اکثر 'haben' آتا ہے: 'Ich habe Hunger' (لفظی: میرے پاس بھوک ہے) کا مطلب ہے 'مجھے بھوک لگی ہے'، اور 'Ich habe Durst' کا مطلب ہے 'مجھے پیاس لگی ہے'۔",
+      "examples": [
+        { "de": "ich habe – du hast – er/sie/es hat", "en": "I have – you have – he/she/it has", "ur": "میرے پاس ہے – تمہارے پاس ہے – اس کے پاس ہے" },
+        { "de": "wir haben – ihr habt – sie/Sie haben", "en": "we have – you all have – they have / you (formal) have", "ur": "ہمارے پاس ہے – تم سب کے پاس ہے – ان کے پاس ہے / آپ کے پاس ہے" },
+        { "de": "Ich habe Hunger. Ich habe Durst.", "en": "I am hungry. I am thirsty.", "ur": "مجھے بھوک لگی ہے۔ مجھے پیاس لگی ہے۔" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Hallo Max! Wie geht's?", "en": "Hello Max! How are you?", "ur": "ہیلو میکس! کیسے ہو؟" },
+    { "speaker": "Max", "de": "Ich bin müde und ich habe Hunger.", "en": "I am tired and I am hungry.", "ur": "میں تھکا ہوا ہوں اور مجھے بھوک لگی ہے۔" },
+    { "speaker": "Anna", "de": "Ich habe auch Hunger! Wir haben Zeit.", "en": "I am hungry too! We have time.", "ur": "مجھے بھی بھوک لگی ہے! ہمارے پاس وقت ہے۔" },
+    { "speaker": "Max", "de": "Super! Ali und Sara sind auch hier.", "en": "Great! Ali and Sara are here too.", "ur": "بہت خوب! علی اور سارہ بھی یہاں ہیں۔" },
+    { "speaker": "Anna", "de": "Ali, Sara, habt ihr auch Hunger?", "en": "Ali, Sara, are you hungry too?", "ur": "علی، سارہ، کیا تم دونوں کو بھی بھوک لگی ہے؟" },
+    { "speaker": "Ali", "de": "Ja, wir haben Hunger!", "en": "Yes, we are hungry!", "ur": "جی ہاں، ہمیں بھوک لگی ہے!" },
+    { "speaker": "Sara", "de": "Und wir sind müde.", "en": "And we are tired.", "ur": "اور ہم تھکے ہوئے ہیں۔" },
+    { "speaker": "Anna", "de": "Dann los!", "en": "Then let's go!", "ur": "تو چلو پھر!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'I am twenty years old' in German?",
+      "options": ["Ich habe zwanzig Jahre alt.", "Ich bin zwanzig Jahre alt.", "Ich hat zwanzig Jahre alt.", "Ich bist zwanzig Jahre alt."],
+      "answer": "Ich bin zwanzig Jahre alt.",
+      "explanation": "German uses 'sein' for age: Ich bin ... Jahre alt.",
+      "explanation_ur": "جرمن میں عمر کے لیے 'sein' استعمال ہوتا ہے: Ich bin ... Jahre alt۔",
+      "hint_ur": "عمر کے ساتھ sein آتا ہے، haben نہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Du ____ Hunger.'",
+      "options": ["bist", "hast", "habt", "hat"],
+      "answer": "hast",
+      "explanation": "With 'du' the verb haben becomes 'hast'.",
+      "explanation_ur": "'du' کے ساتھ فعل haben کی شکل 'hast' بنتی ہے۔",
+      "hint_ur": "haben میں سے b غائب ہو جاتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Wir ____ müde.'",
+      "options": ["sind", "haben", "seid", "ist"],
+      "answer": "sind",
+      "explanation": "'Müde sein' (to be tired) uses sein: wir sind.",
+      "explanation_ur": "'تھکا ہونا' کے لیے sein آتا ہے: wir sind۔",
+      "hint_ur": "wir کے ساتھ sein کی شکل 'sind' ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ihr ____ in Lahore.'",
+      "options": ["sind", "seid", "bist", "ist"],
+      "answer": "seid",
+      "explanation": "With 'ihr' (you all) the verb sein becomes 'seid'.",
+      "explanation_ur": "'ihr' (تم سب) کے ساتھ sein کی شکل 'seid' بنتی ہے۔",
+      "hint_ur": "ihr کے ساتھ آخر میں d آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Anna ____ Zeit.",
+      "answer": "hat",
+      "explanation": "With er/sie/es the verb haben becomes 'hat'.",
+      "explanation_ur": "er/sie/es کے ساتھ haben کی شکل 'hat' بنتی ہے۔",
+      "hint_ur": "تین حروف کا چھوٹا لفظ، h سے شروع۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ali und Sara ____ in Berlin.",
+      "answer": "sind",
+      "explanation": "Two people means 'sie' (they), so we use 'sind'.",
+      "explanation_ur": "دو لوگ یعنی 'sie' (وہ سب)، اس لیے 'sind' آتا ہے۔",
+      "hint_ur": "sie کے ساتھ sein کی شکل s سے شروع ہوتی ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I am hungry.",
+      "answer": "Ich habe Hunger",
+      "acceptable": ["ich habe hunger", "Ich habe Hunger."],
+      "explanation": "German says 'I have hunger': Ich habe Hunger.",
+      "explanation_ur": "جرمن میں کہتے ہیں 'میرے پاس بھوک ہے': Ich habe Hunger۔",
+      "hint_ur": "یہاں sein نہیں، haben آئے گا۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: We are tired.",
+      "answer": "Wir sind müde",
+      "acceptable": ["wir sind müde", "Wir sind müde.", "wir sind muede"],
+      "explanation": "'Wir sind müde' uses sein with 'wir'.",
+      "explanation_ur": "'Wir sind müde' میں wir کے ساتھ sein استعمال ہوا ہے۔",
+      "hint_ur": "تین الفاظ ہیں اور آخری میں ü آتا ہے۔"
+    }
+  ]
+}

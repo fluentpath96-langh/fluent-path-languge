@@ -1,0 +1,133 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "title": "Numbers 11 to 100",
+  "title_ur": "گیارہ سے سو تک گنتی",
+  "goal": "Count from 11 to 100, say your age, and understand simple prices in euros.",
+  "goal_ur": "گیارہ سے سو تک گنتی سیکھیں، اپنی عمر بتائیں اور یورو میں سادہ قیمتیں سمجھیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "elf", "en": "eleven (11)", "ur": "گیارہ (11)", "example_de": "Das kostet elf Euro.", "example_en": "That costs eleven euros.", "example_ur": "اس کی قیمت گیارہ یورو ہے۔" },
+    { "de": "zwölf", "en": "twelve (12)", "ur": "بارہ (12)", "example_de": "Ich bin zwölf Jahre alt.", "example_en": "I am twelve years old.", "example_ur": "میری عمر بارہ سال ہے۔" },
+    { "de": "fünfzehn", "en": "fifteen (15)", "ur": "پندرہ (15)", "example_de": "Das T-Shirt kostet fünfzehn Euro.", "example_en": "The T-shirt costs fifteen euros.", "example_ur": "ٹی شرٹ کی قیمت پندرہ یورو ہے۔", "image": "tshirt.webp" },
+    { "de": "sechzehn", "en": "sixteen (16)", "ur": "سولہ (16)", "example_de": "Max ist sechzehn Jahre alt.", "example_en": "Max is sixteen years old.", "example_ur": "میکس سولہ سال کا ہے۔" },
+    { "de": "siebzehn", "en": "seventeen (17)", "ur": "سترہ (17)", "example_de": "Anna ist siebzehn Jahre alt.", "example_en": "Anna is seventeen years old.", "example_ur": "انا سترہ سال کی ہے۔" },
+    { "de": "zwanzig", "en": "twenty (20)", "ur": "بیس (20)", "example_de": "Ich bin zwanzig Jahre alt.", "example_en": "I am twenty years old.", "example_ur": "میری عمر بیس سال ہے۔" },
+    { "de": "einundzwanzig", "en": "twenty-one (21)", "ur": "اکیس (21)", "example_de": "Max ist einundzwanzig.", "example_en": "Max is twenty-one.", "example_ur": "میکس اکیس سال کا ہے۔" },
+    { "de": "dreißig", "en": "thirty (30)", "ur": "تیس (30)", "example_de": "Das kostet dreißig Euro.", "example_en": "That costs thirty euros.", "example_ur": "اس کی قیمت تیس یورو ہے۔" },
+    { "de": "vierzig", "en": "forty (40)", "ur": "چالیس (40)", "example_de": "Frau Weber ist vierzig Jahre alt.", "example_en": "Mrs. Weber is forty years old.", "example_ur": "مسز ویبر چالیس سال کی ہیں۔" },
+    { "de": "fünfzig", "en": "fifty (50)", "ur": "پچاس (50)", "example_de": "Fünfzig Euro, bitte.", "example_en": "Fifty euros, please.", "example_ur": "پچاس یورو، براہِ مہربانی۔" },
+    { "de": "siebzig", "en": "seventy (70)", "ur": "ستر (70)", "example_de": "Die Jacke kostet siebzig Euro.", "example_en": "The jacket costs seventy euros.", "example_ur": "جیکٹ کی قیمت ستر یورو ہے۔" },
+    { "de": "hundert", "en": "one hundred (100)", "ur": "سو (100)", "example_de": "Hundert Euro, bitte.", "example_en": "One hundred euros, please.", "example_ur": "سو یورو، براہِ مہربانی۔", "image": "money.webp" },
+    { "de": "Wie alt bist du?", "en": "How old are you? (informal)", "ur": "تمہاری عمر کتنی ہے؟ (بے تکلف)", "example_de": "Hallo Max, wie alt bist du?", "example_en": "Hello Max, how old are you?", "example_ur": "ہیلو میکس، تمہاری عمر کتنی ہے؟", "image": "birthday.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "13 to 19: number + zehn",
+      "title_ur": "13 سے 19: عدد + zehn",
+      "explanation": "The numbers 13 to 19 are built by adding 'zehn' (ten) to the smaller number: drei + zehn = dreizehn. Two numbers change slightly: sechs becomes sech- (sechzehn) and sieben becomes sieb- (siebzehn). Remember that 11 (elf) and 12 (zwölf) are special and do not follow this pattern.",
+      "explanation_ur": "13 سے 19 تک کی گنتی چھوٹے عدد کے ساتھ 'zehn' (دس) جوڑ کر بنتی ہے: drei + zehn = dreizehn۔ دو اعداد میں تھوڑی تبدیلی آتی ہے: sechs کا s ہٹ جاتا ہے (sechzehn) اور sieben کا en ہٹ جاتا ہے (siebzehn)۔ 11 (elf) اور 12 (zwölf) خاص ہیں اور اس اصول پر نہیں چلتے۔",
+      "examples": [
+        { "de": "drei + zehn = dreizehn", "en": "three + ten = thirteen (13)", "ur": "تین + دس = تیرہ (13)" },
+        { "de": "vier + zehn = vierzehn", "en": "four + ten = fourteen (14)", "ur": "چار + دس = چودہ (14)" },
+        { "de": "sechs + zehn = sechzehn", "en": "six + ten = sixteen (16), note: sech- without the s", "ur": "چھ + دس = سولہ (16)، دھیان رہے: sechs کا آخری s غائب ہو جاتا ہے" },
+        { "de": "sieben + zehn = siebzehn", "en": "seven + ten = seventeen (17), note: sieb- without the en", "ur": "سات + دس = سترہ (17)، دھیان رہے: sieben کا en غائب ہو جاتا ہے" }
+      ]
+    },
+    {
+      "title": "21 to 99: the small number comes first",
+      "title_ur": "21 سے 99: چھوٹا عدد پہلے آتا ہے",
+      "explanation": "In German you say the unit first, then 'und' (and), then the tens: 21 is 'one-and-twenty', written as one word: einundzwanzig. The tens end in -zig (zwanzig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig), except dreißig (30), which ends in -ßig. Be careful: 'ein' is used inside the word (einundzwanzig), but the number one on its own is 'eins'.",
+      "explanation_ur": "جرمن میں پہلے اکائی، پھر 'und' (اور)، پھر دہائی بولی جاتی ہے۔ 21 کو 'ایک اور بیس' کہا جاتا ہے اور ایک ہی لفظ میں لکھا جاتا ہے: einundzwanzig۔ دہائیاں -zig پر ختم ہوتی ہیں (zwanzig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig)، سوائے dreißig (30) کے جو -ßig پر ختم ہوتا ہے۔ دھیان رہے: لفظ کے اندر 'ein' آتا ہے (einundzwanzig)، لیکن اکیلا عدد ایک 'eins' کہلاتا ہے۔",
+      "examples": [
+        { "de": "einundzwanzig", "en": "21 = one-and-twenty", "ur": "21 = ایک اور بیس" },
+        { "de": "vierunddreißig", "en": "34 = four-and-thirty", "ur": "34 = چار اور تیس" },
+        { "de": "achtundsechzig", "en": "68 = eight-and-sixty", "ur": "68 = آٹھ اور ساٹھ" },
+        { "de": "neunundneunzig", "en": "99 = nine-and-ninety", "ur": "99 = نو اور نوے" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Wie alt bist du, Max?", "en": "How old are you, Max?", "ur": "میکس، تمہاری عمر کتنی ہے؟" },
+    { "speaker": "Max", "de": "Ich bin einundzwanzig. Und du?", "en": "I am twenty-one. And you?", "ur": "میں اکیس سال کا ہوں۔ اور تم؟" },
+    { "speaker": "Anna", "de": "Ich bin neunzehn Jahre alt.", "en": "I am nineteen years old.", "ur": "میری عمر انیس سال ہے۔" },
+    { "speaker": "Verkäuferin", "de": "Guten Tag! Das T-Shirt kostet fünfzehn Euro.", "en": "Good day! The T-shirt costs fifteen euros.", "ur": "دن بخیر! ٹی شرٹ کی قیمت پندرہ یورو ہے۔" },
+    { "speaker": "Kunde", "de": "Und die Jacke?", "en": "And the jacket?", "ur": "اور جیکٹ؟" },
+    { "speaker": "Verkäuferin", "de": "Die Jacke kostet siebzig Euro.", "en": "The jacket costs seventy euros.", "ur": "جیکٹ کی قیمت ستر یورو ہے۔" },
+    { "speaker": "Kunde", "de": "Ich nehme das T-Shirt, bitte.", "en": "I will take the T-shirt, please.", "ur": "میں ٹی شرٹ لے لیتا ہوں، براہِ مہربانی۔" },
+    { "speaker": "Verkäuferin", "de": "Gerne! Fünfzehn Euro, bitte.", "en": "Gladly! Fifteen euros, please.", "ur": "ضرور! پندرہ یورو، براہِ مہربانی۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which number is 'sechzehn'?",
+      "options": ["6", "16", "60", "66"],
+      "answer": "16",
+      "explanation": "sechs + zehn = sechzehn, which is 16.",
+      "explanation_ur": "sechs + zehn = sechzehn، یعنی 16۔",
+      "hint_ur": "zehn کا مطلب دس ہے، اس میں چھ جوڑیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 70 in German?",
+      "options": ["sechzig", "siebzehn", "siebzig", "sieben"],
+      "answer": "siebzig",
+      "explanation": "70 is 'siebzig'. Do not confuse it with siebzehn (17) or sieben (7).",
+      "explanation_ur": "70 کو 'siebzig' کہتے ہیں۔ اسے siebzehn (17) یا sieben (7) سے نہ ملائیں۔",
+      "hint_ur": "دہائیاں -zig پر ختم ہوتی ہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 21 in German?",
+      "options": ["zwanzigeins", "einundzwanzig", "zweiundzwanzig", "zwanzig und eins"],
+      "answer": "einundzwanzig",
+      "explanation": "The unit comes first: ein + und + zwanzig.",
+      "explanation_ur": "اکائی پہلے آتی ہے: ein + und + zwanzig۔",
+      "hint_ur": "پہلے ایک (ein)، پھر اور (und)، پھر بیس (zwanzig)۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which question do you ask a friend to find out their age?",
+      "options": ["Wie heißt du?", "Wie alt bist du?", "Wie geht's?", "Wo wohnst du?"],
+      "answer": "Wie alt bist du?",
+      "explanation": "'Wie alt bist du?' means 'How old are you?'.",
+      "explanation_ur": "'Wie alt bist du?' کا مطلب ہے 'تمہاری عمر کتنی ہے؟'۔",
+      "hint_ur": "alt کا مطلب پرانا یا عمر والا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich bin ____ Jahre alt. (30)",
+      "answer": "dreißig",
+      "explanation": "30 is 'dreißig', the only ten written with ß.",
+      "explanation_ur": "30 کو 'dreißig' لکھتے ہیں، یہی واحد دہائی ہے جس میں ß آتا ہے۔",
+      "hint_ur": "d سے شروع ہوتا ہے اور ß پر ختم ہونے والا حصہ ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "acht + zehn = ____ (18)",
+      "answer": "achtzehn",
+      "explanation": "For 13 to 19 we add 'zehn' to the smaller number: acht + zehn = achtzehn.",
+      "explanation_ur": "13 سے 19 کے لیے چھوٹے عدد کے ساتھ 'zehn' جوڑتے ہیں: acht + zehn = achtzehn۔",
+      "hint_ur": "دونوں الفاظ کو بغیر خالی جگہ کے ملا دیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: 50",
+      "answer": "fünfzig",
+      "acceptable": ["fuenfzig", "Fünfzig", "funfzig"],
+      "explanation": "50 is 'fünfzig'. Remember the ü.",
+      "explanation_ur": "50 کو 'fünfzig' کہتے ہیں۔ ü یاد رکھیں۔",
+      "hint_ur": "f سے شروع ہوتا ہے اور اس میں ü آتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: 100",
+      "answer": "hundert",
+      "acceptable": ["einhundert", "Hundert", "Einhundert"],
+      "explanation": "100 is 'hundert' (also possible: 'einhundert').",
+      "explanation_ur": "100 کو 'hundert' کہتے ہیں (اسے 'einhundert' بھی کہا جا سکتا ہے)۔",
+      "hint_ur": "h سے شروع ہونے والا لفظ، انگریزی hundred سے ملتا جلتا۔"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  
+  <!-- German Flag subtle accent bar -->
+  <rect x="0" y="0" width="800" height="8" fill="#000000"/>
+  <rect x="0" y="8" width="800" height="8" fill="#dd0000"/>
+  <rect x="0" y="16" width="800" height="8" fill="#ffce00"/>
+
+  <!-- Graphic Elements -->
+  <circle cx="400" cy="180" r="90" fill="#ffffff" opacity="0.05"/>
+  <circle cx="400" cy="180" r="70" fill="url(#gold)" opacity="0.2"/>
+  
+  <!-- Dialogue bubble motif -->
+  <path d="M350 140 C350 115 450 115 450 140 C450 165 390 165 380 185 L370 165 C350 165 350 140 350 140 Z" fill="#ffffff" opacity="0.9"/>
+  <text x="400" y="148" font-family="system-ui, sans-serif" font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">Hallo!</text>
+
+  <text x="400" y="270" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">
+    Begrüßung und Kennenlernen
+  </text>
+  <text x="400" y="310" font-family="system-ui, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" text-anchor="middle">
+    Greetings, Introductions & Polite Farewells
+  </text>
+
+  <!-- Level Badge -->
+  <rect x="360" y="340" width="80" height="30" rx="15" fill="#f59e0b"/>
+  <text x="400" y="360" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">A1.1</text>
+</svg>

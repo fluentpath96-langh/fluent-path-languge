@@ -1,0 +1,132 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "title": "Shopping (Einkaufen)",
+  "title_ur": "خریداری (Einkaufen)",
+  "goal": "Shop in a German supermarket or clothing store, ask for prices and sizes, compare items and pay.",
+  "goal_ur": "جرمن سپرمارکیٹ یا کپڑوں کی دکان میں خریداری کریں، قیمتیں اور سائز پوچھیں، چیزوں کا موازنہ کریں اور ادائیگی کریں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Was kostet das?", "en": "How much does that cost?", "ur": "اس کی قیمت کیا ہے؟", "example_de": "Was kostet das T-Shirt?", "example_en": "How much does the T-shirt cost?", "example_ur": "ٹی شرٹ کی قیمت کیا ہے؟" },
+    { "de": "Es kostet ... Euro.", "en": "It costs ... euros.", "ur": "اس کی قیمت ... یورو ہے۔", "example_de": "Es kostet neunzehn Euro neunzig.", "example_en": "It costs nineteen euros ninety.", "example_ur": "اس کی قیمت انیس یورو نوے سینٹ ہے۔" },
+    { "de": "die Kasse", "en": "the till, the checkout", "ur": "کیشیئر، ادائیگی کی جگہ", "example_de": "Wo ist die Kasse?", "example_en": "Where is the till?", "example_ur": "کیشیئر کہاں ہے؟", "image": "till.webp" },
+    { "de": "die Größe", "en": "the size", "ur": "سائز", "example_de": "Welche Größe haben Sie?", "example_en": "What size are you?", "example_ur": "آپ کا سائز کیا ہے؟", "image": "size.webp" },
+    { "de": "anprobieren", "en": "to try on (separable)", "ur": "پہن کر دیکھنا (separable)", "example_de": "Darf ich das anprobieren?", "example_en": "May I try this on?", "example_ur": "کیا میں اسے پہن کر دیکھ سکتا ہوں؟" },
+    { "de": "die Umkleidekabine", "en": "the fitting room", "ur": "فٹنگ روم، کپڑے بدلنے کی جگہ", "example_de": "Die Umkleidekabinen sind dort.", "example_en": "The fitting rooms are there.", "example_ur": "فٹنگ رومز وہاں ہیں۔", "image": "fittingroom.webp" },
+    { "de": "zu groß / zu klein", "en": "too big / too small", "ur": "بہت بڑا / بہت چھوٹا", "example_de": "Das ist zu groß. Haben Sie eine kleinere Größe?", "example_en": "That is too big. Do you have a smaller size?", "example_ur": "یہ بہت بڑا ہے۔ کیا آپ کے پاس چھوٹا سائز ہے؟" },
+    { "de": "billiger / teurer", "en": "cheaper / more expensive", "ur": "سستا / مہنگا", "example_de": "Haben Sie etwas Billigeres?", "example_en": "Do you have something cheaper?", "example_ur": "کیا آپ کے پاس کوئی سستی چیز ہے؟", "image": "price.webp" },
+    { "de": "in bar bezahlen", "en": "to pay in cash", "ur": "نقد ادائیگی کرنا", "example_de": "Ich bezahle in bar.", "example_en": "I pay in cash.", "example_ur": "میں نقد ادائیگی کرتا ہوں۔", "image": "cash.webp" },
+    { "de": "mit Karte bezahlen", "en": "to pay by card", "ur": "کارڈ سے ادائیگی کرنا", "example_de": "Kann ich mit Karte bezahlen?", "example_en": "Can I pay by card?", "example_ur": "کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟", "image": "card.webp" },
+    { "de": "der Kassenbon", "en": "the receipt", "ur": "رسید", "example_de": "Darf ich den Kassenbon haben?", "example_en": "May I have the receipt?", "example_ur": "کیا میں رسید لے سکتا ہوں؟" },
+    { "de": "umtauschen", "en": "to exchange, to return (separable)", "ur": "واپس کرنا، بدلوانا (separable)", "example_de": "Ich möchte das umtauschen.", "example_en": "I would like to exchange this.", "example_ur": "میں اسے بدلوانا چاہتا ہوں۔" },
+    { "de": "Ich suche ...", "en": "I am looking for ...", "ur": "مجھے ... چاہیے / ڈھونڈ رہا ہوں", "example_de": "Ich suche ein Hemd in Größe M.", "example_en": "I am looking for a shirt in size M.", "example_ur": "مجھے سائز M میں قمیص چاہیے۔", "image": "shirt.webp" },
+    { "de": "Kann ich Ihnen helfen?", "en": "Can I help you? (formal, shop assistant)", "ur": "کیا میں آپ کی مدد کر سکتا ہوں؟ (رسمی، دکاندار)", "example_de": "Kann ich Ihnen helfen? – Ja, ich suche ...", "example_en": "Can I help you? – Yes, I am looking for ...", "example_ur": "کیا میں آپ کی مدد کر سکتا ہوں؟ – جی ہاں، مجھے ... چاہیے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Comparative adjectives (bigger, cheaper, better)",
+      "title_ur": "موازنہ کرنے والی صفات (بڑا، سستا، بہتر)",
+      "explanation": "To compare two things in German, add -er to the adjective: billig → billiger (cheaper), groß → größer (bigger), klein → kleiner (smaller), teuer → teurer (more expensive). Some adjectives also get an umlaut: groß → größer, alt → älter, jung → jünger. Three common irregular comparatives: gut → besser (good → better), viel → mehr (much → more), gern → lieber (like → prefer). After 'als' (than) the second item is in the same case as the first. When used before a noun, the comparative takes the same adjective endings as normal adjectives.",
+      "explanation_ur": "جرمن میں دو چیزوں کا موازنہ کرنے کے لیے صفت کے آخر میں -er لگائیں: billig → billiger (سستا)، groß → größer (بڑا)، klein → kleiner (چھوٹا)، teuer → teurer (مہنگا)۔ کچھ صفات میں اوملاؤٹ بھی آ جاتا ہے: groß → größer، alt → älter، jung → jünger۔ تین عام بے قاعدہ موازنہ: gut → besser (اچھا → بہتر)، viel → mehr (زیادہ → اور زیادہ)، gern → lieber (پسند کرنا → زیادہ پسند کرنا)۔ 'als' (سے) کے بعد دوسری چیز پہلی کے برابر case میں ہوتی ہے۔",
+      "examples": [
+        { "de": "Das T-Shirt ist billiger als die Jacke.", "en": "cheaper than: billiger als", "ur": "سستا: billiger als" },
+        { "de": "Haben Sie etwas Größeres?", "en": "something bigger: etwas Größeres", "ur": "کچھ بڑا: etwas Größeres" },
+        { "de": "Das ist besser!", "en": "better: besser (irregular)", "ur": "بہتر: besser (بے قاعدہ)" }
+      ]
+    },
+    {
+      "title": "Accusative in shopping sentences",
+      "title_ur": "خریداری کے جملوں میں accusative",
+      "explanation": "Shopping verbs like kaufen (to buy), suchen (to look for), nehmen (to take), anprobieren (to try on) and umtauschen (to exchange) all take accusative. In a shop the assistant asks 'Was darf es sein?' (What can I get you?) or 'Kann ich Ihnen helfen?'. To say 'I will take it', say 'Ich nehme es' or 'Ich nehme das'. To ask if something is available, use 'Haben Sie ...?' For separable verbs like anprobieren and umtauschen, remember the prefix goes to the end: 'Darf ich das anprobieren?'",
+      "explanation_ur": "خریداری کے افعال جیسے kaufen (خریدنا)، suchen (ڈھونڈنا)، nehmen (لینا)، anprobieren (پہن کر دیکھنا) اور umtauschen (بدلوانا) سب accusative لیتے ہیں۔ دکان میں دکاندار پوچھتا ہے 'Was darf es sein؟' (کیا چاہیے؟) یا 'Kann ich Ihnen helfen؟'۔ لینے کے لیے کہیں 'Ich nehme es' یا 'Ich nehme das'۔ دستیابی پوچھنے کے لیے 'Haben Sie ...؟' استعمال کریں۔ separable verbs کے لیے prefix آخر میں: 'Darf ich das anprobieren؟'",
+      "examples": [
+        { "de": "Ich suche ein Hemd. (accusative)", "en": "suchen + accusative", "ur": "suchen + accusative" },
+        { "de": "Darf ich das anprobieren?", "en": "separable verb: prefix at the end", "ur": "separable verb: prefix آخر میں" },
+        { "de": "Ich nehme das T-Shirt.", "en": "nehmen (to take) + accusative", "ur": "nehmen + accusative" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Verkäuferin", "de": "Guten Tag! Kann ich Ihnen helfen?", "en": "Good day! Can I help you?", "ur": "دن بخیر! کیا میں آپ کی مدد کر سکتی ہوں؟" },
+    { "speaker": "Ali", "de": "Ja, ich suche ein Hemd in Größe M. Was kostet das hier?", "en": "Yes, I am looking for a shirt in size M. How much does this one cost?", "ur": "جی ہاں، مجھے سائز M میں قمیص چاہیے۔ یہ کتنے کی ہے؟" },
+    { "speaker": "Verkäuferin", "de": "Das Hemd kostet neunundzwanzig Euro. Darf ich Ihnen die Umkleidekabine zeigen?", "en": "The shirt costs twenty-nine euros. May I show you the fitting room?", "ur": "قمیص کی قیمت انتیس یورو ہے۔ کیا میں آپ کو فٹنگ روم دکھاؤں؟" },
+    { "speaker": "Ali", "de": "Ja, danke. Darf ich das anprobieren?", "en": "Yes, thank you. May I try this on?", "ur": "جی ہاں، شکریہ۔ کیا میں اسے پہن کر دیکھ سکتا ہوں؟" },
+    { "speaker": "Ali", "de": "Das Hemd ist zu groß. Haben Sie eine kleinere Größe?", "en": "The shirt is too big. Do you have a smaller size?", "ur": "قمیص بہت بڑی ہے۔ کیا آپ کے پاس چھوٹا سائز ہے؟" },
+    { "speaker": "Verkäuferin", "de": "Ja, hier ist Größe S. Das ist billiger – nur fünfzehn Euro.", "en": "Yes, here is size S. That is cheaper – only fifteen euros.", "ur": "جی ہاں، یہ سائز S ہے۔ یہ سستی ہے – صرف پندرہ یورو۔" },
+    { "speaker": "Ali", "de": "Perfekt! Ich nehme das. Kann ich mit Karte bezahlen?", "en": "Perfect! I will take it. Can I pay by card?", "ur": "بالکل! میں یہ لیتا ہوں۔ کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟" },
+    { "speaker": "Verkäuferin", "de": "Ja, natürlich. Die Kasse ist dort. Darf ich den Kassenbon geben?", "en": "Yes, of course. The till is there. Shall I give you the receipt?", "ur": "جی ہاں، بالکل۔ کیشیئر وہاں ہے۔ کیا میں آپ کو رسید دوں؟" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you ask 'How much does this cost?'",
+      "options": ["Wie groß ist das?", "Was kostet das?", "Wo ist die Kasse?", "Haben Sie das?"],
+      "answer": "Was kostet das?",
+      "explanation": "'Was kostet das?' asks for the price.",
+      "explanation_ur": "'Was kostet das؟' قیمت پوچھنے کے لیے ہے۔",
+      "hint_ur": "kosten کا مطلب قیمت ہونا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the comparative of 'billig' (cheap)?",
+      "options": ["billiger", "billigst", "billigere", "mehr billig"],
+      "answer": "billiger",
+      "explanation": "Add -er to form the comparative: billig → billiger.",
+      "explanation_ur": "موازنہ بنانے کے لیے -er لگائیں: billig → billiger۔",
+      "hint_ur": "آخر میں er لگائیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the comparative of 'gut' (good)?",
+      "options": ["guter", "güter", "besser", "mehr gut"],
+      "answer": "besser",
+      "explanation": "'gut' has an irregular comparative: besser.",
+      "explanation_ur": "'gut' کا موازنہ بے قاعدہ ہے: besser۔",
+      "hint_ur": "یہ بے قاعدہ ہے، انگریزی better کی طرح۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Where does the prefix go in 'Darf ich das anprobieren?'",
+      "options": ["second position", "right after 'ich'", "at the very end", "before 'das'"],
+      "answer": "at the very end",
+      "explanation": "Separable verb prefix always goes to the end: anprobieren → ... probieren ... an.",
+      "explanation_ur": "Separable verb کا prefix ہمیشہ آخر میں جاتا ہے۔",
+      "hint_ur": "prefix ہمیشہ آخر میں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das T-Shirt ist zu ____. Haben Sie eine kleinere Größe? (too big)",
+      "answer": "groß",
+      "explanation": "'zu groß' means too big.",
+      "explanation_ur": "'zu groß' کا مطلب بہت بڑا ہے۔",
+      "hint_ur": "g سے شروع ہونے والا لفظ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Kann ich mit ____ bezahlen? (card)",
+      "answer": "Karte",
+      "explanation": "'mit Karte bezahlen' = to pay by card.",
+      "explanation_ur": "'mit Karte bezahlen' = کارڈ سے ادائیگی کرنا۔",
+      "hint_ur": "K سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: May I try this on?",
+      "answer": "Darf ich das anprobieren",
+      "acceptable": ["darf ich das anprobieren", "Darf ich das anprobieren?"],
+      "explanation": "dürfen (may) + das (accusative) + anprobieren at the end.",
+      "explanation_ur": "dürfen (اجازت) + das (accusative) + آخر میں anprobieren۔",
+      "hint_ur": "Darf ich das سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Do you have something cheaper?",
+      "answer": "Haben Sie etwas Billigeres",
+      "acceptable": ["haben sie etwas billigeres", "Haben Sie etwas Billigeres?", "Haben Sie etwas billiger"],
+      "explanation": "'etwas Billigeres' = something cheaper (comparative + capital letter as noun).",
+      "explanation_ur": "'etwas Billigeres' = کچھ سستا (موازنہ + بڑے حرف سے اسم)۔",
+      "hint_ur": "Haben Sie etwas سے شروع کریں۔"
+    }
+  ]
+}

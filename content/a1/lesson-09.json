@@ -1,0 +1,133 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "title": "Jobs & Professions (Berufe)",
+  "title_ur": "پیشے اور ملازمتیں (Berufe)",
+  "goal": "Ask and say what job you do, name common professions for men and women, and use the verb arbeiten (to work).",
+  "goal_ur": "پوچھنا اور بتانا سیکھیں کہ آپ کیا کام کرتے ہیں، مردوں اور عورتوں کے عام پیشوں کے نام سیکھیں اور فعل arbeiten (کام کرنا) استعمال کریں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Beruf", "en": "the job, the profession", "ur": "پیشہ، کام", "example_de": "Was ist dein Beruf?", "example_en": "What is your job?", "example_ur": "تمہارا پیشہ کیا ہے؟" },
+    { "de": "Was sind Sie von Beruf?", "en": "What do you do for a living? (formal)", "ur": "آپ کیا کام کرتے ہیں؟ (رسمی)", "example_de": "Guten Tag! Was sind Sie von Beruf?", "example_en": "Good day! What do you do for a living?", "example_ur": "دن بخیر! آپ کیا کام کرتے ہیں؟" },
+    { "de": "Was bist du von Beruf?", "en": "What do you do for a living? (informal)", "ur": "تم کیا کام کرتے ہو؟ (بے تکلف)", "example_de": "Anna, was bist du von Beruf?", "example_en": "Anna, what do you do for a living?", "example_ur": "انا، تم کیا کام کرتی ہو؟" },
+    { "de": "der Lehrer, die Lehrerin", "en": "teacher (man, woman)", "ur": "استاد (مرد، عورت)", "example_de": "Herr Keller ist Lehrer. Frau Weber ist Lehrerin.", "example_en": "Mr. Keller is a teacher. Mrs. Weber is a teacher.", "example_ur": "مسٹر کیلر استاد ہیں۔ مسز ویبر استانی ہیں۔", "image": "teacher.webp" },
+    { "de": "der Arzt, die Ärztin", "en": "doctor (man, woman)", "ur": "ڈاکٹر (مرد، عورت)", "example_de": "Meine Mutter ist Ärztin.", "example_en": "My mother is a doctor.", "example_ur": "میری والدہ ڈاکٹر ہیں۔", "image": "doctor.webp" },
+    { "de": "der Krankenpfleger, die Krankenpflegerin", "en": "nurse (man, woman)", "ur": "نرس (مرد، عورت)", "example_de": "Ali ist Krankenpfleger. Sara ist Krankenpflegerin.", "example_en": "Ali is a nurse. Sara is a nurse.", "example_ur": "علی نرس ہے۔ سارہ نرس ہے۔", "image": "nurse.webp" },
+    { "de": "der Koch, die Köchin", "en": "cook, chef (man, woman)", "ur": "باورچی (مرد، عورت)", "example_de": "Mein Vater ist Koch.", "example_en": "My father is a cook.", "example_ur": "میرے والد باورچی ہیں۔", "image": "cook.webp" },
+    { "de": "der Fahrer, die Fahrerin", "en": "driver (man, woman)", "ur": "ڈرائیور (مرد، عورت)", "example_de": "Herr Khan ist Fahrer.", "example_en": "Mr. Khan is a driver.", "example_ur": "مسٹر خان ڈرائیور ہیں۔", "image": "driver.webp" },
+    { "de": "der Student, die Studentin", "en": "university student (man, woman)", "ur": "جامعہ کا طالب علم (مرد، عورت)", "example_de": "Ich bin Student. Ich bin zwanzig Jahre alt.", "example_en": "I am a student. I am twenty years old.", "example_ur": "میں طالب علم ہوں۔ میری عمر بیس سال ہے۔" },
+    { "de": "der Verkäufer, die Verkäuferin", "en": "salesperson, shop assistant (man, woman)", "ur": "دکان کا سیلزمین / سیلز گرل", "example_de": "Sie ist Verkäuferin.", "example_en": "She is a shop assistant.", "example_ur": "وہ دکان میں سیلز گرل ہے۔" },
+    { "de": "der Ingenieur, die Ingenieurin", "en": "engineer (man, woman)", "ur": "انجینئر (مرد، عورت)", "example_de": "Mein Bruder ist Ingenieur.", "example_en": "My brother is an engineer.", "example_ur": "میرا بھائی انجینئر ہے۔" },
+    { "de": "der Kellner, die Kellnerin", "en": "waiter, waitress", "ur": "ویٹر (مرد، عورت)", "example_de": "Der Kellner heißt Max.", "example_en": "The waiter is called Max.", "example_ur": "ویٹر کا نام میکس ہے۔", "image": "waiter.webp" },
+    { "de": "Ich arbeite als Lehrer.", "en": "I work as a teacher.", "ur": "میں استاد کے طور پر کام کرتا ہوں۔", "example_de": "Ich arbeite als Koch in Lahore.", "example_en": "I work as a cook in Lahore.", "example_ur": "میں لاہور میں باورچی کے طور پر کام کرتا ہوں۔" },
+    { "de": "Ich arbeite in Berlin.", "en": "I work in Berlin.", "ur": "میں برلن میں کام کرتا ہوں۔", "example_de": "Ich wohne und arbeite in Berlin.", "example_en": "I live and work in Berlin.", "example_ur": "میں برلن میں رہتا ہوں اور کام کرتا ہوں۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Job words: man and woman",
+      "title_ur": "پیشوں کے الفاظ: مرد اور عورت",
+      "explanation": "Most job titles have two forms. For a man use the basic word (Lehrer), for a woman add -in (Lehrerin). Some words also get an umlaut: Arzt becomes Ärztin and Koch becomes Köchin. After 'sein' we usually leave out the article: say 'Ich bin Lehrerin' or 'Er ist Koch'. Like all German nouns, job words are written with a capital letter.",
+      "explanation_ur": "زیادہ تر پیشوں کی دو شکلیں ہوتی ہیں۔ مرد کے لیے بنیادی لفظ (Lehrer) اور عورت کے لیے آخر میں -in لگا دیں (Lehrerin)۔ کچھ الفاظ میں اوملاؤٹ بھی آ جاتا ہے: Arzt سے Ärztin اور Koch سے Köchin بنتا ہے۔ 'sein' کے بعد عموماً article نہیں لگایا جاتا: 'Ich bin Lehrerin' یا 'Er ist Koch' کہیں۔ تمام جرمن اسموں کی طرح پیشوں کے الفاظ بھی بڑے حرف سے لکھے جاتے ہیں۔",
+      "examples": [
+        { "de": "der Lehrer – die Lehrerin", "en": "man: basic word, woman: + -in", "ur": "مرد: بنیادی لفظ، عورت: آخر میں -in" },
+        { "de": "der Arzt – die Ärztin", "en": "an umlaut appears: a becomes ä", "ur": "اوملاؤٹ آتا ہے: a سے ä" },
+        { "de": "der Koch – die Köchin", "en": "an umlaut appears: o becomes ö", "ur": "اوملاؤٹ آتا ہے: o سے ö" },
+        { "de": "Ich bin Krankenpfleger.", "en": "no article after sein", "ur": "sein کے بعد article نہیں" }
+      ]
+    },
+    {
+      "title": "The verb arbeiten (to work) and 'als'",
+      "title_ur": "فعل arbeiten (کام کرنا) اور 'als'",
+      "explanation": "The verb 'arbeiten' gets an extra -e- before -st and -t because its stem ends in -t: ich arbeite, du arbeitest, er/sie/es arbeitet, wir arbeiten, ihr arbeitet, sie/Sie arbeiten. Use 'als' (as) to say your job, and 'in' with a city to say where you work: Ich arbeite als Koch in Lahore.",
+      "explanation_ur": "فعل 'arbeiten' کے آخر میں -st اور -t سے پہلے اضافی -e- آ جاتا ہے، کیونکہ اس کے مادے کے آخر میں t ہے: ich arbeite, du arbeitest, er/sie/es arbeitet, wir arbeiten, ihr arbeitet, sie/Sie arbeiten۔ اپنا پیشہ بتانے کے لیے 'als' (بطور) اور کام کرنے کا شہر بتانے کے لیے 'in' استعمال کریں: Ich arbeite als Koch in Lahore۔",
+      "examples": [
+        { "de": "ich arbeite – du arbeitest – Sie arbeiten", "en": "I work – you work – you (formal) work", "ur": "میں کام کرتا ہوں – تم کام کرتے ہو – آپ کام کرتے ہیں" },
+        { "de": "Er arbeitet als Fahrer.", "en": "He works as a driver.", "ur": "وہ ڈرائیور کے طور پر کام کرتا ہے۔" },
+        { "de": "Sie arbeitet in Berlin.", "en": "She works in Berlin.", "ur": "وہ برلن میں کام کرتی ہے۔" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Frau Weber", "de": "Guten Tag! Was sind Sie von Beruf?", "en": "Good day! What do you do for a living?", "ur": "دن بخیر! آپ کیا کام کرتے ہیں؟" },
+    { "speaker": "Ali", "de": "Guten Tag! Ich bin Krankenpfleger. Und Sie?", "en": "Good day! I am a nurse. And you?", "ur": "دن بخیر! میں نرس ہوں۔ اور آپ؟" },
+    { "speaker": "Frau Weber", "de": "Ich bin Lehrerin. Ich arbeite in Berlin.", "en": "I am a teacher. I work in Berlin.", "ur": "میں استانی ہوں۔ میں برلن میں کام کرتی ہوں۔" },
+    { "speaker": "Ali", "de": "Ich arbeite auch in Berlin. Meine Frau ist Ärztin.", "en": "I also work in Berlin. My wife is a doctor.", "ur": "میں بھی برلن میں کام کرتا ہوں۔ میری بیوی ڈاکٹر ہیں۔" },
+    { "speaker": "Frau Weber", "de": "Super! Mein Mann ist Ingenieur.", "en": "Great! My husband is an engineer.", "ur": "بہت خوب! میرے شوہر انجینئر ہیں۔" },
+    { "speaker": "Ali", "de": "Wirklich? Mein Bruder ist auch Ingenieur.", "en": "Really? My brother is also an engineer.", "ur": "واقعی؟ میرا بھائی بھی انجینئر ہے۔" },
+    { "speaker": "Frau Weber", "de": "Interessant! Freut mich, Ali.", "en": "Interesting! Nice to meet you, Ali.", "ur": "دلچسپ! مل کر خوشی ہوئی، علی۔" },
+    { "speaker": "Ali", "de": "Freut mich auch, Frau Weber!", "en": "Nice to meet you too, Mrs. Weber!", "ur": "مجھے بھی مل کر خوشی ہوئی، مسز ویبر!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'a female doctor'?",
+      "options": ["Arzt", "Ärztin", "Arztin", "Ärzt"],
+      "answer": "Ärztin",
+      "explanation": "For a woman we add -in and the a becomes ä: Ärztin.",
+      "explanation_ur": "عورت کے لیے -in لگتا ہے اور a کا ä ہو جاتا ہے: Ärztin۔",
+      "hint_ur": "اوملاؤٹ والا حرف اور آخر میں in۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which question asks for someone's job (formal)?",
+      "options": ["Was sind Sie von Beruf?", "Woher kommen Sie?", "Wie alt sind Sie?", "Wie heißen Sie?"],
+      "answer": "Was sind Sie von Beruf?",
+      "explanation": "'von Beruf' means 'by profession'.",
+      "explanation_ur": "'von Beruf' کا مطلب 'پیشے کے لحاظ سے' ہے۔",
+      "hint_ur": "لفظ Beruf کو تلاش کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Du ____ in Berlin.'",
+      "options": ["arbeite", "arbeitest", "arbeitet", "arbeiten"],
+      "answer": "arbeitest",
+      "explanation": "With 'du' we add -est because the stem ends in -t: du arbeitest.",
+      "explanation_ur": "'du' کے ساتھ -est لگتا ہے کیونکہ مادے کے آخر میں t ہے: du arbeitest۔",
+      "hint_ur": "du کے ساتھ آخر میں est آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which word is the female form of 'Koch'?",
+      "options": ["Kochin", "Köchin", "Kochen", "Köch"],
+      "answer": "Köchin",
+      "explanation": "Koch becomes Köchin: the o becomes ö and we add -in.",
+      "explanation_ur": "Koch سے Köchin بنتا ہے: o کا ö ہوتا ہے اور آخر میں -in لگتا ہے۔",
+      "hint_ur": "اوملاؤٹ والا o اور آخر میں in۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ als Lehrer.",
+      "answer": "arbeite",
+      "explanation": "With 'ich' the verb arbeiten ends in -e: ich arbeite.",
+      "explanation_ur": "'ich' کے ساتھ فعل arbeiten کے آخر میں -e آتا ہے: ich arbeite۔",
+      "hint_ur": "arbeiten کا ich والا روپ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Meine Mutter ist ____. (doctor, female)",
+      "answer": "Ärztin",
+      "explanation": "A female doctor is 'Ärztin'.",
+      "explanation_ur": "خاتون ڈاکٹر کو 'Ärztin' کہتے ہیں۔",
+      "hint_ur": "Ä سے شروع ہوتا ہے اور in پر ختم۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I am a nurse. (a man)",
+      "answer": "Ich bin Krankenpfleger",
+      "acceptable": ["ich bin krankenpfleger", "Ich bin Krankenpfleger.", "Ich arbeite als Krankenpfleger"],
+      "explanation": "After 'sein' we usually leave out the article: Ich bin Krankenpfleger.",
+      "explanation_ur": "'sein' کے بعد عموماً article نہیں لگتا: Ich bin Krankenpfleger۔",
+      "hint_ur": "مرد کے لیے -in نہیں لگتا۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: What do you do for a living? (formal)",
+      "answer": "Was sind Sie von Beruf",
+      "acceptable": ["was sind sie von beruf", "Was sind Sie von Beruf?"],
+      "explanation": "'Was sind Sie von Beruf?' is the formal question about someone's job.",
+      "explanation_ur": "'Was sind Sie von Beruf؟' کسی کے پیشے کے بارے میں رسمی سوال ہے۔",
+      "hint_ur": "رسمی انداز میں Sie آتا ہے اور آخر میں von Beruf۔"
+    }
+  ]
+}

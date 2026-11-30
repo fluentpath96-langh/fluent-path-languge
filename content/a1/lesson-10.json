@@ -1,0 +1,239 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "title": "Mini Test: Review of Lessons 1-8",
+  "title_ur": "مختصر امتحان: اسباق 1 تا 8 کا جائزہ",
+  "goal": "Review everything from the first eight lessons and test yourself with 20 questions. You need 70% to pass.",
+  "goal_ur": "پہلے آٹھ اسباق کا مکمل جائزہ لیں اور 20 سوالات سے خود کو آزمائیں۔ کامیابی کے لیے 70 فیصد نمبر درکار ہیں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Guten Morgen", "en": "Good morning", "ur": "صبح بخیر", "example_de": "Guten Morgen! Wie geht's?", "example_en": "Good morning! How are you?", "example_ur": "صبح بخیر! کیسے ہو؟" },
+    { "de": "Wie geht es Ihnen?", "en": "How are you? (formal)", "ur": "آپ کیسے ہیں؟ (رسمی)", "example_de": "Guten Tag, Herr Keller. Wie geht es Ihnen?", "example_en": "Good day, Mr. Keller. How are you?", "example_ur": "دن بخیر، مسٹر کیلر۔ آپ کیسے ہیں؟" },
+    { "de": "Entschuldigung", "en": "Excuse me, sorry", "ur": "معاف کیجیے گا، معذرت", "example_de": "Entschuldigung, wie schreibt man das?", "example_en": "Excuse me, how do you spell that?", "example_ur": "معاف کیجیے گا، اس کے ہجے کیسے لکھتے ہیں؟" },
+    { "de": "eins, zwei, drei, vier, fünf", "en": "one, two, three, four, five", "ur": "ایک، دو، تین، چار، پانچ", "example_de": "Zwei Kaffee, bitte.", "example_en": "Two coffees, please.", "example_ur": "دو کافی، براہِ مہربانی۔" },
+    { "de": "sechs, sieben, acht, neun, zehn", "en": "six, seven, eight, nine, ten", "ur": "چھ، سات، آٹھ، نو، دس", "example_de": "Das kostet zehn Euro.", "example_en": "That costs ten euros.", "example_ur": "اس کی قیمت دس یورو ہے۔" },
+    { "de": "zwanzig, dreißig, vierzig, fünfzig", "en": "twenty, thirty, forty, fifty", "ur": "بیس، تیس، چالیس، پچاس", "example_de": "Ich bin dreißig Jahre alt.", "example_en": "I am thirty years old.", "example_ur": "میری عمر تیس سال ہے۔" },
+    { "de": "Wie heißt du?", "en": "What is your name? (informal)", "ur": "تمہارا نام کیا ہے؟ (بے تکلف)", "example_de": "Hallo! Wie heißt du?", "example_en": "Hello! What is your name?", "example_ur": "ہیلو! تمہارا نام کیا ہے؟" },
+    { "de": "Woher kommst du?", "en": "Where are you from? (informal)", "ur": "تم کہاں سے ہو؟ (بے تکلف)", "example_de": "Woher kommst du? – Ich komme aus Pakistan.", "example_en": "Where are you from? – I come from Pakistan.", "example_ur": "تم کہاں سے ہو؟ – میں پاکستان سے ہوں۔" },
+    { "de": "ich bin, du bist, er ist", "en": "I am, you are, he is", "ur": "میں ہوں، تم ہو، وہ ہے", "example_de": "Ich bin Ali, du bist Max, er ist Herr Keller.", "example_en": "I am Ali, you are Max, he is Mr. Keller.", "example_ur": "میں علی ہوں، تم میکس ہو، وہ مسٹر کیلر ہیں۔" },
+    { "de": "ich habe, du hast, er hat", "en": "I have, you have, he has", "ur": "میرے پاس ہے، تمہارے پاس ہے، اس کے پاس ہے", "example_de": "Ich habe Zeit. Du hast Hunger. Er hat Durst.", "example_en": "I have time. You are hungry. He is thirsty.", "example_ur": "میرے پاس وقت ہے۔ تمہیں بھوک لگی ہے۔ اسے پیاس لگی ہے۔" },
+    { "de": "die Familie", "en": "the family", "ur": "خاندان، گھر والے", "example_de": "Meine Familie ist in Lahore.", "example_en": "My family is in Lahore.", "example_ur": "میرا خاندان لاہور میں ہے۔" },
+    { "de": "Ich spreche ein bisschen Deutsch.", "en": "I speak a little German.", "ur": "میں تھوڑی سی جرمن بولتا ہوں۔", "example_de": "Ich spreche Urdu und ein bisschen Deutsch.", "example_en": "I speak Urdu and a little German.", "example_ur": "میں اردو اور تھوڑی سی جرمن بولتا ہوں۔" },
+    { "de": "Noch einmal, bitte.", "en": "Once more, please.", "ur": "ایک بار پھر، براہِ مہربانی۔", "example_de": "Langsam und noch einmal, bitte.", "example_en": "Slowly and once more, please.", "example_ur": "آہستہ اور ایک بار پھر، براہِ مہربانی۔" },
+    { "de": "Freut mich!", "en": "Nice to meet you!", "ur": "مل کر خوشی ہوئی!", "example_de": "Ich heiße Ayesha. – Freut mich!", "example_en": "My name is Ayesha. – Nice to meet you!", "example_ur": "میرا نام عائشہ ہے۔ – مل کر خوشی ہوئی!" }
+  ],
+  "grammar": [
+    {
+      "title": "Review: verb endings, sein and haben",
+      "title_ur": "جائزہ: فعل کے اختتام، sein اور haben",
+      "explanation": "Regular verbs take these endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. The two most important verbs are irregular and must be learned by heart: sein (ich bin, du bist, er ist, wir sind, ihr seid, sie/Sie sind) and haben (ich habe, du hast, er hat, wir haben, ihr habt, sie/Sie haben). Remember: age uses sein (Ich bin zwanzig Jahre alt), while hunger and thirst use haben (Ich habe Hunger).",
+      "explanation_ur": "باقاعدہ افعال کے اختتام یہ ہیں: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en۔ دو سب سے اہم افعال بے قاعدہ ہیں اور انہیں رٹنا پڑتا ہے: sein (ich bin, du bist, er ist, wir sind, ihr seid, sie/Sie sind) اور haben (ich habe, du hast, er hat, wir haben, ihr habt, sie/Sie haben)۔ یاد رکھیں: عمر کے لیے sein آتا ہے (Ich bin zwanzig Jahre alt) جبکہ بھوک اور پیاس کے لیے haben آتا ہے (Ich habe Hunger)۔",
+      "examples": [
+        { "de": "ich komme – du kommst – er kommt – Sie kommen", "en": "regular verb: -e, -st, -t, -en", "ur": "باقاعدہ فعل: -e, -st, -t, -en" },
+        { "de": "ich bin – du bist – er ist – wir sind – ihr seid – Sie sind", "en": "the verb sein", "ur": "فعل sein" },
+        { "de": "ich habe – du hast – er hat – wir haben – ihr habt – Sie haben", "en": "the verb haben", "ur": "فعل haben" }
+      ]
+    },
+    {
+      "title": "Review: du or Sie, questions and word order",
+      "title_ur": "جائزہ: du یا Sie، سوالات اور جملے کی ترتیب",
+      "explanation": "Use 'du' with friends and family and 'Sie' (capital S) with strangers, teachers and in offices. The verb is always in second position in statements and in questions with a question word: 'Woher kommst du?'. In a yes/no question the verb comes first: 'Sprichst du Englisch?'. After 'haben', masculine words take 'einen' (Ich habe einen Bruder), and 'my' is 'mein' for der- and das-words but 'meine' for die-words and plurals.",
+      "explanation_ur": "دوستوں اور گھر والوں کے ساتھ 'du' اور اجنبیوں، اساتذہ اور دفتر میں 'Sie' (بڑے S کے ساتھ) استعمال کریں۔ سادہ جملوں اور سوالیہ لفظ والے سوالات میں فعل ہمیشہ دوسرے نمبر پر آتا ہے: 'Woher kommst du؟'۔ ہاں/نہیں والے سوال میں فعل پہلے آتا ہے: 'Sprichst du Englisch؟'۔ 'haben' کے بعد مذکر الفاظ کے ساتھ 'einen' آتا ہے (Ich habe einen Bruder)، اور 'میرا/میری' کے لیے der اور das والے الفاظ کے ساتھ 'mein' جبکہ die والے الفاظ اور جمع کے ساتھ 'meine' آتا ہے۔",
+      "examples": [
+        { "de": "Woher kommst du?", "en": "question word first, verb second", "ur": "سوالیہ لفظ پہلے، فعل دوسرے نمبر پر" },
+        { "de": "Sprechen Sie Deutsch?", "en": "yes/no question: verb first", "ur": "ہاں/نہیں والا سوال: فعل پہلے" },
+        { "de": "Ich habe einen Bruder und meine Schwester heißt Sara.", "en": "einen (der-word), meine (die-word)", "ur": "einen (der والا لفظ)، meine (die والا لفظ)" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Guten Tag! Ich heiße Max. Wie heißt du?", "en": "Good day! My name is Max. What is your name?", "ur": "دن بخیر! میرا نام میکس ہے۔ تمہارا نام کیا ہے؟" },
+    { "speaker": "Ayesha", "de": "Hallo Max! Ich heiße Ayesha. Freut mich!", "en": "Hello Max! My name is Ayesha. Nice to meet you!", "ur": "ہیلو میکس! میرا نام عائشہ ہے۔ مل کر خوشی ہوئی!" },
+    { "speaker": "Max", "de": "Woher kommst du, Ayesha?", "en": "Where are you from, Ayesha?", "ur": "عائشہ، تم کہاں سے ہو؟" },
+    { "speaker": "Ayesha", "de": "Ich komme aus Pakistan. Ich spreche Urdu, Englisch und ein bisschen Deutsch.", "en": "I come from Pakistan. I speak Urdu, English and a little German.", "ur": "میں پاکستان سے ہوں۔ میں اردو، انگریزی اور تھوڑی سی جرمن بولتی ہوں۔" },
+    { "speaker": "Max", "de": "Super! Ich bin zwanzig Jahre alt. Und du?", "en": "Great! I am twenty years old. And you?", "ur": "بہت خوب! میری عمر بیس سال ہے۔ اور تمہاری؟" },
+    { "speaker": "Ayesha", "de": "Ich bin neunzehn. Ich habe einen Bruder und eine Schwester.", "en": "I am nineteen. I have a brother and a sister.", "ur": "میں انیس سال کی ہوں۔ میرا ایک بھائی اور ایک بہن ہے۔" },
+    { "speaker": "Max", "de": "Ich habe eine Schwester. Sie ist sechzehn Jahre alt.", "en": "I have a sister. She is sixteen years old.", "ur": "میری ایک بہن ہے۔ اس کی عمر سولہ سال ہے۔" },
+    { "speaker": "Ayesha", "de": "Schön! Tschüss, Max!", "en": "Lovely! Bye, Max!", "ur": "بہت اچھا! الوداع، میکس!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "At 7 pm you meet your neighbour. What do you say?",
+      "options": ["Guten Morgen", "Guten Abend", "Gute Nacht", "Guten Tag"],
+      "answer": "Guten Abend",
+      "explanation": "From the early evening we say 'Guten Abend'.",
+      "explanation_ur": "شام کے وقت سے 'Guten Abend' کہتے ہیں۔",
+      "hint_ur": "شام کے وقت کا سلام۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is formal (for your teacher)?",
+      "options": ["Wie geht's?", "Wie geht es dir?", "Wie geht es Ihnen?", "Hallo, wie geht's?"],
+      "answer": "Wie geht es Ihnen?",
+      "explanation": "'Ihnen' belongs to the formal 'Sie'.",
+      "explanation_ur": "'Ihnen' رسمی 'Sie' کا حصہ ہے۔",
+      "hint_ur": "بڑے حرف والا لفظ تلاش کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Entschuldigung' mean?",
+      "options": ["Thank you", "Excuse me, sorry", "Please", "Goodbye"],
+      "answer": "Excuse me, sorry",
+      "explanation": "'Entschuldigung' is used to get attention or to say sorry.",
+      "explanation_ur": "'Entschuldigung' توجہ حاصل کرنے یا معذرت کرنے کے لیے بولا جاتا ہے۔",
+      "hint_ur": "کسی سے راستہ پوچھنے سے پہلے کیا کہتے ہیں؟"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which number is 'sieben'?",
+      "options": ["6", "7", "8", "9"],
+      "answer": "7",
+      "explanation": "sieben = 7.",
+      "explanation_ur": "sieben کا مطلب 7 ہے۔",
+      "hint_ur": "یہ چھ اور آٹھ کے درمیان ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which number is 'zehn'?",
+      "options": ["1", "10", "100", "12"],
+      "answer": "10",
+      "explanation": "zehn = 10.",
+      "explanation_ur": "zehn کا مطلب 10 ہے۔",
+      "hint_ur": "'-zehn' والے الفاظ میں یہ بنیادی لفظ ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 34 in German?",
+      "options": ["dreiundvierzig", "vierunddreißig", "vierzehn", "dreißigvier"],
+      "answer": "vierunddreißig",
+      "explanation": "The unit comes first: vier + und + dreißig.",
+      "explanation_ur": "اکائی پہلے آتی ہے: vier + und + dreißig۔",
+      "hint_ur": "پہلے چار، پھر اور، پھر تیس۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which number is 'fünfzehn'?",
+      "options": ["5", "15", "50", "55"],
+      "answer": "15",
+      "explanation": "fünf + zehn = fünfzehn, which is 15.",
+      "explanation_ur": "fünf + zehn = fünfzehn، یعنی 15۔",
+      "hint_ur": "zehn کا مطلب دس ہے، اس میں پانچ جوڑیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you ask a friend 'Where are you from?'",
+      "options": ["Woher kommst du?", "Woher kommen Sie?", "Wo wohnst du?", "Wie heißt du?"],
+      "answer": "Woher kommst du?",
+      "explanation": "With a friend we use 'du' and the verb ends in -st: kommst.",
+      "explanation_ur": "دوست کے ساتھ 'du' آتا ہے اور فعل کے آخر میں -st لگتا ہے: kommst۔",
+      "hint_ur": "بے تکلف انداز میں du آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Ich kommst aus Pakistan.", "Ich komme aus Pakistan.", "Ich kommen aus Pakistan.", "Ich kommt aus Pakistan."],
+      "answer": "Ich komme aus Pakistan.",
+      "explanation": "With 'ich' the verb ends in -e.",
+      "explanation_ur": "'ich' کے ساتھ فعل کے آخر میں -e آتا ہے۔",
+      "hint_ur": "ich کے ساتھ آخر میں e۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How does 'sch' sound in 'Schule'?",
+      "options": ["like 's-k'", "like 'sh'", "like 'ts'", "like the rough ch in Buch"],
+      "answer": "like 'sh'",
+      "explanation": "'sch' always sounds like 'sh'.",
+      "explanation_ur": "'sch' ہمیشہ 'ش' جیسی آواز دیتا ہے۔",
+      "hint_ur": "اردو کا حرف ش۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How does the letter 'j' in 'Jahr' sound?",
+      "options": ["like 'y'", "like 'j' in jam", "like 'zh'", "like 'ts'"],
+      "answer": "like 'y'",
+      "explanation": "German 'j' sounds like English 'y': Jahr = YAHR.",
+      "explanation_ur": "جرمن 'j' کی آواز انگریزی 'y' (ی) جیسی ہے: Jahr = یار۔",
+      "hint_ur": "اردو کی 'ی' سے ملتی جلتی آواز۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Wir ____ Hunger.'",
+      "options": ["sind", "haben", "seid", "hat"],
+      "answer": "haben",
+      "explanation": "German says 'we have hunger': wir haben.",
+      "explanation_ur": "جرمن میں کہتے ہیں 'ہمارے پاس بھوک ہے': wir haben۔",
+      "hint_ur": "بھوک کے ساتھ haben آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ihr ____ in Berlin.",
+      "answer": "seid",
+      "explanation": "With 'ihr' the verb sein becomes 'seid'.",
+      "explanation_ur": "'ihr' کے ساتھ sein کی شکل 'seid' بنتی ہے۔",
+      "hint_ur": "ihr کے ساتھ آخر میں d آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Du ____ zwanzig Jahre alt.",
+      "answer": "bist",
+      "explanation": "Age uses 'sein': du bist.",
+      "explanation_ur": "عمر کے لیے 'sein' آتا ہے: du bist۔",
+      "hint_ur": "du کے ساتھ sein کی شکل b سے شروع ہوتی ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich habe ____ Schwester.'",
+      "options": ["ein", "eine", "einen", "einer"],
+      "answer": "eine",
+      "explanation": "'die Schwester' is feminine, so we use 'eine'.",
+      "explanation_ur": "'die Schwester' مؤنث ہے، اس لیے 'eine' آتا ہے۔",
+      "hint_ur": "die والے لفظ کے ساتھ آخر میں e۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct word: '____ Eltern sind in Lahore.'",
+      "options": ["Mein", "Meine", "Meinen", "Meines"],
+      "answer": "Meine",
+      "explanation": "'die Eltern' is plural, so we use 'meine'.",
+      "explanation_ur": "'die Eltern' جمع ہے، اس لیے 'meine' آتا ہے۔",
+      "hint_ur": "تمام جمع الفاظ کے ساتھ آخر میں e لگتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence means 'I do not understand'?",
+      "options": ["Ich verstehe.", "Ich verstehe nicht.", "Ich spreche nicht.", "Ich bin nicht."],
+      "answer": "Ich verstehe nicht.",
+      "explanation": "'nicht' means 'not'.",
+      "explanation_ur": "'nicht' کا مطلب 'نہیں' ہے۔",
+      "hint_ur": "جواب میں nicht آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "____ du Englisch?",
+      "answer": "Sprichst",
+      "explanation": "With 'du' the vowel changes: du sprichst.",
+      "explanation_ur": "'du' کے ساتھ حرفِ علت بدل جاتا ہے: du sprichst۔",
+      "hint_ur": "e کی جگہ i آتا ہے اور آخر میں st۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: My name is Ali and I come from Pakistan.",
+      "answer": "Ich heiße Ali und ich komme aus Pakistan",
+      "acceptable": ["ich heiße ali und ich komme aus pakistan", "Ich heiße Ali und ich komme aus Pakistan.", "Mein Name ist Ali und ich komme aus Pakistan", "mein name ist ali und ich komme aus pakistan"],
+      "explanation": "Use 'Ich heiße ...' (or 'Mein Name ist ...') and 'Ich komme aus ...'.",
+      "explanation_ur": "'Ich heiße ...' (یا 'Mein Name ist ...') اور 'Ich komme aus ...' استعمال کریں۔",
+      "hint_ur": "دو جملے 'und' سے جڑے ہوں گے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I speak Urdu and a little German.",
+      "answer": "Ich spreche Urdu und ein bisschen Deutsch",
+      "acceptable": ["ich spreche urdu und ein bisschen deutsch", "Ich spreche Urdu und ein bisschen Deutsch."],
+      "explanation": "'ein bisschen' means 'a little'.",
+      "explanation_ur": "'ein bisschen' کا مطلب 'تھوڑا سا' ہے۔",
+      "hint_ur": "جملہ Ich spreche سے شروع ہو گا۔"
+    }
+  ]
+}

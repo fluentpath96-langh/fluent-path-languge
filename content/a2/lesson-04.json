@@ -1,0 +1,133 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "title": "Dative Case (Dativ)",
+  "title_ur": "Dative Case (Dativ)",
+  "goal": "Understand the dative case, use it after common dative verbs and prepositions, and distinguish it from the accusative.",
+  "goal_ur": "Dative case سمجھیں، عام dative افعال اور prepositions کے بعد اسے استعمال کریں اور accusative سے فرق پہچانیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "helfen", "en": "to help (takes dative)", "ur": "مدد کرنا (dative لیتا ہے)", "example_de": "Ich helfe dem Mann.", "example_en": "I help the man.", "example_ur": "میں آدمی کی مدد کرتا ہوں۔", "image": "help.webp" },
+    { "de": "danken", "en": "to thank (takes dative)", "ur": "شکریہ ادا کرنا (dative لیتا ہے)", "example_de": "Ich danke der Frau.", "example_en": "I thank the woman.", "example_ur": "میں عورت کا شکریہ ادا کرتا ہوں۔" },
+    { "de": "gehören", "en": "to belong to (takes dative)", "ur": "تعلق ہونا (dative لیتا ہے)", "example_de": "Das Buch gehört dem Kind.", "example_en": "The book belongs to the child.", "example_ur": "کتاب بچے کی ہے۔" },
+    { "de": "mit", "en": "with (always dative)", "ur": "کے ساتھ (ہمیشہ dative)", "example_de": "Ich fahre mit dem Bus.", "example_en": "I travel by bus.", "example_ur": "میں بس سے سفر کرتا ہوں۔", "image": "bus.webp" },
+    { "de": "bei", "en": "at, near, by (always dative)", "ur": "کے پاس، کے ہاں (ہمیشہ dative)", "example_de": "Ich wohne bei meiner Mutter.", "example_en": "I live at my mother's place.", "example_ur": "میں اپنی والدہ کے ہاں رہتا ہوں۔" },
+    { "de": "nach", "en": "to (a city or country), after (always dative)", "ur": "کو (شہر/ملک کے لیے)، کے بعد (ہمیشہ dative)", "example_de": "Ich fahre nach Berlin.", "example_en": "I travel to Berlin.", "example_ur": "میں برلن جا رہا ہوں۔" },
+    { "de": "aus", "en": "from, out of (always dative)", "ur": "سے (ہمیشہ dative)", "example_de": "Ich komme aus Pakistan.", "example_en": "I come from Pakistan.", "example_ur": "میں پاکستان سے ہوں۔" },
+    { "de": "von", "en": "from, by, of (always dative)", "ur": "کی طرف سے، کا (ہمیشہ dative)", "example_de": "Das ist ein Geschenk von meiner Mutter.", "example_en": "This is a gift from my mother.", "example_ur": "یہ میری والدہ کی طرف سے تحفہ ہے۔", "image": "gift.webp" },
+    { "de": "zu", "en": "to (a person or place), too (always dative)", "ur": "کے پاس، کے گھر، کی طرف (ہمیشہ dative)", "example_de": "Ich gehe zu meinem Freund.", "example_en": "I go to my friend's place.", "example_ur": "میں اپنے دوست کے گھر جا رہا ہوں۔", "image": "go.webp" },
+    { "de": "seit", "en": "since, for (time, always dative)", "ur": "سے (وقت کے لیے، ہمیشہ dative)", "example_de": "Ich lerne seit einem Jahr Deutsch.", "example_en": "I have been learning German for a year.", "example_ur": "میں ایک سال سے جرمن سیکھ رہا ہوں۔", "image": "calendar.webp" },
+    { "de": "dem Mann", "en": "the man (dative of der Mann)", "ur": "آدمی کو (der Mann کا dative)", "example_de": "Ich helfe dem Mann.", "example_en": "I help the man.", "example_ur": "میں آدمی کی مدد کرتا ہوں۔" },
+    { "de": "der Frau", "en": "the woman (dative of die Frau)", "ur": "عورت کو (die Frau کا dative)", "example_de": "Ich danke der Frau.", "example_en": "I thank the woman.", "example_ur": "میں عورت کا شکریہ ادا کرتا ہوں۔" },
+    { "de": "dem Kind", "en": "the child (dative of das Kind)", "ur": "بچے کو (das Kind کا dative)", "example_de": "Das gehört dem Kind.", "example_en": "This belongs to the child.", "example_ur": "یہ بچے کا ہے۔" },
+    { "de": "mir, dir, ihm, ihr", "en": "me, you, him, her (dative pronouns)", "ur": "مجھے، تمہیں، اسے (مرد)، اسے (عورت) — dative ضمائر", "example_de": "Kannst du mir helfen? – Ja, ich helfe dir.", "example_en": "Can you help me? – Yes, I will help you.", "example_ur": "کیا تم میری مدد کر سکتے ہو؟ – جی ہاں، میں تمہاری مدد کروں گا۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Dative articles: der, die, das all change",
+      "title_ur": "Dative articles: der, die, das تینوں بدلتے ہیں",
+      "explanation": "The dative is used for the indirect object (the person or thing that receives or benefits) and after certain verbs and prepositions. All three articles change in the dative: der becomes dem, die becomes der, das becomes dem, and the plural die becomes den (and the noun often gets an -n too). With the indefinite article: ein becomes einem (masculine and neuter) and eine becomes einer (feminine). A quick trick: dem is the most common dative form, and 'der' in the dative always means a feminine noun.",
+      "explanation_ur": "Dative جملے کے اس حصے کے لیے ہے جو عمل کا فائدہ اٹھائے (indirect object)، اور مخصوص افعال اور prepositions کے بعد بھی آتا ہے۔ Dative میں تینوں articles بدلتے ہیں: der سے dem، die سے der، das سے dem اور جمع die سے den (اور اسم کے آخر میں اکثر -n بھی لگ جاتا ہے)۔ indefinite article میں: ein سے einem (مذکر اور نیوٹر) اور eine سے einer (مؤنث) بنتا ہے۔ ایک آسان ترکیب: dem سب سے عام dative شکل ہے اور dative میں 'der' ہمیشہ مؤنث اسم کی علامت ہے۔",
+      "examples": [
+        { "de": "der Mann → dem Mann (dative)", "en": "der becomes dem", "ur": "der سے dem" },
+        { "de": "die Frau → der Frau (dative)", "en": "die becomes der", "ur": "die سے der" },
+        { "de": "das Kind → dem Kind (dative)", "en": "das becomes dem", "ur": "das سے dem" },
+        { "de": "ein Freund → einem Freund (dative)", "en": "ein becomes einem", "ur": "ein سے einem" }
+      ]
+    },
+    {
+      "title": "Dative verbs and dative prepositions",
+      "title_ur": "Dative افعال اور dative prepositions",
+      "explanation": "Some verbs always take dative: helfen (to help), danken (to thank), gehören (to belong to), gefallen (to please, to like). These nine prepositions always take dative: mit (with), bei (at), nach (to/after), aus (from), von (from/by), zu (to), seit (since/for), gegenüber (opposite), außer (except). A useful memory trick for seven of them: 'aus, bei, mit, nach, seit, von, zu' are always dative.",
+      "explanation_ur": "کچھ افعال ہمیشہ dative لیتے ہیں: helfen (مدد کرنا)، danken (شکریہ کہنا)، gehören (تعلق ہونا)، gefallen (پسند آنا)۔ یہ نو prepositions ہمیشہ dative لیتے ہیں: mit (کے ساتھ)، bei (کے پاس)، nach (کو/کے بعد)، aus (سے)، von (کی طرف سے)، zu (کے گھر)، seit (سے - وقت)، gegenüber (سامنے)، außer (کے سوا)۔ سات کو یاد کرنے کی ترکیب: 'aus, bei, mit, nach, seit, von, zu' ہمیشہ dative۔",
+      "examples": [
+        { "de": "Ich helfe dem Kind.", "en": "helfen always takes dative", "ur": "helfen ہمیشہ dative لیتا ہے" },
+        { "de": "Ich fahre mit dem Bus.", "en": "mit always takes dative", "ur": "mit ہمیشہ dative" },
+        { "de": "Ich wohne seit einem Jahr in Berlin.", "en": "seit always takes dative", "ur": "seit ہمیشہ dative" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Kannst du mir helfen? Ich suche den Bahnhof.", "en": "Can you help me? I am looking for the train station.", "ur": "کیا تم میری مدد کر سکتے ہو؟ میں ریلوے اسٹیشن ڈھونڈ رہا ہوں۔" },
+    { "speaker": "Ali", "de": "Ja, ich helfe dir gern! Der Bahnhof ist nicht weit.", "en": "Yes, I am happy to help you! The station is not far.", "ur": "جی ہاں، میں خوشی سے مدد کروں گا! اسٹیشن زیادہ دور نہیں۔" },
+    { "speaker": "Max", "de": "Ich fahre mit dem Bus nach Berlin. Wann fährt der Bus ab?", "en": "I am travelling to Berlin by bus. When does the bus depart?", "ur": "میں بس سے برلن جا رہا ہوں۔ بس کب روانہ ہوتی ہے؟" },
+    { "speaker": "Ali", "de": "Der Bus fährt um zehn Uhr ab. Fährst du zu deinem Freund?", "en": "The bus departs at ten. Are you going to your friend's place?", "ur": "بس دس بجے روانہ ہوتی ہے۔ کیا تم اپنے دوست کے گھر جا رہے ہو؟" },
+    { "speaker": "Max", "de": "Ja, ich besuche einen Freund. Er wohnt seit einem Jahr in Berlin.", "en": "Yes, I am visiting a friend. He has been living in Berlin for a year.", "ur": "جی ہاں، میں ایک دوست سے ملنے جا رہا ہوں۔ وہ ایک سال سے برلن میں رہتا ہے۔" },
+    { "speaker": "Ali", "de": "Das ist schön! Ich wohne bei meiner Schwester in Lahore.", "en": "That is nice! I live at my sister's place in Lahore.", "ur": "بہت اچھا! میں اپنی بہن کے گھر لاہور میں رہتا ہوں۔" },
+    { "speaker": "Max", "de": "Das Ticket hier gehört dem Mann dort.", "en": "This ticket here belongs to the man over there.", "ur": "یہاں یہ ٹکٹ وہاں کھڑے آدمی کا ہے۔" },
+    { "speaker": "Ali", "de": "Danke für deine Hilfe, Ali! Ich danke dir sehr.", "en": "Thank you for your help, Ali! I thank you very much.", "ur": "علی، تمہاری مدد کا شکریہ! میں تمہارا بہت شکر گزار ہوں۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What does 'die Frau' become in the dative?",
+      "options": ["die Frau", "den Frau", "der Frau", "dem Frau"],
+      "answer": "der Frau",
+      "explanation": "In the dative, 'die' (feminine) becomes 'der'.",
+      "explanation_ur": "Dative میں 'die' (مؤنث) سے 'der' بن جاتا ہے۔",
+      "hint_ur": "مؤنث dative میں der بن جاتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'der Mann' become in the dative?",
+      "options": ["die Mann", "den Mann", "dem Mann", "der Mann"],
+      "answer": "dem Mann",
+      "explanation": "In the dative, 'der' (masculine) becomes 'dem'.",
+      "explanation_ur": "Dative میں 'der' (مذکر) سے 'dem' بن جاتا ہے۔",
+      "hint_ur": "مذکر dative میں dem بن جاتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which preposition ALWAYS takes dative?",
+      "options": ["durch", "für", "mit", "ohne"],
+      "answer": "mit",
+      "explanation": "'mit' always takes dative. The others (durch, für, ohne) take accusative.",
+      "explanation_ur": "'mit' ہمیشہ dative لیتا ہے۔ باقی (durch, für, ohne) accusative لیتے ہیں۔",
+      "hint_ur": "aus, bei, mit, nach, seit, von, zu — یہ ہمیشہ dative ہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich fahre mit ____ Bus.'",
+      "options": ["der", "den", "dem", "die"],
+      "answer": "dem",
+      "explanation": "'mit' takes dative; 'der Bus' is masculine, so dem Bus.",
+      "explanation_ur": "'mit' dative لیتا ہے؛ 'der Bus' مذکر ہے، اس لیے dem Bus۔",
+      "hint_ur": "mit + مذکر = dem۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich helfe ____ Kind. (the child)",
+      "answer": "dem",
+      "explanation": "'helfen' takes dative; 'das Kind' is neuter, so dem Kind.",
+      "explanation_ur": "'helfen' dative لیتا ہے؛ 'das Kind' نیوٹر ہے، اس لیے dem Kind۔",
+      "hint_ur": "helfen + نیوٹر = dem۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich lerne seit ____ Jahr Deutsch. (one year)",
+      "answer": "einem",
+      "explanation": "'seit' takes dative; 'das Jahr' is neuter, so 'ein' becomes 'einem'.",
+      "explanation_ur": "'seit' dative لیتا ہے؛ 'das Jahr' نیوٹر ہے، اس لیے 'ein' سے 'einem' بنتا ہے۔",
+      "hint_ur": "seit + نیوٹر = einem۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Can you help me?",
+      "answer": "Kannst du mir helfen",
+      "acceptable": ["kannst du mir helfen", "Kannst du mir helfen?", "Können Sie mir helfen", "können sie mir helfen"],
+      "explanation": "'helfen' takes dative; 'me' in dative is 'mir'.",
+      "explanation_ur": "'helfen' dative لیتا ہے؛ 'مجھے' کا dative 'mir' ہے۔",
+      "hint_ur": "Kannst du mir سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I go to my friend's place.",
+      "answer": "Ich gehe zu meinem Freund",
+      "acceptable": ["ich gehe zu meinem freund", "Ich gehe zu meinem Freund.", "ich gehe zu meiner freundin", "Ich gehe zu meiner Freundin"],
+      "explanation": "'zu' takes dative; 'mein Freund' (der-word) → 'meinem Freund'.",
+      "explanation_ur": "'zu' dative لیتا ہے؛ 'mein Freund' (der والا) → 'meinem Freund'۔",
+      "hint_ur": "Ich gehe zu سے شروع کریں۔"
+    }
+  ]
+}

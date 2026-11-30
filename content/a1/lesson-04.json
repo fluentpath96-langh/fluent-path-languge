@@ -1,0 +1,131 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "title": "Introducing Yourself",
+  "title_ur": "اپنا تعارف کروانا",
+  "goal": "Say your name, where you come from and where you live, and ask others the same questions, both formally and informally.",
+  "goal_ur": "اپنا نام، اپنا ملک اور رہائش بتانا سیکھیں اور دوسروں سے بھی رسمی اور بے تکلف انداز میں یہی سوالات پوچھیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Ich heiße Ali.", "en": "My name is Ali. (Ich heiße + your name)", "ur": "میرا نام علی ہے۔ (Ich heiße کے بعد اپنا نام)", "example_de": "Hallo, ich heiße Anna.", "example_en": "Hello, my name is Anna.", "example_ur": "ہیلو، میرا نام انا ہے۔", "image": "name.webp" },
+    { "de": "Wie heißt du?", "en": "What is your name? (informal)", "ur": "تمہارا نام کیا ہے؟ (بے تکلف)", "example_de": "Hallo! Wie heißt du?", "example_en": "Hello! What is your name?", "example_ur": "ہیلو! تمہارا نام کیا ہے؟" },
+    { "de": "Wie heißen Sie?", "en": "What is your name? (formal)", "ur": "آپ کا نام کیا ہے؟ (رسمی)", "example_de": "Guten Tag! Wie heißen Sie?", "example_en": "Good day! What is your name?", "example_ur": "دن بخیر! آپ کا نام کیا ہے؟" },
+    { "de": "Mein Name ist Ali.", "en": "My name is Ali. (a slightly more formal way)", "ur": "میرا نام علی ہے۔ (قدرے رسمی انداز)", "example_de": "Mein Name ist Müller.", "example_en": "My name is Müller.", "example_ur": "میرا نام مُلر ہے۔" },
+    { "de": "Ich komme aus Pakistan.", "en": "I come from Pakistan.", "ur": "میں پاکستان سے ہوں۔", "example_de": "Ich komme aus Deutschland.", "example_en": "I come from Germany.", "example_ur": "میں جرمنی سے ہوں۔", "image": "world.webp" },
+    { "de": "Woher kommst du?", "en": "Where are you from? (informal)", "ur": "تم کہاں سے ہو؟ (بے تکلف)", "example_de": "Hallo Max, woher kommst du?", "example_en": "Hello Max, where are you from?", "example_ur": "ہیلو میکس، تم کہاں سے ہو؟" },
+    { "de": "Woher kommen Sie?", "en": "Where are you from? (formal)", "ur": "آپ کہاں سے ہیں؟ (رسمی)", "example_de": "Entschuldigung, woher kommen Sie?", "example_en": "Excuse me, where are you from?", "example_ur": "معاف کیجیے گا، آپ کہاں سے ہیں؟" },
+    { "de": "Ich wohne in Lahore.", "en": "I live in Lahore.", "ur": "میں لاہور میں رہتا ہوں۔", "example_de": "Ich wohne in Berlin.", "example_en": "I live in Berlin.", "example_ur": "میں برلن میں رہتا ہوں۔", "image": "house.webp" },
+    { "de": "Wo wohnst du?", "en": "Where do you live? (informal)", "ur": "تم کہاں رہتے ہو؟ (بے تکلف)", "example_de": "Anna, wo wohnst du?", "example_en": "Anna, where do you live?", "example_ur": "انا، تم کہاں رہتی ہو؟" },
+    { "de": "Freut mich!", "en": "Nice to meet you!", "ur": "آپ سے مل کر خوشی ہوئی!", "example_de": "Ich heiße Ali. – Freut mich!", "example_en": "My name is Ali. – Nice to meet you!", "example_ur": "میرا نام علی ہے۔ – مل کر خوشی ہوئی!", "image": "handshake.webp" },
+    { "de": "Ja", "en": "Yes", "ur": "جی ہاں", "example_de": "Kommst du aus Pakistan? – Ja!", "example_en": "Are you from Pakistan? – Yes!", "example_ur": "کیا تم پاکستان سے ہو؟ – جی ہاں!" },
+    { "de": "Nein", "en": "No", "ur": "نہیں", "example_de": "Wohnst du in Berlin? – Nein.", "example_en": "Do you live in Berlin? – No.", "example_ur": "کیا تم برلن میں رہتے ہو؟ – نہیں۔" },
+    { "de": "Und du?", "en": "And you? (informal)", "ur": "اور تم؟ (بے تکلف)", "example_de": "Ich komme aus Pakistan. Und du?", "example_en": "I come from Pakistan. And you?", "example_ur": "میں پاکستان سے ہوں۔ اور تم؟" },
+    { "de": "Und Sie?", "en": "And you? (formal)", "ur": "اور آپ؟ (رسمی)", "example_de": "Ich wohne in Lahore. Und Sie?", "example_en": "I live in Lahore. And you?", "example_ur": "میں لاہور میں رہتا ہوں۔ اور آپ؟" }
+  ],
+  "grammar": [
+    {
+      "title": "Verb endings: ich, du, Sie",
+      "title_ur": "فعل کے اختتام: ich, du, Sie",
+      "explanation": "German verbs change their ending depending on who does the action. With 'ich' (I) the verb ends in -e, with 'du' (informal you) it ends in -st, and with 'Sie' (formal you) it ends in -en. Example: wohnen becomes ich wohne, du wohnst, Sie wohnen. One small exception: heißen becomes du heißt (not heißst), because the ß already ends in an s sound.",
+      "explanation_ur": "جرمن میں فعل کا اختتام اس بات پر بدلتا ہے کہ کام کون کر رہا ہے۔ 'ich' (میں) کے ساتھ فعل -e پر ختم ہوتا ہے، 'du' (تم) کے ساتھ -st پر، اور 'Sie' (آپ) کے ساتھ -en پر۔ مثال: wohnen سے ich wohne, du wohnst, Sie wohnen بنتا ہے۔ ایک چھوٹی سی رعایت: heißen سے du heißt بنتا ہے (heißst نہیں)، کیونکہ ß میں پہلے ہی s کی آواز موجود ہے۔",
+      "examples": [
+        { "de": "ich heiße – du heißt – Sie heißen", "en": "I am called – you are called – you (formal) are called", "ur": "میرا نام ہے – تمہارا نام ہے – آپ کا نام ہے" },
+        { "de": "ich komme – du kommst – Sie kommen", "en": "I come – you come – you (formal) come", "ur": "میں آتا ہوں – تم آتے ہو – آپ آتے ہیں" },
+        { "de": "ich wohne – du wohnst – Sie wohnen", "en": "I live – you live – you (formal) live", "ur": "میں رہتا ہوں – تم رہتے ہو – آپ رہتے ہیں" }
+      ]
+    },
+    {
+      "title": "Question words and word order",
+      "title_ur": "سوالیہ الفاظ اور جملے کی ترتیب",
+      "explanation": "In German the verb always comes in second position. In a statement the subject is first: 'Ich komme aus Pakistan.' In a question with a question word (Wie? Woher? Wo?), the question word is first, the verb is second and the subject follows: 'Woher kommst du?' To answer, use 'aus' with a country (where you come from) and 'in' with a city (where you live).",
+      "explanation_ur": "جرمن میں فعل ہمیشہ دوسرے نمبر پر آتا ہے۔ سادہ جملے میں پہلے فاعل آتا ہے: 'Ich komme aus Pakistan.'۔ سوالیہ لفظ (Wie? Woher? Wo?) والے سوال میں پہلے سوالیہ لفظ، پھر فعل اور اس کے بعد فاعل آتا ہے: 'Woher kommst du?'۔ جواب میں ملک بتانے کے لیے 'aus' (سے) اور شہر بتانے کے لیے 'in' (میں) استعمال کریں۔",
+      "examples": [
+        { "de": "Wie heißt du?", "en": "Question word + verb + subject", "ur": "سوالیہ لفظ + فعل + فاعل" },
+        { "de": "Woher kommst du? – Ich komme aus Pakistan.", "en": "aus + country: where you come from", "ur": "aus + ملک: آپ کہاں سے ہیں" },
+        { "de": "Wo wohnst du? – Ich wohne in Lahore.", "en": "in + city: where you live", "ur": "in + شہر: آپ کہاں رہتے ہیں" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Frau Weber", "de": "Guten Tag! Wie heißen Sie?", "en": "Good day! What is your name?", "ur": "دن بخیر! آپ کا نام کیا ہے؟" },
+    { "speaker": "Ayesha", "de": "Guten Tag! Ich heiße Ayesha.", "en": "Good day! My name is Ayesha.", "ur": "دن بخیر! میرا نام عائشہ ہے۔" },
+    { "speaker": "Frau Weber", "de": "Freut mich, Ayesha. Woher kommen Sie?", "en": "Nice to meet you, Ayesha. Where are you from?", "ur": "مل کر خوشی ہوئی، عائشہ۔ آپ کہاں سے ہیں؟" },
+    { "speaker": "Ayesha", "de": "Ich komme aus Pakistan. Ich wohne in Lahore.", "en": "I come from Pakistan. I live in Lahore.", "ur": "میں پاکستان سے ہوں۔ میں لاہور میں رہتی ہوں۔" },
+    { "speaker": "Max", "de": "Hallo! Ich heiße Max. Und du?", "en": "Hello! My name is Max. And you?", "ur": "ہیلو! میرا نام میکس ہے۔ اور تم؟" },
+    { "speaker": "Ayesha", "de": "Ich heiße Ayesha. Woher kommst du, Max?", "en": "My name is Ayesha. Where are you from, Max?", "ur": "میرا نام عائشہ ہے۔ میکس، تم کہاں سے ہو؟" },
+    { "speaker": "Max", "de": "Ich komme aus Deutschland. Ich wohne in Berlin.", "en": "I come from Germany. I live in Berlin.", "ur": "میں جرمنی سے ہوں۔ میں برلن میں رہتا ہوں۔" },
+    { "speaker": "Ayesha", "de": "Freut mich!", "en": "Nice to meet you!", "ur": "مل کر خوشی ہوئی!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you ask 'What is your name?' to your teacher (formal)?",
+      "options": ["Wie heißt du?", "Wie heißen Sie?", "Woher kommen Sie?", "Wo wohnen Sie?"],
+      "answer": "Wie heißen Sie?",
+      "explanation": "With a teacher we use the formal 'Sie', so the verb ends in -en: 'Wie heißen Sie?'.",
+      "explanation_ur": "استاد کے ساتھ رسمی 'Sie' استعمال ہوتا ہے، اس لیے فعل -en پر ختم ہوتا ہے: 'Wie heißen Sie?'۔",
+      "hint_ur": "رسمی انداز میں Sie آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Woher kommst du?' mean?",
+      "options": ["Where do you live?", "Where are you from?", "What is your name?", "How are you?"],
+      "answer": "Where are you from?",
+      "explanation": "'Woher' means 'from where' and 'kommst' comes from 'kommen' (to come).",
+      "explanation_ur": "'Woher' کا مطلب 'کہاں سے' ہے اور 'kommst' فعل 'kommen' (آنا) سے بنا ہے۔",
+      "hint_ur": "kommen کا مطلب آنا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct word: 'Ich ____ aus Pakistan.'",
+      "options": ["komme", "kommst", "kommen", "kommt"],
+      "answer": "komme",
+      "explanation": "With 'ich' the verb ends in -e: ich komme.",
+      "explanation_ur": "'ich' کے ساتھ فعل -e پر ختم ہوتا ہے: ich komme۔",
+      "hint_ur": "ich کے ساتھ آخر میں e آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wie ____ du?",
+      "answer": "heißt",
+      "explanation": "With 'du' the verb ends in -t after ß: du heißt.",
+      "explanation_ur": "'du' کے ساتھ ß کے بعد صرف t آتا ہے: du heißt۔",
+      "hint_ur": "h سے شروع ہوتا ہے اور اس میں ß آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wo ____ du? – Ich wohne in Berlin.",
+      "answer": "wohnst",
+      "explanation": "With 'du' the verb ends in -st: du wohnst.",
+      "explanation_ur": "'du' کے ساتھ فعل -st پر ختم ہوتا ہے: du wohnst۔",
+      "hint_ur": "جواب میں 'wohne' ہے، اسی فعل کی du والی شکل لکھیں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Woher ____ Sie?",
+      "answer": "kommen",
+      "explanation": "With the formal 'Sie' the verb ends in -en: Sie kommen.",
+      "explanation_ur": "رسمی 'Sie' کے ساتھ فعل -en پر ختم ہوتا ہے: Sie kommen۔",
+      "hint_ur": "Sie کے ساتھ آخر میں en آتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Nice to meet you!",
+      "answer": "Freut mich",
+      "acceptable": ["freut mich", "Freut mich!", "freut mich!"],
+      "explanation": "'Freut mich!' is the standard way to say 'Nice to meet you'.",
+      "explanation_ur": "'Freut mich!' کا مطلب ہے 'مل کر خوشی ہوئی'، یہی عام انداز ہے۔",
+      "hint_ur": "دو الفاظ ہیں: Freut اور mich۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I live in Lahore.",
+      "answer": "Ich wohne in Lahore",
+      "acceptable": ["ich wohne in lahore", "Ich wohne in Lahore."],
+      "explanation": "Use 'wohnen' with 'ich' (wohne) and 'in' with a city.",
+      "explanation_ur": "'ich' کے ساتھ wohne آتا ہے اور شہر کے ساتھ 'in' لگتا ہے۔",
+      "hint_ur": "جملہ Ich سے شروع ہو گا اور درمیان میں in آئے گا۔"
+    }
+  ]
+}

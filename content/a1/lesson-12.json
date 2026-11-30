@@ -1,0 +1,339 @@
+{
+  "id": "a1-12",
+  "level": "A1",
+  "title": "Plural Forms (Die Mehrzahl)",
+  "title_ur": "جمع کی شکلیں (Die Mehrzahl)",
+  "goal": "Learn how German nouns form the plural, use 'Das sind ...' for several things, and talk about more than one object.",
+  "goal_ur": "سیکھیں کہ جرمن اسم جمع کیسے بنتے ہیں، ایک سے زیادہ چیزوں کے لیے 'Das sind ...' استعمال کریں اور ایک سے زیادہ اشیاء کے بارے میں بات کریں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    {
+      "de": "der Tisch, die Tische",
+      "en": "the table, the tables",
+      "ur": "میز، میزیں",
+      "example_de": "Das ist ein Tisch. Das sind zwei Tische.",
+      "example_en": "This is a table. These are two tables.",
+      "example_ur": "یہ ایک میز ہے۔ یہ دو میزیں ہیں۔",
+      "image": "tables.webp"
+    },
+    {
+      "de": "der Stuhl, die Stühle",
+      "en": "the chair, the chairs",
+      "ur": "کرسی، کرسیاں",
+      "example_de": "Das sind vier Stühle.",
+      "example_en": "These are four chairs.",
+      "example_ur": "یہ چار کرسیاں ہیں۔"
+    },
+    {
+      "de": "die Lampe, die Lampen",
+      "en": "the lamp, the lamps",
+      "ur": "لیمپ، لیمپ (جمع)",
+      "example_de": "Das sind drei Lampen.",
+      "example_en": "These are three lamps.",
+      "example_ur": "یہ تین لیمپ ہیں۔"
+    },
+    {
+      "de": "die Tür, die Türen",
+      "en": "the door, the doors",
+      "ur": "دروازہ، دروازے",
+      "example_de": "Das Haus hat zwei Türen.",
+      "example_en": "The house has two doors.",
+      "example_ur": "گھر میں دو دروازے ہیں۔"
+    },
+    {
+      "de": "das Buch, die Bücher",
+      "en": "the book, the books",
+      "ur": "کتاب، کتابیں",
+      "example_de": "Ich habe zwei Bücher.",
+      "example_en": "I have two books.",
+      "example_ur": "میرے پاس دو کتابیں ہیں۔",
+      "image": "books.webp"
+    },
+    {
+      "de": "das Handy, die Handys",
+      "en": "the mobile phone, the mobile phones",
+      "ur": "موبائل فون، موبائل فونز",
+      "example_de": "Wir haben zwei Handys.",
+      "example_en": "We have two mobile phones.",
+      "example_ur": "ہمارے پاس دو موبائل فون ہیں۔"
+    },
+    {
+      "de": "das Fenster, die Fenster",
+      "en": "the window, the windows",
+      "ur": "کھڑکی، کھڑکیاں",
+      "example_de": "Das sind drei Fenster.",
+      "example_en": "These are three windows.",
+      "example_ur": "یہ تین کھڑکیاں ہیں۔"
+    },
+    {
+      "de": "der Apfel, die Äpfel",
+      "en": "the apple, the apples",
+      "ur": "سیب، سیب (جمع)",
+      "example_de": "Das sind fünf Äpfel.",
+      "example_en": "These are five apples.",
+      "example_ur": "یہ پانچ سیب ہیں۔",
+      "image": "apples.webp"
+    },
+    {
+      "de": "die Katze, die Katzen",
+      "en": "the cat, the cats",
+      "ur": "بلی، بلیاں",
+      "example_de": "Ich habe zwei Katzen.",
+      "example_en": "I have two cats.",
+      "example_ur": "میری دو بلیاں ہیں۔",
+      "image": "cats.webp"
+    },
+    {
+      "de": "der Hund, die Hunde",
+      "en": "the dog, the dogs",
+      "ur": "کتا، کتے",
+      "example_de": "Das sind drei Hunde.",
+      "example_en": "These are three dogs.",
+      "example_ur": "یہ تین کتے ہیں۔",
+      "image": "dogs.webp"
+    },
+    {
+      "de": "das Auto, die Autos",
+      "en": "the car, the cars",
+      "ur": "گاڑی، گاڑیاں",
+      "example_de": "Das sind zwei Autos.",
+      "example_en": "These are two cars.",
+      "example_ur": "یہ دو گاڑیاں ہیں۔",
+      "image": "cars.webp"
+    },
+    {
+      "de": "das Haus, die Häuser",
+      "en": "the house, the houses",
+      "ur": "گھر، گھر (جمع)",
+      "example_de": "Das sind zwei Häuser.",
+      "example_en": "These are two houses.",
+      "example_ur": "یہ دو گھر ہیں۔",
+      "image": "houses.webp"
+    },
+    {
+      "de": "das Kind, die Kinder",
+      "en": "the child, the children",
+      "ur": "بچہ، بچے",
+      "example_de": "Das sind drei Kinder.",
+      "example_en": "These are three children.",
+      "example_ur": "یہ تین بچے ہیں۔",
+      "image": "children.webp"
+    },
+    {
+      "de": "der Bruder, die Brüder",
+      "en": "the brother, the brothers",
+      "ur": "بھائی، بھائی (جمع)",
+      "example_de": "Ich habe zwei Brüder.",
+      "example_en": "I have two brothers.",
+      "example_ur": "میرے دو بھائی ہیں۔"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "The five main plural patterns",
+      "title_ur": "جمع بنانے کے پانچ بنیادی طریقے",
+      "explanation": "German has no single plural rule, so always learn the plural together with the noun: 'das Buch, die Bücher'. There are five main patterns: (1) add -e: Tisch → Tische, Hund → Hunde (often with an umlaut: Stuhl → Stühle); (2) add -n or -en: Lampe → Lampen, Tür → Türen, Katze → Katzen; (3) add -er (with an umlaut when possible): Kind → Kinder, Buch → Bücher, Haus → Häuser; (4) no ending, sometimes only an umlaut: Fenster → Fenster, Bruder → Brüder, Apfel → Äpfel; (5) add -s, mainly for words from other languages: Auto → Autos, Handy → Handys. Helpful hint: feminine words ending in -e almost always add -n. The plural article is always 'die'.",
+      "explanation_ur": "جرمن میں جمع بنانے کا کوئی ایک اصول نہیں ہے، اس لیے جمع کو ہمیشہ اسم کے ساتھ یاد کریں: 'das Buch, die Bücher'۔ پانچ بنیادی طریقے ہیں: (1) -e لگانا: Tisch → Tische، Hund → Hunde (اکثر اوملاؤٹ کے ساتھ: Stuhl → Stühle)؛ (2) -n یا -en لگانا: Lampe → Lampen، Tür → Türen، Katze → Katzen؛ (3) -er لگانا (جہاں ممکن ہو اوملاؤٹ کے ساتھ): Kind → Kinder، Buch → Bücher، Haus → Häuser؛ (4) کوئی اختتام نہیں، کبھی صرف اوملاؤٹ: Fenster → Fenster، Bruder → Brüder، Apfel → Äpfel؛ (5) -s لگانا، خاص طور پر دوسری زبانوں سے آئے الفاظ میں: Auto → Autos، Handy → Handys۔ ایک مفید اشارہ: -e پر ختم ہونے والے مؤنث الفاظ تقریباً ہمیشہ -n لیتے ہیں۔ جمع کا article ہمیشہ 'die' ہوتا ہے۔",
+      "examples": [
+        {
+          "de": "der Hund → die Hunde",
+          "en": "pattern 1: add -e",
+          "ur": "طریقہ 1: -e لگائیں"
+        },
+        {
+          "de": "die Katze → die Katzen",
+          "en": "pattern 2: add -n (feminine words ending in -e)",
+          "ur": "طریقہ 2: -n لگائیں (-e پر ختم ہونے والے مؤنث الفاظ)"
+        },
+        {
+          "de": "das Kind → die Kinder",
+          "en": "pattern 3: add -er",
+          "ur": "طریقہ 3: -er لگائیں"
+        },
+        {
+          "de": "der Apfel → die Äpfel",
+          "en": "pattern 4: only an umlaut",
+          "ur": "طریقہ 4: صرف اوملاؤٹ"
+        },
+        {
+          "de": "das Auto → die Autos",
+          "en": "pattern 5: add -s",
+          "ur": "طریقہ 5: -s لگائیں"
+        }
+      ]
+    },
+    {
+      "title": "Using the plural: Das sind ...",
+      "title_ur": "جمع کا استعمال: Das sind ...",
+      "explanation": "For one thing we say 'Das ist ein Hund'. For several things we say 'Das sind Hunde' (sein becomes sind). In the plural there is no 'ein': say 'Ich habe Bücher' (I have books) or add a number: 'Ich habe zwei Bücher'. A plural noun is replaced by the pronoun 'sie' (they): 'Wo sind die Bücher? – Sie sind hier.' Some nouns are only used in the plural, such as 'die Eltern' (parents).",
+      "explanation_ur": "ایک چیز کے لیے ہم کہتے ہیں 'Das ist ein Hund'۔ ایک سے زیادہ چیزوں کے لیے کہتے ہیں 'Das sind Hunde' (sein کی شکل sind بن جاتی ہے)۔ جمع میں 'ein' نہیں لگتا: 'Ich habe Bücher' (میرے پاس کتابیں ہیں) کہیں یا عدد لگائیں: 'Ich habe zwei Bücher'۔ جمع اسم کی جگہ ضمیر 'sie' (وہ سب) آتی ہے: 'Wo sind die Bücher؟ – Sie sind hier.'۔ کچھ اسم صرف جمع میں استعمال ہوتے ہیں، جیسے 'die Eltern' (والدین)۔",
+      "examples": [
+        {
+          "de": "Das ist ein Hund. – Das sind Hunde.",
+          "en": "ist becomes sind, no 'ein' in the plural",
+          "ur": "ist کی جگہ sind اور جمع میں 'ein' نہیں"
+        },
+        {
+          "de": "Ich habe zwei Bücher.",
+          "en": "number + plural noun",
+          "ur": "عدد + جمع اسم"
+        },
+        {
+          "de": "Wo sind die Bücher? – Sie sind hier.",
+          "en": "plural nouns are replaced by 'sie'",
+          "ur": "جمع اسم کی جگہ 'sie' آتی ہے"
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Max",
+      "de": "Hast du einen Hund, Ayesha?",
+      "en": "Do you have a dog, Ayesha?",
+      "ur": "عائشہ، کیا تمہارا کتا ہے؟"
+    },
+    {
+      "speaker": "Ayesha",
+      "de": "Nein, aber ich habe zwei Katzen.",
+      "en": "No, but I have two cats.",
+      "ur": "نہیں، لیکن میری دو بلیاں ہیں۔"
+    },
+    {
+      "speaker": "Max",
+      "de": "Zwei Katzen? Super! Wie heißen sie?",
+      "en": "Two cats? Great! What are their names?",
+      "ur": "دو بلیاں؟ بہت خوب! ان کے نام کیا ہیں؟"
+    },
+    {
+      "speaker": "Ayesha",
+      "de": "Sie heißen Momo und Lulu. Und du?",
+      "en": "They are called Momo and Lulu. And you?",
+      "ur": "ان کے نام مومو اور لولو ہیں۔ اور تم؟"
+    },
+    {
+      "speaker": "Max",
+      "de": "Ich habe einen Hund. Er heißt Rex.",
+      "en": "I have a dog. He is called Rex.",
+      "ur": "میرا ایک کتا ہے۔ اس کا نام ریکس ہے۔"
+    },
+    {
+      "speaker": "Ayesha",
+      "de": "Wie alt ist Rex?",
+      "en": "How old is Rex?",
+      "ur": "ریکس کی عمر کتنی ہے؟"
+    },
+    {
+      "speaker": "Max",
+      "de": "Er ist drei Jahre alt. Und wo sind deine Katzen?",
+      "en": "He is three years old. And where are your cats?",
+      "ur": "اس کی عمر تین سال ہے۔ اور تمہاری بلیاں کہاں ہیں؟"
+    },
+    {
+      "speaker": "Ayesha",
+      "de": "Sie sind zu Hause.",
+      "en": "They are at home.",
+      "ur": "وہ گھر پر ہیں۔"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'der Hund'?",
+      "options": [
+        "die Hund",
+        "die Hunde",
+        "die Hunden",
+        "die Hünde"
+      ],
+      "answer": "die Hunde",
+      "explanation": "Hund adds -e in the plural: die Hunde.",
+      "explanation_ur": "Hund کی جمع میں -e لگتا ہے: die Hunde۔",
+      "hint_ur": "آخر میں صرف e لگائیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'das Buch'?",
+      "options": [
+        "Buchs",
+        "Buche",
+        "Bücher",
+        "Büchen"
+      ],
+      "answer": "Bücher",
+      "explanation": "Buch becomes Bücher: -er and an umlaut.",
+      "explanation_ur": "Buch سے Bücher بنتا ہے: -er اور اوملاؤٹ۔",
+      "hint_ur": "اوملاؤٹ والا ü اور آخر میں er۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'die Katze'?",
+      "options": [
+        "Katzes",
+        "Katzen",
+        "Katzer",
+        "Katze"
+      ],
+      "answer": "Katzen",
+      "explanation": "Feminine words ending in -e add -n: die Katzen.",
+      "explanation_ur": "-e پر ختم ہونے والے مؤنث الفاظ میں -n لگتا ہے: die Katzen۔",
+      "hint_ur": "آخر میں n لگائیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'das Fenster'?",
+      "options": [
+        "die Fensters",
+        "die Fenster",
+        "die Fenstern",
+        "die Fenstere"
+      ],
+      "answer": "die Fenster",
+      "explanation": "Fenster does not change in the plural.",
+      "explanation_ur": "Fenster کی جمع میں کوئی تبدیلی نہیں ہوتی۔",
+      "hint_ur": "جمع اور واحد ایک جیسے ہیں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das ist ein Auto. Das sind zwei ____.",
+      "answer": "Autos",
+      "explanation": "Words from other languages often add -s: Autos.",
+      "explanation_ur": "دوسری زبانوں سے آئے الفاظ میں اکثر -s لگتا ہے: Autos۔",
+      "hint_ur": "آخر میں s لگائیں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das ist ein Kind. Das sind drei ____.",
+      "answer": "Kinder",
+      "explanation": "Kind adds -er: Kinder.",
+      "explanation_ur": "Kind میں -er لگتا ہے: Kinder۔",
+      "hint_ur": "آخر میں er لگائیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: These are cats.",
+      "answer": "Das sind Katzen",
+      "acceptable": [
+        "das sind katzen",
+        "Das sind Katzen."
+      ],
+      "explanation": "For the plural we use 'Das sind' without 'ein'.",
+      "explanation_ur": "جمع کے لیے 'Das sind' آتا ہے اور 'ein' نہیں لگتا۔",
+      "hint_ur": "Das سے شروع کریں اور sein کی جمع شکل استعمال کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I have two books.",
+      "answer": "Ich habe zwei Bücher",
+      "acceptable": [
+        "ich habe zwei bücher",
+        "Ich habe zwei Bücher.",
+        "Ich habe zwei Buecher"
+      ],
+      "explanation": "Use the plural 'Bücher' after the number 'zwei'.",
+      "explanation_ur": "عدد 'zwei' کے بعد جمع 'Bücher' استعمال کریں۔",
+      "hint_ur": "Ich habe سے شروع کریں۔"
+    }
+  ]
+}

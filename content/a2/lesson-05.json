@@ -1,0 +1,133 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "title": "Daily Routine & Time (Tagesablauf)",
+  "title_ur": "روزمرہ کا معمول اور وقت (Tagesablauf)",
+  "goal": "Describe your daily routine, tell the time (official and informal), use time expressions and prepositions, and ask and answer 'Wann?' questions.",
+  "goal_ur": "اپنا روزمرہ کا معمول بیان کریں، وقت بتانا سیکھیں (رسمی اور غیررسمی)، وقت کے الفاظ اور prepositions استعمال کریں اور 'Wann؟' کے سوالات پوچھیں اور جواب دیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "aufwachen", "en": "to wake up", "ur": "جاگنا، آنکھ کھلنا", "example_de": "Ich wache um sechs Uhr auf.", "example_en": "I wake up at six o'clock.", "example_ur": "میں چھ بجے جاگتا ہوں۔", "image": "alarm.webp" },
+    { "de": "sich duschen", "en": "to shower", "ur": "شاور لینا", "example_de": "Ich dusche jeden Morgen.", "example_en": "I shower every morning.", "example_ur": "میں ہر صبح شاور لیتا ہوں۔", "image": "shower.webp" },
+    { "de": "frühstücken", "en": "to have breakfast", "ur": "ناشتہ کرنا", "example_de": "Ich frühstücke um sieben Uhr.", "example_en": "I have breakfast at seven o'clock.", "example_ur": "میں سات بجے ناشتہ کرتا ہوں۔", "image": "breakfast.webp" },
+    { "de": "zur Arbeit gehen", "en": "to go to work", "ur": "کام پر جانا", "example_de": "Ich gehe um acht Uhr zur Arbeit.", "example_en": "I go to work at eight o'clock.", "example_ur": "میں آٹھ بجے کام پر جاتا ہوں۔", "image": "work.webp" },
+    { "de": "die Mittagspause", "en": "the lunch break", "ur": "دوپہر کا وقفہ", "example_de": "Die Mittagspause ist um zwölf Uhr.", "example_en": "The lunch break is at twelve o'clock.", "example_ur": "دوپہر کا وقفہ بارہ بجے ہوتا ہے۔" },
+    { "de": "zu Abend essen", "en": "to have dinner", "ur": "رات کا کھانا کھانا", "example_de": "Wir essen um acht Uhr zu Abend.", "example_en": "We have dinner at eight o'clock.", "example_ur": "ہم آٹھ بجے رات کا کھانا کھاتے ہیں۔", "image": "dinner.webp" },
+    { "de": "Es ist halb acht.", "en": "It is half past seven. (literally: half eight)", "ur": "ساڑھے سات بجے ہیں۔ (لفظی: آدھا آٹھ)", "example_de": "Es ist halb acht – also sieben Uhr dreißig.", "example_en": "It is half past seven – that is seven thirty.", "example_ur": "ساڑھے سات بجے ہیں – یعنی سات بج کر تیس منٹ۔", "image": "halfpast.webp" },
+    { "de": "Es ist Viertel nach neun.", "en": "It is quarter past nine.", "ur": "نو بج کر پندرہ منٹ ہوئے ہیں۔", "example_de": "Es ist Viertel nach neun – also neun Uhr fünfzehn.", "example_en": "It is quarter past nine – nine fifteen.", "example_ur": "نو بج کر پندرہ منٹ ہوئے ہیں – یعنی نو پندرہ۔" },
+    { "de": "Es ist Viertel vor zehn.", "en": "It is quarter to ten.", "ur": "دس بجنے میں پندرہ منٹ باقی ہیں۔", "example_de": "Es ist Viertel vor zehn – also neun Uhr fünfundvierzig.", "example_en": "It is quarter to ten – nine forty-five.", "example_ur": "دس بجنے میں پندرہ منٹ باقی – یعنی نو پینتالیس۔" },
+    { "de": "morgens / abends", "en": "in the morning / in the evening", "ur": "صبح کو / شام کو", "example_de": "Morgens dusche ich. Abends sehe ich fern.", "example_en": "In the morning I shower. In the evening I watch TV.", "example_ur": "صبح کو میں شاور لیتا ہوں۔ شام کو ٹی وی دیکھتا ہوں۔" },
+    { "de": "jeden Tag", "en": "every day", "ur": "ہر روز", "example_de": "Ich lerne jeden Tag Deutsch.", "example_en": "I learn German every day.", "example_ur": "میں ہر روز جرمن سیکھتا ہوں۔" },
+    { "de": "manchmal", "en": "sometimes", "ur": "کبھی کبھی", "example_de": "Manchmal gehe ich spazieren.", "example_en": "Sometimes I go for a walk.", "example_ur": "کبھی کبھی میں سیر کو جاتا ہوں۔" },
+    { "de": "zuerst, dann, danach, zuletzt", "en": "first, then, after that, finally", "ur": "پہلے، پھر، اس کے بعد، آخر میں", "example_de": "Zuerst dusche ich, dann frühstücke ich.", "example_en": "First I shower, then I have breakfast.", "example_ur": "پہلے میں شاور لیتا ہوں، پھر ناشتہ کرتا ہوں۔" },
+    { "de": "Wann ...? Um wie viel Uhr ...?", "en": "When? At what time?", "ur": "کب؟ کتنے بجے؟", "example_de": "Wann stehst du auf? – Um sieben Uhr.", "example_en": "When do you get up? – At seven o'clock.", "example_ur": "تم کب اٹھتے ہو؟ – سات بجے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Telling the time: informal and official",
+      "title_ur": "وقت بتانا: غیررسمی اور رسمی",
+      "explanation": "Germany uses two systems. The informal (spoken) system: use the clock face with halb (half past), Viertel nach (quarter past) and Viertel vor (quarter to). Note: 'halb acht' means half past SEVEN (halfway TO eight), not half past eight. The official system (timetables, radio, announcements): count from 0 to 24 and read minutes straight: 'neun Uhr fünfzehn' (09:15), 'einundzwanzig Uhr dreißig' (21:30). To ask the time: 'Wie viel Uhr ist es?' or 'Wie spät ist es?'",
+      "explanation_ur": "جرمنی میں دو نظام ہیں۔ غیررسمی (بولنے کا) نظام: گھڑی کے ہندسوں سے halb (آدھا)، Viertel nach (پندرہ منٹ بعد) اور Viertel vor (پندرہ منٹ پہلے) استعمال کریں۔ نوٹ: 'halb acht' کا مطلب ساڑھے سات ہے (آٹھ کی طرف آدھا)، ساڑھے آٹھ نہیں۔ رسمی نظام (ٹائم ٹیبل، ریڈیو، اعلانات): 0 سے 24 تک گنیں اور منٹ سیدھے بولیں: 'neun Uhr fünfzehn' (09:15)، 'einundzwanzig Uhr dreißig' (21:30)۔ وقت پوچھنے کے لیے: 'Wie viel Uhr ist es؟' یا 'Wie spät ist es؟'",
+      "examples": [
+        { "de": "halb acht = 7:30", "en": "half eight = half past SEVEN, not eight", "ur": "halb acht = ساڑھے سات (آٹھ نہیں)" },
+        { "de": "Viertel nach neun = 9:15", "en": "quarter past nine", "ur": "نو بج کر پندرہ منٹ" },
+        { "de": "Viertel vor zehn = 9:45", "en": "quarter to ten", "ur": "دس بجنے میں پندرہ منٹ باقی" },
+        { "de": "21:30 = einundzwanzig Uhr dreißig", "en": "official time (24-hour)", "ur": "رسمی وقت (24 گھنٹے)" }
+      ]
+    },
+    {
+      "title": "Time expressions and word order",
+      "title_ur": "وقت کے الفاظ اور جملے کی ترتیب",
+      "explanation": "Common time adverbs: morgens (in the mornings), mittags (at midday), abends (in the evenings), nachts (at night), jeden Tag (every day), manchmal (sometimes), immer (always), nie (never), zuerst (first), dann (then), danach (after that), zuletzt / schließlich (finally). When a time expression is the FIRST word in a sentence, the subject and verb must swap: 'Morgens dusche ich.' (In the morning I shower.) This is called inversion. Use 'um' with a clock time (um sieben Uhr), 'am' with days (am Montag), and 'im' with months and seasons (im Juli, im Sommer).",
+      "explanation_ur": "وقت کے عام الفاظ: morgens (صبح کو)، mittags (دوپہر کو)، abends (شام کو)، nachts (رات کو)، jeden Tag (ہر روز)، manchmal (کبھی کبھی)، immer (ہمیشہ)، nie (کبھی نہیں)، zuerst (پہلے)، dann (پھر)، danach (اس کے بعد)، zuletzt / schließlich (آخر میں)۔ جب وقت کا لفظ جملے میں سب سے پہلے آئے تو subject اور verb کی جگہ بدل جاتی ہے: 'Morgens dusche ich.' (صبح کو میں شاور لیتا ہوں)۔ اسے inversion کہتے ہیں۔ گھڑی کے وقت کے ساتھ 'um'، دنوں کے ساتھ 'am' اور مہینوں اور موسموں کے ساتھ 'im' استعمال کریں۔",
+      "examples": [
+        { "de": "Ich stehe um sieben auf.", "en": "normal order: subject first", "ur": "عام ترتیب: subject پہلے" },
+        { "de": "Morgens stehe ich um sieben auf.", "en": "inversion: verb before subject after the time word", "ur": "inversion: وقت کے لفظ کے بعد فعل پہلے" },
+        { "de": "am Montag / im Juli / im Sommer", "en": "am + day, im + month / season", "ur": "am + دن، im + مہینہ / موسم" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Max, wie ist dein Tagesablauf?", "en": "Max, what is your daily routine?", "ur": "میکس، تمہارا روزمرہ کا معمول کیا ہے؟" },
+    { "speaker": "Max", "de": "Zuerst wache ich um sechs Uhr auf. Dann dusche ich.", "en": "First I wake up at six o'clock. Then I shower.", "ur": "پہلے میں چھ بجے جاگتا ہوں۔ پھر شاور لیتا ہوں۔" },
+    { "speaker": "Anna", "de": "Um wie viel Uhr frühstückst du?", "en": "At what time do you have breakfast?", "ur": "تم کتنے بجے ناشتہ کرتے ہو؟" },
+    { "speaker": "Max", "de": "Ich frühstücke um halb sieben. Das ist sechs Uhr dreißig.", "en": "I have breakfast at half past six. That is six thirty.", "ur": "میں ساڑھے چھ بجے ناشتہ کرتا ہوں۔ یعنی چھ بج کر تیس منٹ پر۔" },
+    { "speaker": "Anna", "de": "So früh! Ich frühstücke um Viertel nach acht.", "en": "So early! I have breakfast at quarter past eight.", "ur": "اتنی جلدی! میں آٹھ بج کر پندرہ منٹ پر ناشتہ کرتی ہوں۔" },
+    { "speaker": "Max", "de": "Wann gehst du zur Arbeit?", "en": "When do you go to work?", "ur": "تم کب کام پر جاتی ہو؟" },
+    { "speaker": "Anna", "de": "Ich gehe um neun Uhr zur Arbeit. Abends esse ich um Viertel vor acht zu Abend.", "en": "I go to work at nine o'clock. In the evening I have dinner at quarter to eight.", "ur": "میں نو بجے کام پر جاتی ہوں۔ شام کو میں آٹھ بجنے میں پندرہ منٹ پر رات کا کھانا کھاتی ہوں۔" },
+    { "speaker": "Max", "de": "Dann sehen wir manchmal zusammen fern.", "en": "Then we sometimes watch TV together.", "ur": "پھر ہم کبھی کبھی ساتھ ٹی وی دیکھتے ہیں۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What time is 'halb acht'?",
+      "options": ["8:00", "8:30", "7:30", "7:00"],
+      "answer": "7:30",
+      "explanation": "'halb acht' means halfway TO eight, so it is 7:30.",
+      "explanation_ur": "'halb acht' کا مطلب آٹھ کی طرف آدھا راستہ یعنی 7:30 ہے۔",
+      "hint_ur": "halb acht = آٹھ سے آدھا گھنٹہ پہلے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What time is 'Viertel vor zehn'?",
+      "options": ["10:15", "9:45", "10:45", "9:15"],
+      "answer": "9:45",
+      "explanation": "'vor' means before, so quarter before ten = 9:45.",
+      "explanation_ur": "'vor' کا مطلب پہلے ہے، اس لیے دس سے پندرہ منٹ پہلے = 9:45۔",
+      "hint_ur": "vor = پہلے، یعنی دس سے پندرہ منٹ کم۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence uses correct inversion?",
+      "options": ["Morgens ich dusche.", "Morgens dusche ich.", "Morgens ich dusche mich.", "Ich morgens dusche."],
+      "answer": "Morgens dusche ich.",
+      "explanation": "When a time word starts the sentence, verb comes before subject.",
+      "explanation_ur": "جب وقت کا لفظ جملے کے شروع میں ہو تو فعل subject سے پہلے آتا ہے۔",
+      "hint_ur": "وقت کا لفظ پہلے، پھر فعل، پھر subject۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which preposition goes with a day: '____ Montag'?",
+      "options": ["um", "im", "am", "in"],
+      "answer": "am",
+      "explanation": "Use 'am' with days of the week: am Montag.",
+      "explanation_ur": "دنوں کے ساتھ 'am' استعمال ہوتا ہے: am Montag۔",
+      "hint_ur": "دن کے ساتھ am۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich gehe ____ neun Uhr zur Arbeit.",
+      "answer": "um",
+      "explanation": "Use 'um' with clock times.",
+      "explanation_ur": "گھڑی کے وقت کے ساتھ 'um' استعمال ہوتا ہے۔",
+      "hint_ur": "گھڑی کے وقت کے ساتھ um۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Zuerst frühstücke ich, ____ gehe ich zur Arbeit.",
+      "answer": "dann",
+      "explanation": "'dann' means then / after that.",
+      "explanation_ur": "'dann' کا مطلب پھر / اس کے بعد ہے۔",
+      "hint_ur": "پہلے کے بعد والا لفظ۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: At what time do you get up?",
+      "answer": "Um wie viel Uhr stehst du auf",
+      "acceptable": ["um wie viel uhr stehst du auf", "Um wie viel Uhr stehst du auf?", "Wann stehst du auf", "wann stehst du auf"],
+      "explanation": "'Um wie viel Uhr?' or 'Wann?' ask for a time.",
+      "explanation_ur": "'Um wie viel Uhr؟' یا 'Wann؟' وقت پوچھنے کے لیے ہیں۔",
+      "hint_ur": "Um wie viel Uhr سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: First I shower, then I have breakfast.",
+      "answer": "Zuerst dusche ich, dann frühstücke ich",
+      "acceptable": ["zuerst dusche ich, dann frühstücke ich", "Zuerst dusche ich, dann frühstücke ich.", "Zuerst dusche ich dann frühstücke ich"],
+      "explanation": "'zuerst' and 'dann' both cause inversion.",
+      "explanation_ur": "'zuerst' اور 'dann' دونوں inversion کراتے ہیں۔",
+      "hint_ur": "Zuerst + فعل + ich سے شروع کریں۔"
+    }
+  ]
+}

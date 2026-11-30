@@ -1,0 +1,238 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "title": "Mini Test: Review of A2 Lessons 1-8",
+  "title_ur": "مختصر امتحان: A2 اسباق 1 تا 8 کا جائزہ",
+  "goal": "Review separable verbs, modal verbs, cases, time, directions, shopping and health, and test yourself with 20 questions.",
+  "goal_ur": "separable verbs، modal verbs، cases، وقت، راستہ، خریداری اور صحت کا جائزہ لیں اور 20 سوالات سے خود کو آزمائیں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "aufstehen / anrufen / einkaufen", "en": "to get up / to call / to go shopping", "ur": "اٹھنا / فون کرنا / خریداری کرنا", "example_de": "Ich stehe auf. Ich rufe an. Ich kaufe ein.", "example_en": "I get up. I call. I go shopping.", "example_ur": "میں اٹھتا ہوں۔ میں فون کرتا ہوں۔ میں خریداری کرتا ہوں۔" },
+    { "de": "können / müssen / dürfen", "en": "can / must / may", "ur": "سکنا / لازمی / اجازت ہونا", "example_de": "Ich kann kommen. Ich muss gehen. Darf ich bleiben?", "example_en": "I can come. I must go. May I stay?", "example_ur": "میں آ سکتا ہوں۔ مجھے جانا ہے۔ کیا میں رہ سکتا ہوں؟" },
+    { "de": "den Mann / die Frau / das Kind", "en": "the man / the woman / the child (accusative)", "ur": "آدمی کو / عورت کو / بچے کو (accusative)", "example_de": "Ich sehe den Mann, die Frau, das Kind.", "example_en": "I see the man, the woman, the child.", "example_ur": "میں آدمی کو، عورت کو، بچے کو دیکھتا ہوں۔" },
+    { "de": "dem Mann / der Frau / dem Kind", "en": "the man / the woman / the child (dative)", "ur": "آدمی کو / عورت کو / بچے کو (dative)", "example_de": "Ich helfe dem Mann, der Frau, dem Kind.", "example_en": "I help the man, the woman, the child.", "example_ur": "میں آدمی کی، عورت کی، بچے کی مدد کرتا ہوں۔" },
+    { "de": "halb acht / Viertel nach neun / Viertel vor zehn", "en": "7:30 / 9:15 / 9:45", "ur": "ساڑھے سات / نو پندرہ / دس بجنے میں پندرہ", "example_de": "Es ist halb acht.", "example_en": "It is half past seven.", "example_ur": "ساڑھے سات بجے ہیں۔" },
+    { "de": "geradeaus / links / rechts", "en": "straight ahead / left / right", "ur": "سیدھا / بائیں / دائیں", "example_de": "Gehen Sie geradeaus, dann links.", "example_en": "Go straight ahead, then left.", "example_ur": "سیدھے چلیں، پھر بائیں مڑیں۔" },
+    { "de": "zum Bahnhof / zur Haltestelle", "en": "to the station / to the stop", "ur": "اسٹیشن تک / اسٹاپ تک", "example_de": "Wie komme ich zum Bahnhof?", "example_en": "How do I get to the station?", "example_ur": "اسٹیشن تک کیسے جاؤں؟" },
+    { "de": "Was kostet das? / billiger / teurer", "en": "How much does it cost? / cheaper / more expensive", "ur": "قیمت کیا ہے؟ / سستا / مہنگا", "example_de": "Was kostet das? – Das ist billiger!", "example_en": "How much does it cost? – That is cheaper!", "example_ur": "قیمت کیا ہے؟ – یہ سستا ہے!" },
+    { "de": "Darf ich das anprobieren?", "en": "May I try this on?", "ur": "کیا میں اسے پہن کر دیکھ سکتا ہوں؟", "example_de": "Darf ich das anprobieren? – Ja, die Kabinen sind dort.", "example_en": "May I try this on? – Yes, the fitting rooms are there.", "example_ur": "کیا میں اسے پہن کر دیکھ سکتا ہوں؟ – جی ہاں، فٹنگ رومز وہاں ہیں۔" },
+    { "de": "Mein Kopf tut weh. / Ich habe Fieber.", "en": "My head hurts. / I have a fever.", "ur": "میرے سر میں درد ہے۔ / مجھے بخار ہے۔", "example_de": "Mein Kopf tut weh und ich habe Fieber.", "example_en": "My head hurts and I have a fever.", "example_ur": "میرے سر میں درد ہے اور مجھے بخار ہے۔" },
+    { "de": "Seit wann ...? / seit zwei Tagen", "en": "Since when? / for two days", "ur": "کب سے؟ / دو دن سے", "example_de": "Seit wann haben Sie Schmerzen? – Seit zwei Tagen.", "example_en": "Since when have you had pain? – For two days.", "example_ur": "درد کب سے ہے؟ – دو دن سے۔" },
+    { "de": "Ich möchte einen Termin machen.", "en": "I would like to make an appointment.", "ur": "میں اپائنٹمنٹ لینا چاہتا ہوں۔", "example_de": "Ich möchte einen Termin beim Arzt machen.", "example_en": "I would like to make an appointment with the doctor.", "example_ur": "میں ڈاکٹر سے اپائنٹمنٹ لینا چاہتا ہوں۔" },
+    { "de": "in der Stadt (Wo?) / in die Stadt (Wohin?)", "en": "in the city (location) / into the city (movement)", "ur": "شہر میں (کہاں؟) / شہر میں جانا (کہاں کو؟)", "example_de": "Ich bin in der Stadt. Ich gehe in die Stadt.", "example_en": "I am in the city. I go into the city.", "example_ur": "میں شہر میں ہوں۔ میں شہر جا رہا ہوں۔" },
+    { "de": "mit dem Bus / zu Fuß", "en": "by bus / on foot", "ur": "بس سے / پیدل", "example_de": "Ich fahre mit dem Bus oder gehe zu Fuß.", "example_en": "I travel by bus or go on foot.", "example_ur": "میں بس سے جاتا ہوں یا پیدل چلتا ہوں۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Review: separable verbs, modals and cases",
+      "title_ur": "جائزہ: separable verbs، modals اور cases",
+      "explanation": "Separable verb: main verb in second position, prefix at the end. Negation: 'nicht' before the prefix. Modal verb: modal in second position, infinitive at the very end. Cases: nominative (subject), accusative (direct object — only der changes to den), dative (indirect object and after mit, bei, nach, aus, von, zu, seit — der→dem, die→der, das→dem). Two-way prepositions (an, auf, in, ...): accusative for movement (Wohin?), dative for location (Wo?).",
+      "explanation_ur": "Separable verb: بنیادی فعل دوسرے نمبر پر، prefix آخر میں۔ نفی: 'nicht' prefix سے پہلے۔ Modal verb: modal دوسرے نمبر پر، infinitive بالکل آخر میں۔ Cases: nominative (subject)، accusative (direct object — صرف der سے den)، dative (indirect object اور mit، bei، nach، aus، von، zu، seit کے بعد — der→dem، die→der، das→dem)۔ دو طرفہ prepositions (an، auf، in ...): حرکت کے لیے accusative (Wohin؟)، جگہ کے لیے dative (Wo؟)۔",
+      "examples": [
+        { "de": "Ich stehe nicht auf. / Ich kann nicht kommen.", "en": "nicht before prefix / before infinitive", "ur": "nicht prefix سے پہلے / infinitive سے پہلے" },
+        { "de": "Ich sehe den Mann. (acc.) / Ich helfe dem Mann. (dat.)", "en": "accusative vs dative: der → den / dem", "ur": "accusative بنام dative: der → den / dem" },
+        { "de": "Ich gehe in die Stadt. (acc.) / Ich bin in der Stadt. (dat.)", "en": "movement (acc.) vs location (dat.)", "ur": "حرکت (acc.) بنام جگہ (dat.)" }
+      ]
+    },
+    {
+      "title": "Review: comparatives, time and health expressions",
+      "title_ur": "جائزہ: موازنہ، وقت اور صحت کے الفاظ",
+      "explanation": "Comparatives: add -er (billiger, größer); irregular: gut → besser, viel → mehr. Time: um (at a clock time), am (days), im (months/seasons); inversion when time word starts the sentence. Health: body part + tut/tun weh; 'Ich habe Fieber/Husten'; seit + dative for how long (seit zwei Tagen, seit einer Woche). Shopping: Was kostet das?, separable verbs anprobieren and umtauschen, comparative adjectives for comparing.",
+      "explanation_ur": "موازنہ: -er لگائیں (billiger, größer)؛ بے قاعدہ: gut → besser، viel → mehr۔ وقت: um (گھڑی کے وقت)، am (دن)، im (مہینے/موسم)؛ جملے کے شروع میں وقت کا لفظ ہو تو inversion۔ صحت: جسم کا عضو + tut/tun weh؛ 'Ich habe Fieber/Husten'؛ کتنے عرصے سے کے لیے seit + dative (seit zwei Tagen، seit einer Woche)۔ خریداری: Was kostet das؟، separable verbs anprobieren اور umtauschen، موازنہ کے لیے comparative adjectives۔",
+      "examples": [
+        { "de": "Das ist billiger als das andere.", "en": "comparative + als", "ur": "موازنہ + als" },
+        { "de": "Morgens stehe ich um sieben auf.", "en": "time word first → inversion", "ur": "وقت کا لفظ پہلے → inversion" },
+        { "de": "Ich habe seit einer Woche Husten.", "en": "seit + feminine dative", "ur": "seit + مؤنث dative" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Ich fühle mich heute nicht gut. Mein Rücken tut weh.", "en": "I do not feel well today. My back hurts.", "ur": "میں آج ٹھیک محسوس نہیں کر رہا۔ میری کمر میں درد ہے۔" },
+    { "speaker": "Anna", "de": "Seit wann hast du die Rückenschmerzen?", "en": "Since when have you had the back pain?", "ur": "کمر کا درد کب سے ہے؟" },
+    { "speaker": "Max", "de": "Seit drei Tagen. Ich muss zum Arzt gehen.", "en": "For three days. I have to go to the doctor.", "ur": "تین دن سے۔ مجھے ڈاکٹر کے پاس جانا ہے۔" },
+    { "speaker": "Anna", "de": "Ich kann dir helfen. Die Praxis ist in der Nähe.", "en": "I can help you. The surgery is nearby.", "ur": "میں تمہاری مدد کر سکتی ہوں۔ کلینک قریب ہے۔" },
+    { "speaker": "Max", "de": "Wie komme ich dahin? Fährt ein Bus?", "en": "How do I get there? Does a bus go there?", "ur": "وہاں کیسے جاؤں؟ کیا کوئی بس جاتی ہے؟" },
+    { "speaker": "Anna", "de": "Nein, aber es ist nicht weit. Geh geradeaus und dann links.", "en": "No, but it is not far. Go straight and then left.", "ur": "نہیں، لیکن زیادہ دور نہیں۔ سیدھے چلو پھر بائیں مڑو۔" },
+    { "speaker": "Max", "de": "Danke! Darf ich nachher mit dir einkaufen gehen?", "en": "Thank you! May I go shopping with you afterwards?", "ur": "شکریہ! کیا میں بعد میں تمہارے ساتھ خریداری کر سکتا ہوں؟" },
+    { "speaker": "Anna", "de": "Natürlich! Ich möchte ein Hemd kaufen. Ich suche etwas Billigeres.", "en": "Of course! I want to buy a shirt. I am looking for something cheaper.", "ur": "بالکل! میں ایک قمیص خریدنا چاہتی ہوں۔ مجھے کچھ سستا چاہیے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Where does the prefix go in a separable verb sentence?",
+      "options": ["second position", "right after the subject", "at the very end", "before 'nicht'"],
+      "answer": "at the very end",
+      "explanation": "Separable prefix goes to the very end: Ich stehe auf.",
+      "explanation_ur": "Separable prefix بالکل آخر میں جاتا ہے: Ich stehe auf۔",
+      "hint_ur": "prefix آخر میں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich ____ heute nicht kommen.' (können)",
+      "options": ["kann", "kannst", "können", "könnt"],
+      "answer": "kann",
+      "explanation": "With 'ich' the modal form is 'kann'.",
+      "explanation_ur": "'ich' کے ساتھ modal کی شکل 'kann' ہے۔",
+      "hint_ur": "ich کے ساتھ kann۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich sehe ____ Mann.'",
+      "options": ["der", "die", "den", "dem"],
+      "answer": "den",
+      "explanation": "Direct object (accusative): der Mann → den Mann.",
+      "explanation_ur": "Direct object (accusative): der Mann → den Mann۔",
+      "hint_ur": "مذکر accusative = den۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich helfe ____ Frau.'",
+      "options": ["die", "den", "der", "dem"],
+      "answer": "der",
+      "explanation": "helfen takes dative; die Frau → der Frau in dative.",
+      "explanation_ur": "helfen dative لیتا ہے؛ die Frau → dative میں der Frau۔",
+      "hint_ur": "مؤنث dative = der۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What time is 'halb neun'?",
+      "options": ["9:30", "8:30", "9:00", "8:00"],
+      "answer": "8:30",
+      "explanation": "'halb neun' = halfway TO nine = 8:30.",
+      "explanation_ur": "'halb neun' = نو کی طرف آدھا راستہ = 8:30۔",
+      "hint_ur": "halb + عدد = اس عدد سے ایک کم بجے اور 30 منٹ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which preposition goes with a month: '____ Juli'?",
+      "options": ["am", "um", "im", "in"],
+      "answer": "im",
+      "explanation": "Use 'im' with months and seasons: im Juli.",
+      "explanation_ur": "مہینوں اور موسموں کے ساتھ 'im' استعمال ہوتا ہے: im Juli۔",
+      "hint_ur": "مہینے کے ساتھ im۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'Ich gehe ____ Stadt.' (movement)",
+      "options": ["in die", "in der", "in den", "in dem"],
+      "answer": "in die",
+      "explanation": "Movement (Wohin?): accusative. Die Stadt stays die.",
+      "explanation_ur": "حرکت (Wohin؟): accusative۔ die Stadt وہی رہتا ہے۔",
+      "hint_ur": "حرکت = accusative = die (مؤنث)۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the comparative of 'groß'?",
+      "options": ["großer", "größer", "mehr groß", "größte"],
+      "answer": "größer",
+      "explanation": "groß gets an umlaut and -er: größer.",
+      "explanation_ur": "groß میں اوملاؤٹ آ جاتا ہے اور -er لگتا ہے: größer۔",
+      "hint_ur": "اوملاؤٹ + er۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Darf ich das ____? (anprobieren)",
+      "answer": "anprobieren",
+      "explanation": "Separable verb: prefix stays attached in infinitive; it goes to the end of the sentence.",
+      "explanation_ur": "Separable verb: infinitive میں جڑا رہتا ہے اور جملے کے آخر میں آتا ہے۔",
+      "hint_ur": "پورا لفظ آخر میں آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich fahre mit ____ Bus. (the)",
+      "answer": "dem",
+      "explanation": "'mit' takes dative; der Bus → dem Bus.",
+      "explanation_ur": "'mit' dative لیتا ہے؛ der Bus → dem Bus۔",
+      "hint_ur": "mit + مذکر = dem۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'My stomach hurts'?",
+      "options": ["Ich habe Bauch.", "Mein Bauch tut weh.", "Mein Bauch macht schlecht.", "Ich bin Bauchschmerzen."],
+      "answer": "Mein Bauch tut weh.",
+      "explanation": "Body part as subject + tut weh.",
+      "explanation_ur": "جسم کا عضو subject کے طور پر + tut weh۔",
+      "hint_ur": "wehtun کا صحیح استعمال۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Seit ____ Tagen habe ich Fieber. (two)",
+      "answer": "zwei",
+      "explanation": "'zwei Tagen' (dative plural of Tag) needs no article.",
+      "explanation_ur": "'zwei Tagen' (Tag کی جمع dative) میں article نہیں لگتا۔",
+      "hint_ur": "عدد 2۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'nicht dürfen' means ...",
+      "options": ["do not need to", "not allowed to", "cannot", "do not want to"],
+      "answer": "not allowed to",
+      "explanation": "'nicht dürfen' = forbidden, not allowed.",
+      "explanation_ur": "'nicht dürfen' = ممنوع، اجازت نہیں۔",
+      "hint_ur": "dürfen = اجازت ہونا۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Wie viel Uhr ist es?' mean?",
+      "options": ["What time do you get up?", "What time is it?", "Since when?", "How long does it take?"],
+      "answer": "What time is it?",
+      "explanation": "'Wie viel Uhr ist es?' asks for the current time.",
+      "explanation_ur": "'Wie viel Uhr ist es؟' موجودہ وقت پوچھنے کے لیے ہے۔",
+      "hint_ur": "Uhr = گھڑی / وقت۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Zuerst dusche ich, ____ frühstücke ich.",
+      "answer": "dann",
+      "explanation": "'dann' means then / after that.",
+      "explanation_ur": "'dann' کا مطلب پھر / اس کے بعد ہے۔",
+      "hint_ur": "پھر کے لیے چار حروف کا لفظ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'zum' mean?",
+      "options": ["zu + die", "zu + das", "zu + dem", "zu + den"],
+      "answer": "zu + dem",
+      "explanation": "'zum' is a contraction of 'zu + dem'.",
+      "explanation_ur": "'zum' درحقیقت 'zu + dem' کا مختصر ہے۔",
+      "hint_ur": "zum = zu + dem۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: I have to go to the doctor.",
+      "answer": "Ich muss zum Arzt gehen",
+      "acceptable": ["ich muss zum arzt gehen", "Ich muss zum Arzt gehen.", "Ich muss zu dem Arzt gehen"],
+      "explanation": "müssen + zum Arzt (zu + dem) + infinitive at the end.",
+      "explanation_ur": "müssen + zum Arzt (zu + dem) + آخر میں infinitive۔",
+      "hint_ur": "Ich muss سے شروع، gehen آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: I would like to exchange this.",
+      "answer": "Ich möchte das umtauschen",
+      "acceptable": ["ich möchte das umtauschen", "Ich möchte das umtauschen."],
+      "explanation": "möchten + accusative (das) + separable verb infinitive at the end.",
+      "explanation_ur": "möchten + accusative (das) + separable verb infinitive آخر میں۔",
+      "hint_ur": "Ich möchte das سے شروع۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: Turn right at the traffic light.",
+      "answer": "Biegen Sie an der Ampel rechts ab",
+      "acceptable": ["biegen sie an der ampel rechts ab", "Biegen Sie an der Ampel rechts ab.", "An der Ampel biegen Sie rechts ab"],
+      "explanation": "Formal imperative with separable verb; Ampel (die) → an der Ampel (dative location).",
+      "explanation_ur": "رسمی imperative اور separable verb؛ Ampel (die) → an der Ampel (dative جگہ)۔",
+      "hint_ur": "Biegen Sie سے شروع، ab آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: I have been learning German for one year.",
+      "answer": "Ich lerne seit einem Jahr Deutsch",
+      "acceptable": ["ich lerne seit einem jahr deutsch", "Ich lerne seit einem Jahr Deutsch.", "Seit einem Jahr lerne ich Deutsch", "seit einem jahr lerne ich deutsch"],
+      "explanation": "seit + einem Jahr (neuter dative); present tense (ongoing action).",
+      "explanation_ur": "seit + einem Jahr (نیوٹر dative)؛ present tense (جاری عمل)۔",
+      "hint_ur": "seit + einem Jahr (نیوٹر dative)۔"
+    }
+  ]
+}

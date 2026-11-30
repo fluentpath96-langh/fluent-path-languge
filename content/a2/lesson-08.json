@@ -1,0 +1,132 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "title": "At the Doctor & Body Parts (Beim Arzt)",
+  "title_ur": "ڈاکٹر کے پاس اور جسم کے اعضاء (Beim Arzt)",
+  "goal": "Name body parts, describe symptoms, make a doctor's appointment, and understand basic medical advice.",
+  "goal_ur": "جسم کے اعضاء کے نام سیکھیں، علامات بیان کریں، ڈاکٹر سے اپائنٹمنٹ لیں اور بنیادی طبی مشورہ سمجھیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Kopf", "en": "the head", "ur": "سر", "example_de": "Mein Kopf tut weh.", "example_en": "My head hurts.", "example_ur": "میرے سر میں درد ہے۔", "image": "head.webp" },
+    { "de": "der Bauch", "en": "the stomach, the belly", "ur": "پیٹ", "example_de": "Mein Bauch tut weh.", "example_en": "My stomach hurts.", "example_ur": "میرے پیٹ میں درد ہے۔" },
+    { "de": "der Rücken", "en": "the back", "ur": "پشت، کمر", "example_de": "Mein Rücken tut weh.", "example_en": "My back hurts.", "example_ur": "میری کمر میں درد ہے۔", "image": "back.webp" },
+    { "de": "der Hals", "en": "the throat, the neck", "ur": "گلا، گردن", "example_de": "Mein Hals tut weh.", "example_en": "My throat hurts.", "example_ur": "میرے گلے میں درد ہے۔" },
+    { "de": "das Ohr, die Ohren", "en": "the ear, the ears", "ur": "کان، کان (جمع)", "example_de": "Meine Ohren tun weh.", "example_en": "My ears hurt.", "example_ur": "میرے کانوں میں درد ہے۔" },
+    { "de": "der Arm, die Arme", "en": "the arm, the arms", "ur": "بازو، بازو (جمع)", "example_de": "Mein Arm tut weh.", "example_en": "My arm hurts.", "example_ur": "میرے بازو میں درد ہے۔", "image": "body.webp" },
+    { "de": "das Bein, die Beine", "en": "the leg, the legs", "ur": "ٹانگ، ٹانگیں", "example_de": "Mein Bein tut weh.", "example_en": "My leg hurts.", "example_ur": "میری ٹانگ میں درد ہے۔" },
+    { "de": "Ich habe Fieber.", "en": "I have a fever.", "ur": "مجھے بخار ہے۔", "example_de": "Ich habe Fieber und Halsschmerzen.", "example_en": "I have a fever and a sore throat.", "example_ur": "مجھے بخار ہے اور گلے میں درد ہے۔", "image": "fever.webp" },
+    { "de": "Ich habe Husten.", "en": "I have a cough.", "ur": "مجھے کھانسی ہے۔", "example_de": "Ich habe Husten und Schnupfen.", "example_en": "I have a cough and a cold.", "example_ur": "مجھے کھانسی اور نزلہ ہے۔", "image": "cough.webp" },
+    { "de": "Ich fühle mich nicht gut.", "en": "I do not feel well.", "ur": "میں ٹھیک محسوس نہیں کر رہا۔", "example_de": "Ich fühle mich heute nicht gut.", "example_en": "I do not feel well today.", "example_ur": "میں آج ٹھیک محسوس نہیں کر رہا۔" },
+    { "de": "Ich möchte einen Termin machen.", "en": "I would like to make an appointment.", "ur": "میں اپائنٹمنٹ لینا چاہتا ہوں۔", "example_de": "Ich möchte einen Termin beim Arzt machen.", "example_en": "I would like to make an appointment with the doctor.", "example_ur": "میں ڈاکٹر سے اپائنٹمنٹ لینا چاہتا ہوں۔", "image": "appointment.webp" },
+    { "de": "das Rezept", "en": "the prescription", "ur": "نسخہ، پرچی", "example_de": "Der Arzt schreibt ein Rezept.", "example_en": "The doctor writes a prescription.", "example_ur": "ڈاکٹر نسخہ لکھتے ہیں۔", "image": "prescription.webp" },
+    { "de": "die Tablette, die Tabletten", "en": "the tablet, the tablets", "ur": "گولی، گولیاں", "example_de": "Nehmen Sie dreimal täglich eine Tablette.", "example_en": "Take one tablet three times a day.", "example_ur": "دن میں تین بار ایک گولی لیں۔" },
+    { "de": "Seit wann haben Sie die Schmerzen?", "en": "Since when have you had the pain?", "ur": "آپ کو یہ درد کب سے ہے؟", "example_de": "Seit wann haben Sie die Schmerzen? – Seit zwei Tagen.", "example_en": "Since when have you had the pain? – For two days.", "example_ur": "یہ درد کب سے ہے؟ – دو دن سے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Saying what hurts: wehtun and body parts",
+      "title_ur": "درد بتانا: wehtun اور جسم کے اعضاء",
+      "explanation": "The separable verb 'wehtun' (to hurt) is the most common way to describe pain. The subject is the body part, not the person: 'Mein Kopf tut weh.' (literally: My head does hurt.) For several things use the plural: 'Meine Ohren tun weh.' The possessive 'mein/meine' follows the same rules as before: mein Kopf (der Kopf), mein Ohr (das Ohr), meine Hand (die Hand), meine Ohren (plural). An alternative is 'Ich habe Kopfschmerzen' (I have a headache), formed by adding -schmerzen (pains) to the body part.",
+      "explanation_ur": "Separable verb 'wehtun' (تکلیف دینا) درد بیان کرنے کا سب سے عام طریقہ ہے۔ جملے میں subject شخص نہیں بلکہ جسم کا عضو ہوتا ہے: 'Mein Kopf tut weh.' (لفظی: میرا سر تکلیف کرتا ہے)۔ ایک سے زیادہ کے لیے جمع استعمال کریں: 'Meine Ohren tun weh.'۔ 'mein/meine' کے اصول پہلے جیسے: mein Kopf (der Kopf)، mein Ohr (das Ohr)، meine Hand (die Hand)، meine Ohren (جمع)۔ ایک متبادل طریقہ: 'Ich habe Kopfschmerzen' (مجھے سر درد ہے)، جسم کے عضو کے ساتھ -schmerzen لگا کر بنتا ہے۔",
+      "examples": [
+        { "de": "Mein Kopf tut weh.", "en": "body part as subject + tut weh", "ur": "جسم کا عضو subject کے طور پر + tut weh" },
+        { "de": "Meine Ohren tun weh.", "en": "plural: tun weh", "ur": "جمع: tun weh" },
+        { "de": "Ich habe Kopfschmerzen / Rückenschmerzen.", "en": "body part + -schmerzen", "ur": "جسم کا عضو + -schmerzen" }
+      ]
+    },
+    {
+      "title": "seit + dative: how long something has been going on",
+      "title_ur": "seit + dative: کب سے",
+      "explanation": "Use 'seit' + dative to say how long something has been happening and is still going on now. 'Seit wann ...?' asks since when. Time expressions with 'seit': seit einem Tag (for one day), seit zwei Tagen (for two days), seit einer Woche (for one week), seit einem Monat (for one month), seit einem Jahr (for one year). Note: 'Tag' is der, so 'einem Tag' (dative); 'Woche' is die, so 'einer Woche' (dative feminine).",
+      "explanation_ur": "'seit' + dative اس بات کے لیے استعمال ہوتا ہے کہ کوئی چیز کب سے ہو رہی ہے اور ابھی تک جاری ہے۔ 'Seit wann ...؟' کب سے پوچھنے کے لیے ہے۔ 'seit' کے ساتھ وقت کے الفاظ: seit einem Tag (ایک دن سے)، seit zwei Tagen (دو دن سے)، seit einer Woche (ایک ہفتے سے)، seit einem Monat (ایک مہینے سے)، seit einem Jahr (ایک سال سے)۔ نوٹ: 'Tag' der والا ہے، اس لیے 'einem Tag' (dative)؛ 'Woche' die والی ہے، اس لیے 'einer Woche' (dative مؤنث)۔",
+      "examples": [
+        { "de": "Seit wann haben Sie Fieber? – Seit zwei Tagen.", "en": "seit + dative: for two days", "ur": "seit + dative: دو دن سے" },
+        { "de": "Ich habe seit einer Woche Husten.", "en": "einer Woche: feminine dative", "ur": "einer Woche: مؤنث dative" },
+        { "de": "Ich lerne seit einem Jahr Deutsch.", "en": "einem Jahr: neuter dative", "ur": "einem Jahr: نیوٹر dative" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Arzthelferin", "de": "Praxis Dr. Müller, guten Tag!", "en": "Dr. Müller's surgery, good day!", "ur": "ڈاکٹر مُلر کلینک، دن بخیر!" },
+    { "speaker": "Ayesha", "de": "Guten Tag! Ich möchte einen Termin machen. Ich fühle mich nicht gut.", "en": "Good day! I would like to make an appointment. I do not feel well.", "ur": "دن بخیر! میں اپائنٹمنٹ لینا چاہتی ہوں۔ میں ٹھیک محسوس نہیں کر رہی۔" },
+    { "speaker": "Arzthelferin", "de": "Was haben Sie denn?", "en": "What is wrong then?", "ur": "آپ کو کیا تکلیف ہے؟" },
+    { "speaker": "Ayesha", "de": "Mein Hals tut weh und ich habe Fieber. Seit zwei Tagen.", "en": "My throat hurts and I have a fever. For two days.", "ur": "میرے گلے میں درد ہے اور بخار بھی ہے۔ دو دن سے۔" },
+    { "speaker": "Arzthelferin", "de": "Können Sie heute um vier Uhr kommen?", "en": "Can you come today at four o'clock?", "ur": "کیا آپ آج چار بجے آ سکتی ہیں؟" },
+    { "speaker": "Ayesha", "de": "Ja, das geht. Vielen Dank!", "en": "Yes, that works. Many thanks!", "ur": "جی ہاں، ٹھیک ہے۔ بہت شکریہ!" },
+    { "speaker": "Arzt", "de": "Seit wann haben Sie die Halsschmerzen?", "en": "Since when have you had the sore throat?", "ur": "گلے کا درد کب سے ہے؟" },
+    { "speaker": "Ayesha", "de": "Seit zwei Tagen. Ich habe auch Husten. Ist das schlimm?", "en": "For two days. I also have a cough. Is it serious?", "ur": "دو دن سے۔ مجھے کھانسی بھی ہے۔ کیا یہ خطرناک ہے؟" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'My head hurts'?",
+      "options": ["Ich habe meinen Kopf.", "Mein Kopf tut weh.", "Mein Kopf macht weh.", "Ich bin Kopfschmerzen."],
+      "answer": "Mein Kopf tut weh.",
+      "explanation": "The body part is the subject: Mein Kopf tut weh.",
+      "explanation_ur": "جسم کا عضو subject ہوتا ہے: Mein Kopf tut weh۔",
+      "hint_ur": "wehtun = تکلیف دینا۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Ich habe Fieber' mean?",
+      "options": ["I have a cough.", "I have a headache.", "I have a fever.", "I have a cold."],
+      "answer": "I have a fever.",
+      "explanation": "'Fieber' means fever.",
+      "explanation_ur": "'Fieber' کا مطلب بخار ہے۔",
+      "hint_ur": "F سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Seit ____ Woche habe ich Husten.'",
+      "options": ["einem", "einer", "ein", "eine"],
+      "answer": "einer",
+      "explanation": "'Woche' is feminine (die Woche), so dative is 'einer'.",
+      "explanation_ur": "'Woche' مؤنث ہے (die Woche)، اس لیے dative 'einer' ہے۔",
+      "hint_ur": "مؤنث dative = einer۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'das Ohr'?",
+      "options": ["die Ohre", "die Ohren", "die Öhre", "die Ohr"],
+      "answer": "die Ohren",
+      "explanation": "Ohr adds -en in the plural: die Ohren.",
+      "explanation_ur": "Ohr کی جمع میں -en لگتا ہے: die Ohren۔",
+      "hint_ur": "آخر میں en لگائیں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich fühle mich nicht ____.",
+      "answer": "gut",
+      "explanation": "'Ich fühle mich nicht gut' means I do not feel well.",
+      "explanation_ur": "'Ich fühle mich nicht gut' کا مطلب ہے میں ٹھیک محسوس نہیں کر رہا۔",
+      "hint_ur": "چار حروف کا لفظ، آخر مطلب اچھا۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich habe seit zwei ____ Rückenschmerzen. (days)",
+      "answer": "Tagen",
+      "explanation": "Plural dative of 'der Tag' is 'Tagen' (adds -en).",
+      "explanation_ur": "'der Tag' کی جمع dative 'Tagen' ہے (-en لگتا ہے)۔",
+      "hint_ur": "Tag کی جمع dative شکل۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I would like to make an appointment.",
+      "answer": "Ich möchte einen Termin machen",
+      "acceptable": ["ich möchte einen termin machen", "Ich möchte einen Termin machen."],
+      "explanation": "Termin is a der-word (masculine), so 'einen Termin'.",
+      "explanation_ur": "Termin der والا لفظ (مذکر) ہے، اس لیے 'einen Termin'۔",
+      "hint_ur": "Ich möchte سے شروع، machen آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: My ears hurt.",
+      "answer": "Meine Ohren tun weh",
+      "acceptable": ["meine ohren tun weh", "Meine Ohren tun weh."],
+      "explanation": "Plural: Ohren tun (not tut) weh; Ohren is plural so 'meine'.",
+      "explanation_ur": "جمع: Ohren tun (tut نہیں) weh؛ Ohren جمع ہے اس لیے 'meine'۔",
+      "hint_ur": "جمع کے ساتھ tun استعمال کریں، tut نہیں۔"
+    }
+  ]
+}

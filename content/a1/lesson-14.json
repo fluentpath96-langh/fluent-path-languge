@@ -1,0 +1,133 @@
+{
+  "id": "a1-14",
+  "level": "A1",
+  "title": "Food & Drinks (Essen und Trinken)",
+  "title_ur": "کھانا اور مشروبات (Essen und Trinken)",
+  "goal": "Name common foods and drinks, say what you eat and drink, and order politely with 'Ich möchte ...'.",
+  "goal_ur": "عام کھانوں اور مشروبات کے نام سیکھیں، بتائیں کہ آپ کیا کھاتے اور پیتے ہیں اور 'Ich möchte ...' سے مہذب انداز میں آرڈر دیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "das Brot", "en": "the bread", "ur": "روٹی، ڈبل روٹی", "example_de": "Ich esse Brot.", "example_en": "I eat bread.", "example_ur": "میں روٹی کھاتا ہوں۔", "image": "bread.webp" },
+    { "de": "der Reis", "en": "the rice", "ur": "چاول", "example_de": "Reis und Fleisch, bitte.", "example_en": "Rice and meat, please.", "example_ur": "چاول اور گوشت، براہِ مہربانی۔", "image": "rice.webp" },
+    { "de": "das Ei", "en": "the egg", "ur": "انڈا", "example_de": "Ein Ei, bitte.", "example_en": "One egg, please.", "example_ur": "ایک انڈا، براہِ مہربانی۔", "image": "egg.webp" },
+    { "de": "das Fleisch", "en": "the meat", "ur": "گوشت", "example_de": "Das Fleisch ist gut.", "example_en": "The meat is good.", "example_ur": "گوشت اچھا ہے۔", "image": "meat.webp" },
+    { "de": "der Käse", "en": "the cheese", "ur": "پنیر", "example_de": "Ich esse Brot und Käse.", "example_en": "I eat bread and cheese.", "example_ur": "میں روٹی اور پنیر کھاتا ہوں۔", "image": "cheese.webp" },
+    { "de": "die Suppe", "en": "the soup", "ur": "سوپ", "example_de": "Eine Suppe, bitte.", "example_en": "A soup, please.", "example_ur": "ایک سوپ، براہِ مہربانی۔", "image": "soup.webp" },
+    { "de": "der Tee", "en": "the tea", "ur": "چائے", "example_de": "Ein Tee, bitte.", "example_en": "A tea, please.", "example_ur": "ایک چائے، براہِ مہربانی۔", "image": "tea.webp" },
+    { "de": "der Kaffee", "en": "the coffee", "ur": "کافی", "example_de": "Zwei Kaffee, bitte.", "example_en": "Two coffees, please.", "example_ur": "دو کافی، براہِ مہربانی۔", "image": "coffee.webp" },
+    { "de": "die Milch", "en": "the milk", "ur": "دودھ", "example_de": "Die Milch ist hier.", "example_en": "The milk is here.", "example_ur": "دودھ یہاں ہے۔", "image": "milk.webp" },
+    { "de": "der Saft", "en": "the juice", "ur": "جوس", "example_de": "Ein Saft, bitte.", "example_en": "A juice, please.", "example_ur": "ایک جوس، براہِ مہربانی۔", "image": "juice.webp" },
+    { "de": "Ich esse Reis.", "en": "I eat rice.", "ur": "میں چاول کھاتا ہوں۔", "example_de": "Ich esse Reis und Fleisch.", "example_en": "I eat rice and meat.", "example_ur": "میں چاول اور گوشت کھاتا ہوں۔" },
+    { "de": "Ich trinke Tee.", "en": "I drink tea.", "ur": "میں چائے پیتا ہوں۔", "example_de": "Ich trinke Tee und du trinkst Kaffee.", "example_en": "I drink tea and you drink coffee.", "example_ur": "میں چائے پیتا ہوں اور تم کافی پیتے ہو۔" },
+    { "de": "Ich möchte einen Tee, bitte.", "en": "I would like a tea, please.", "ur": "میں ایک چائے لینا چاہوں گا، براہِ مہربانی۔", "example_de": "Ich möchte einen Kaffee, bitte.", "example_en": "I would like a coffee, please.", "example_ur": "میں ایک کافی لینا چاہوں گا، براہِ مہربانی۔" },
+    { "de": "Guten Appetit!", "en": "Enjoy your meal!", "ur": "نوشِ جان! (کھانے سے پہلے کہا جانے والا جملہ)", "example_de": "Guten Appetit! – Danke, gleichfalls!", "example_en": "Enjoy your meal! – Thanks, you too!", "example_ur": "نوشِ جان! – شکریہ، آپ کو بھی!", "image": "appetit.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "The verbs essen (to eat) and trinken (to drink)",
+      "title_ur": "افعال essen (کھانا) اور trinken (پینا)",
+      "explanation": "'trinken' is regular: ich trinke, du trinkst, er/sie/es trinkt, wir trinken, ihr trinkt, sie/Sie trinken. 'essen' is irregular: ich esse, du isst, er/sie/es isst, wir essen, ihr esst, sie/Sie essen. Notice that the e changes to i in the 'du' form and that 'isst' only has one s before -st. When we talk about food or drinks in general, we usually use no article: 'Ich esse Brot', 'Ich trinke Tee'.",
+      "explanation_ur": "'trinken' باقاعدہ فعل ہے: ich trinke, du trinkst, er/sie/es trinkt, wir trinken, ihr trinkt, sie/Sie trinken۔ 'essen' بے قاعدہ ہے: ich esse, du isst, er/sie/es isst, wir essen, ihr esst, sie/Sie essen۔ غور کریں کہ 'du' والی شکل میں e کی جگہ i آ جاتا ہے۔ جب ہم عمومی طور پر کھانے یا پینے کی چیزوں کا ذکر کرتے ہیں تو عموماً article نہیں لگاتے: 'Ich esse Brot'، 'Ich trinke Tee'۔",
+      "examples": [
+        { "de": "ich esse – du isst – er isst – wir essen", "en": "essen: the vowel changes with du and er/sie/es", "ur": "essen: du اور er/sie/es کے ساتھ حرفِ علت بدلتا ہے" },
+        { "de": "ich trinke – du trinkst – er trinkt – wir trinken", "en": "trinken: regular endings", "ur": "trinken: باقاعدہ اختتام" },
+        { "de": "Ich esse Brot und trinke Tee.", "en": "no article for food in general", "ur": "عمومی کھانے کے لیے article نہیں" }
+      ]
+    },
+    {
+      "title": "Ordering politely: Ich möchte ...",
+      "title_ur": "مہذب انداز میں آرڈر دینا: Ich möchte ...",
+      "explanation": "'Ich möchte ...' (I would like ...) is the polite way to order. The forms are: ich möchte, du möchtest, er/sie möchte, wir möchten, Sie möchten. After 'möchte', the article works exactly like after 'haben': masculine words take 'einen' (einen Tee, einen Kaffee, einen Saft), feminine words take 'eine' (eine Suppe, eine Milch) and neuter words take 'ein' (ein Brot, ein Ei). You can also just say the item and 'bitte': 'Ein Tee, bitte.' The waiter asks: 'Was möchten Sie?'",
+      "explanation_ur": "'Ich möchte ...' (میں ... لینا چاہوں گا) آرڈر دینے کا مہذب طریقہ ہے۔ شکلیں یہ ہیں: ich möchte, du möchtest, er/sie möchte, wir möchten, Sie möchten۔ 'möchte' کے بعد article بالکل 'haben' کی طرح کام کرتا ہے: مذکر الفاظ کے ساتھ 'einen' (einen Tee, einen Kaffee, einen Saft)، مؤنث کے ساتھ 'eine' (eine Suppe, eine Milch) اور نیوٹر کے ساتھ 'ein' (ein Brot, ein Ei)۔ آپ صرف چیز کا نام اور 'bitte' بھی کہہ سکتے ہیں: 'Ein Tee, bitte.'۔ ویٹر پوچھتا ہے: 'Was möchten Sie؟'۔",
+      "examples": [
+        { "de": "Ich möchte einen Tee. (der Tee)", "en": "masculine: einen", "ur": "مذکر: einen" },
+        { "de": "Ich möchte eine Suppe. (die Suppe)", "en": "feminine: eine", "ur": "مؤنث: eine" },
+        { "de": "Ich möchte ein Brot. (das Brot)", "en": "neuter: ein", "ur": "نیوٹر: ein" },
+        { "de": "Was möchten Sie?", "en": "What would you like? (formal)", "ur": "آپ کیا لینا چاہیں گے؟ (رسمی)" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Kellner", "de": "Guten Tag! Was möchten Sie?", "en": "Good day! What would you like?", "ur": "دن بخیر! آپ کیا لینا چاہیں گی؟" },
+    { "speaker": "Ayesha", "de": "Guten Tag! Ich möchte einen Tee, bitte.", "en": "Good day! I would like a tea, please.", "ur": "دن بخیر! میں ایک چائے لینا چاہوں گی، براہِ مہربانی۔" },
+    { "speaker": "Kellner", "de": "Gern. Möchten Sie auch ein Brot?", "en": "Gladly. Would you also like some bread?", "ur": "ضرور۔ کیا آپ روٹی بھی لینا چاہیں گی؟" },
+    { "speaker": "Ayesha", "de": "Nein, danke. Ich möchte eine Suppe, bitte.", "en": "No, thank you. I would like a soup, please.", "ur": "نہیں، شکریہ۔ میں ایک سوپ لینا چاہوں گی، براہِ مہربانی۔" },
+    { "speaker": "Kellner", "de": "Eine Suppe und einen Tee. Das macht acht Euro.", "en": "A soup and a tea. That makes eight euros.", "ur": "ایک سوپ اور ایک چائے۔ کل آٹھ یورو بنتے ہیں۔" },
+    { "speaker": "Ayesha", "de": "Hier, bitte. Danke!", "en": "Here you are. Thank you!", "ur": "یہ لیجیے۔ شکریہ!" },
+    { "speaker": "Kellner", "de": "Danke! Guten Appetit!", "en": "Thank you! Enjoy your meal!", "ur": "شکریہ! نوشِ جان!" },
+    { "speaker": "Ayesha", "de": "Danke, gleichfalls!", "en": "Thanks, you too!", "ur": "شکریہ، آپ کو بھی!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you politely say 'I would like a tea'?",
+      "options": ["Ich esse einen Tee.", "Ich möchte einen Tee, bitte.", "Ich bin einen Tee.", "Ich habe einen Tee, bitte."],
+      "answer": "Ich möchte einen Tee, bitte.",
+      "explanation": "'Ich möchte ...' is the polite way to order.",
+      "explanation_ur": "'Ich möchte ...' آرڈر دینے کا مہذب طریقہ ہے۔",
+      "hint_ur": "مہذب آرڈر کے لیے möchte آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Du ____ Brot.'",
+      "options": ["iss", "isst", "esse", "essen"],
+      "answer": "isst",
+      "explanation": "With 'du' the verb essen becomes 'isst'.",
+      "explanation_ur": "'du' کے ساتھ essen کی شکل 'isst' بن جاتی ہے۔",
+      "hint_ur": "e کی جگہ i آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich ____ Tee.'",
+      "options": ["trinke", "trinkst", "trinkt", "trinken"],
+      "answer": "trinke",
+      "explanation": "With 'ich' the verb ends in -e.",
+      "explanation_ur": "'ich' کے ساتھ فعل کے آخر میں -e آتا ہے۔",
+      "hint_ur": "ich کے ساتھ آخر میں e۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Ich möchte ein Kaffee.", "Ich möchte einen Kaffee.", "Ich möchte eine Kaffee.", "Ich möchte einem Kaffee."],
+      "answer": "Ich möchte einen Kaffee.",
+      "explanation": "'der Kaffee' is masculine, so after 'möchte' we use 'einen'.",
+      "explanation_ur": "'der Kaffee' مذکر ہے، اس لیے 'möchte' کے بعد 'einen' آتا ہے۔",
+      "hint_ur": "der والے لفظ کے ساتھ ein کے آخر میں en۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich möchte ____ Suppe, bitte. (a)",
+      "answer": "eine",
+      "explanation": "'die Suppe' is feminine, so we use 'eine'.",
+      "explanation_ur": "'die Suppe' مؤنث ہے، اس لیے 'eine' آتا ہے۔",
+      "hint_ur": "die والے لفظ کے لیے ein کے آخر میں e۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wir ____ Reis.",
+      "answer": "essen",
+      "explanation": "With 'wir' the verb is 'essen'.",
+      "explanation_ur": "'wir' کے ساتھ فعل 'essen' آتا ہے۔",
+      "hint_ur": "فعل کی بنیادی شکل (infinitive)۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I drink milk.",
+      "answer": "Ich trinke Milch",
+      "acceptable": ["ich trinke milch", "Ich trinke Milch."],
+      "explanation": "No article is needed: Ich trinke Milch.",
+      "explanation_ur": "article کی ضرورت نہیں: Ich trinke Milch۔",
+      "hint_ur": "Ich trinke سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Enjoy your meal!",
+      "answer": "Guten Appetit",
+      "acceptable": ["guten appetit", "Guten Appetit!"],
+      "explanation": "'Guten Appetit!' is said before a meal.",
+      "explanation_ur": "'Guten Appetit!' کھانے سے پہلے کہا جاتا ہے۔",
+      "hint_ur": "Guten سے شروع ہونے والا دو لفظی جملہ۔"
+    }
+  ]
+}

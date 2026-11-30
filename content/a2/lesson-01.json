@@ -1,0 +1,133 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "title": "Separable Verbs (Trennbare Verben)",
+  "title_ur": "علیحدہ ہونے والے افعال (Trennbare Verben)",
+  "goal": "Learn how separable verbs work in German, use common ones for daily routines, and form correct sentences with the prefix at the end.",
+  "goal_ur": "سیکھیں کہ جرمن میں separable verbs کیسے کام کرتے ہیں، روزمرہ کے معمول کے لیے انہیں استعمال کریں اور جملے میں prefix کو آخر میں رکھنا سیکھیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "aufstehen", "en": "to get up, to stand up", "ur": "اٹھنا، بیٹھنے سے کھڑا ہونا", "example_de": "Ich stehe um sieben Uhr auf.", "example_en": "I get up at seven o'clock.", "example_ur": "میں سات بجے اٹھتا ہوں۔", "image": "wakeup.webp" },
+    { "de": "anrufen", "en": "to call (by phone)", "ur": "فون کرنا", "example_de": "Ich rufe meine Mutter an.", "example_en": "I call my mother.", "example_ur": "میں اپنی والدہ کو فون کرتا ہوں۔", "image": "phone.webp" },
+    { "de": "einkaufen", "en": "to go shopping", "ur": "خریداری کرنا", "example_de": "Wir kaufen heute ein.", "example_en": "We go shopping today.", "example_ur": "ہم آج خریداری کرتے ہیں۔", "image": "shopping.webp" },
+    { "de": "fernsehen", "en": "to watch TV", "ur": "ٹی وی دیکھنا", "example_de": "Er sieht abends fern.", "example_en": "He watches TV in the evenings.", "example_ur": "وہ شام کو ٹی وی دیکھتا ہے۔", "image": "tv.webp" },
+    { "de": "aufmachen", "en": "to open", "ur": "کھولنا", "example_de": "Mach bitte das Fenster auf!", "example_en": "Please open the window!", "example_ur": "براہِ مہربانی کھڑکی کھولیں!" },
+    { "de": "zumachen", "en": "to close", "ur": "بند کرنا", "example_de": "Mach bitte die Tür zu!", "example_en": "Please close the door!", "example_ur": "براہِ مہربانی دروازہ بند کریں!" },
+    { "de": "ankommen", "en": "to arrive", "ur": "پہنچنا", "example_de": "Der Zug kommt um zehn Uhr an.", "example_en": "The train arrives at ten o'clock.", "example_ur": "ٹرین دس بجے پہنچتی ہے۔", "image": "train.webp" },
+    { "de": "abfahren", "en": "to depart, to leave", "ur": "روانہ ہونا", "example_de": "Der Bus fährt um acht Uhr ab.", "example_en": "The bus departs at eight o'clock.", "example_ur": "بس آٹھ بجے روانہ ہوتی ہے۔" },
+    { "de": "einladen", "en": "to invite", "ur": "دعوت دینا", "example_de": "Ich lade meine Freunde ein.", "example_en": "I invite my friends.", "example_ur": "میں اپنے دوستوں کو دعوت دیتا ہوں۔", "image": "invite.webp" },
+    { "de": "anfangen", "en": "to begin, to start", "ur": "شروع کرنا", "example_de": "Der Kurs fängt um neun Uhr an.", "example_en": "The course starts at nine o'clock.", "example_ur": "کورس نو بجے شروع ہوتا ہے۔" },
+    { "de": "ausgehen", "en": "to go out", "ur": "باہر جانا", "example_de": "Wir gehen heute Abend aus.", "example_en": "We go out this evening.", "example_ur": "ہم آج شام باہر جاتے ہیں۔", "image": "goout.webp" },
+    { "de": "aufräumen", "en": "to tidy up", "ur": "صفائی کرنا، سمیٹنا", "example_de": "Ich räume mein Zimmer auf.", "example_en": "I tidy up my room.", "example_ur": "میں اپنا کمرہ سمیٹتا ہوں۔", "image": "tidy.webp" },
+    { "de": "vorstellen", "en": "to introduce", "ur": "تعارف کروانا", "example_de": "Ich stelle mich vor.", "example_en": "I introduce myself.", "example_ur": "میں اپنا تعارف کرواتا ہوں۔" },
+    { "de": "zurückkommen", "en": "to come back, to return", "ur": "واپس آنا", "example_de": "Wann kommst du zurück?", "example_en": "When are you coming back?", "example_ur": "تم کب واپس آ رہے ہو؟" }
+  ],
+  "grammar": [
+    {
+      "title": "How separable verbs work",
+      "title_ur": "Separable verbs کیسے کام کرتے ہیں",
+      "explanation": "A separable verb is made of a main verb and a prefix (such as auf-, an-, ein-, fern-, zu-). In a simple sentence the main verb goes in second position and the prefix jumps to the very end: 'Ich stehe auf.' (I get up). This is the most important rule. In a dictionary the verb is written as one word (aufstehen), but in a sentence it splits. Only the main verb changes for the person; the prefix stays the same. In an imperative (command) the prefix also stays at the end: 'Steh auf!' (Get up!) In questions the verb comes first, the prefix stays last: 'Stehst du jetzt auf?'",
+      "explanation_ur": "Separable verb ایک بنیادی فعل اور ایک prefix (جیسے auf-, an-, ein-, fern-, zu-) سے مل کر بنتا ہے۔ سادہ جملے میں بنیادی فعل دوسرے نمبر پر آتا ہے اور prefix بالکل آخر میں چلا جاتا ہے: 'Ich stehe auf.' (میں اٹھتا ہوں)۔ یہی سب سے اہم اصول ہے۔ لغت میں فعل ایک لفظ کے طور پر لکھا ہوتا ہے (aufstehen) لیکن جملے میں الگ ہو جاتا ہے۔ صرف بنیادی فعل شخص کے مطابق بدلتا ہے، prefix وہی رہتا ہے۔ حکمیہ جملے (command) میں بھی prefix آخر میں رہتا ہے: 'Steh auf!' (اٹھو!) سوال میں فعل پہلے آتا ہے اور prefix آخر میں: 'Stehst du jetzt auf?'",
+      "examples": [
+        { "de": "aufstehen → Ich stehe um sieben Uhr auf.", "en": "prefix 'auf' jumps to the end", "ur": "prefix 'auf' آخر میں چلا جاتا ہے" },
+        { "de": "anrufen → Er ruft seine Mutter an.", "en": "prefix 'an' goes to the end", "ur": "prefix 'an' آخر میں جاتا ہے" },
+        { "de": "fernsehen → Wir sehen abends fern.", "en": "irregular split: sehen + fern", "ur": "فعل bدلتا ہے: sehen + fern" },
+        { "de": "Steh auf! / Ruf an!", "en": "imperative: prefix still at the end", "ur": "حکمیہ جملے میں بھی prefix آخر میں" }
+      ]
+    },
+    {
+      "title": "Negation with separable verbs and time expressions",
+      "title_ur": "Separable verbs کے ساتھ negation اور وقت کے الفاظ",
+      "explanation": "To negate a separable verb, put 'nicht' directly before the prefix at the end: 'Ich stehe nicht auf.' (I do not get up.) Common time expressions help build sentences: heute (today), morgen (tomorrow), jetzt (now), immer (always), manchmal (sometimes), nie (never), um + time (at a time). The time expression usually comes right after the verb: 'Ich stehe immer um sieben auf.'",
+      "explanation_ur": "Separable verb کو نفی میں بدلنے کے لیے 'nicht' کو آخر میں موجود prefix کے بالکل پہلے رکھیں: 'Ich stehe nicht auf.' (میں نہیں اٹھتا)۔ وقت کے عام الفاظ: heute (آج)، morgen (کل)، jetzt (ابھی)، immer (ہمیشہ)، manchmal (کبھی کبھی)، nie (کبھی نہیں)، um + وقت (بجے)۔ وقت کا لفظ عموماً فعل کے فوراً بعد آتا ہے: 'Ich stehe immer um sieben auf.'",
+      "examples": [
+        { "de": "Ich stehe nicht auf.", "en": "nicht before the prefix", "ur": "nicht prefix سے پہلے" },
+        { "de": "Ich rufe heute an.", "en": "time word after the verb", "ur": "وقت کا لفظ فعل کے بعد" },
+        { "de": "Ich stehe immer um sieben auf.", "en": "immer + um + time + prefix at the end", "ur": "immer + um + وقت + آخر میں prefix" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Wann stehst du auf, Max?", "en": "When do you get up, Max?", "ur": "میکس، تم کتنے بجے اٹھتے ہو؟" },
+    { "speaker": "Max", "de": "Ich stehe immer um sechs Uhr auf. Und du?", "en": "I always get up at six o'clock. And you?", "ur": "میں ہمیشہ چھ بجے اٹھتا ہوں۔ اور تم؟" },
+    { "speaker": "Anna", "de": "Ich stehe um acht Uhr auf. Dann rufe ich meine Mutter an.", "en": "I get up at eight o'clock. Then I call my mother.", "ur": "میں آٹھ بجے اٹھتی ہوں۔ پھر میں اپنی والدہ کو فون کرتی ہوں۔" },
+    { "speaker": "Max", "de": "Kaufst du heute ein?", "en": "Are you going shopping today?", "ur": "کیا تم آج خریداری کر رہی ہو؟" },
+    { "speaker": "Anna", "de": "Ja, ich kaufe um zehn Uhr ein. Und abends gehen wir aus.", "en": "Yes, I go shopping at ten. And in the evening we go out.", "ur": "جی ہاں، میں دس بجے خریداری کرتی ہوں۔ اور شام کو ہم باہر جاتے ہیں۔" },
+    { "speaker": "Max", "de": "Super! Ich räume zuerst mein Zimmer auf.", "en": "Great! I first tidy up my room.", "ur": "بہت خوب! میں پہلے اپنا کمرہ سمیٹتا ہوں۔" },
+    { "speaker": "Anna", "de": "Wann fängt das Essen an?", "en": "When does the meal start?", "ur": "کھانا کب شروع ہوتا ہے؟" },
+    { "speaker": "Max", "de": "Es fängt um sieben Uhr an. Komm bitte nicht zu spät!", "en": "It starts at seven o'clock. Please do not come too late!", "ur": "یہ سات بجے شروع ہوتا ہے۔ براہِ مہربانی بہت دیر نہ کرنا!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Where does the prefix go in a simple sentence?",
+      "options": ["at the beginning", "in second position", "at the very end", "right before the subject"],
+      "answer": "at the very end",
+      "explanation": "In a simple sentence the prefix jumps to the very end: 'Ich stehe auf.'",
+      "explanation_ur": "سادہ جملے میں prefix بالکل آخر میں جاتا ہے: 'Ich stehe auf.'",
+      "hint_ur": "prefix ہمیشہ جملے کے آخر میں جاتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Ich aufstehe um sieben.", "Ich stehe um sieben auf.", "Ich stehe auf um sieben.", "Auf stehe ich um sieben."],
+      "answer": "Ich stehe um sieben auf.",
+      "explanation": "The verb 'stehe' stays in second position and 'auf' goes to the end.",
+      "explanation_ur": "فعل 'stehe' دوسرے نمبر پر رہتا ہے اور 'auf' آخر میں جاتا ہے۔",
+      "hint_ur": "فعل دوسرے نمبر پر، prefix آخر میں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'anrufen' mean?",
+      "options": ["to arrive", "to call by phone", "to open", "to invite"],
+      "answer": "to call by phone",
+      "explanation": "'anrufen' means to call someone by phone.",
+      "explanation_ur": "'anrufen' کا مطلب فون کرنا ہے۔",
+      "hint_ur": "Ruf mich an! سوچیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Where does 'nicht' go in 'I do not get up'?",
+      "options": ["Nicht ich stehe auf.", "Ich nicht stehe auf.", "Ich stehe nicht auf.", "Ich stehe auf nicht."],
+      "answer": "Ich stehe nicht auf.",
+      "explanation": "'nicht' goes directly before the prefix 'auf'.",
+      "explanation_ur": "'nicht' prefix 'auf' سے بالکل پہلے آتا ہے۔",
+      "hint_ur": "nicht ہمیشہ prefix سے پہلے آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Der Kurs ____ um neun Uhr ____. (anfangen)",
+      "answer": "fängt / an",
+      "explanation": "anfangen splits: fängt (second position) + an (end).",
+      "explanation_ur": "anfangen دو حصوں میں بٹتا ہے: fängt (دوسرا نمبر) + an (آخر میں)۔",
+      "hint_ur": "پہلے fängt، آخر میں an۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wir ____ heute Abend ____. (ausgehen)",
+      "answer": "gehen / aus",
+      "explanation": "ausgehen splits: gehen (second position) + aus (end).",
+      "explanation_ur": "ausgehen دو حصوں میں بٹتا ہے: gehen (دوسرا نمبر) + aus (آخر میں)۔",
+      "hint_ur": "پہلے gehen، آخر میں aus۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I tidy up my room.",
+      "answer": "Ich räume mein Zimmer auf",
+      "acceptable": ["ich räume mein zimmer auf", "Ich räume mein Zimmer auf.", "ich raeume mein zimmer auf"],
+      "explanation": "aufräumen splits: ich räume ... auf.",
+      "explanation_ur": "aufräumen دو حصوں میں بٹتا ہے: ich räume ... auf۔",
+      "hint_ur": "Ich räume سے شروع، auf آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: When are you coming back?",
+      "answer": "Wann kommst du zurück",
+      "acceptable": ["wann kommst du zurück", "Wann kommst du zurück?", "Wann kommt ihr zurueck", "wann kommst du zurueck"],
+      "explanation": "zurückkommen splits in a question: Wann kommst du zurück?",
+      "explanation_ur": "zurückkommen سوال میں: Wann kommst du zurück؟",
+      "hint_ur": "Wann سے شروع کریں اور zurück آخر میں۔"
+    }
+  ]
+}

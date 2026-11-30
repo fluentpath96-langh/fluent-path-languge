@@ -1,0 +1,876 @@
+{
+  "style": "Flat vector illustration, friendly style, soft pastel colours, clean white background, no text, no numbers, 4:3",
+  "size": "800px wide, .webp",
+  "images": [
+    {
+      "lesson": "a1-01",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-01/cover.webp",
+      "prompt": "Two friendly people, a young woman and a young man, waving hello to each other on a sunny European street with colourful buildings"
+    },
+    {
+      "lesson": "a1-01",
+      "file": "hallo.webp",
+      "path": "public/images/lessons/a1/a1-01/hallo.webp",
+      "prompt": "A smiling young woman waving her hand to say hello"
+    },
+    {
+      "lesson": "a1-01",
+      "file": "morgen.webp",
+      "path": "public/images/lessons/a1/a1-01/morgen.webp",
+      "prompt": "A person stretching by a window at sunrise with a cup of coffee, morning light"
+    },
+    {
+      "lesson": "a1-01",
+      "file": "abend.webp",
+      "path": "public/images/lessons/a1/a1-01/abend.webp",
+      "prompt": "Two friends meeting on a city street at sunset, warm orange sky, waving"
+    },
+    {
+      "lesson": "a1-01",
+      "file": "nacht.webp",
+      "path": "public/images/lessons/a1/a1-01/nacht.webp",
+      "prompt": "A child in bed with a mother tucking the blanket, moon and stars visible through the window"
+    },
+    {
+      "lesson": "a1-01",
+      "file": "danke.webp",
+      "path": "public/images/lessons/a1/a1-01/danke.webp",
+      "prompt": "A shop assistant handing a paper bag to a smiling customer, both with happy expressions"
+    },
+    {
+      "lesson": "a1-03",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-03/cover.webp",
+      "prompt": "A busy European open-air market with fruit and vegetable stalls, a vendor and smiling shoppers, sunny day"
+    },
+    {
+      "lesson": "a1-03",
+      "file": "tshirt.webp",
+      "path": "public/images/lessons/a1/a1-03/tshirt.webp",
+      "prompt": "Folded colourful T-shirts on a shop shelf, a shopper holding one up"
+    },
+    {
+      "lesson": "a1-03",
+      "file": "money.webp",
+      "path": "public/images/lessons/a1/a1-03/money.webp",
+      "prompt": "A neat pile of euro banknotes and coins, stylised, no numbers visible"
+    },
+    {
+      "lesson": "a1-03",
+      "file": "birthday.webp",
+      "path": "public/images/lessons/a1/a1-03/birthday.webp",
+      "prompt": "A birthday cake with candles and a happy young person, party hat"
+    },
+    {
+      "lesson": "a1-04",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-04/cover.webp",
+      "prompt": "A language classroom, a teacher and several students sitting in a circle introducing themselves, friendly atmosphere"
+    },
+    {
+      "lesson": "a1-04",
+      "file": "name.webp",
+      "path": "public/images/lessons/a1/a1-04/name.webp",
+      "prompt": "A smiling person wearing a blank name tag on their shirt"
+    },
+    {
+      "lesson": "a1-04",
+      "file": "world.webp",
+      "path": "public/images/lessons/a1/a1-04/world.webp",
+      "prompt": "A globe with a location pin on it, a traveller with a suitcase beside it"
+    },
+    {
+      "lesson": "a1-04",
+      "file": "house.webp",
+      "path": "public/images/lessons/a1/a1-04/house.webp",
+      "prompt": "A cosy apartment building in a European city with a small balcony and flowers"
+    },
+    {
+      "lesson": "a1-04",
+      "file": "handshake.webp",
+      "path": "public/images/lessons/a1/a1-04/handshake.webp",
+      "prompt": "Two people shaking hands and smiling, meeting for the first time"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-05/cover.webp",
+      "prompt": "A friendly teacher at a whiteboard with colourful speech bubbles, pointing at a smiling student, blank board"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "apples.webp",
+      "path": "public/images/lessons/a1/a1-05/apples.webp",
+      "prompt": "A wooden basket full of red and green apples"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "street.webp",
+      "path": "public/images/lessons/a1/a1-05/street.webp",
+      "prompt": "A charming German street with half-timbered houses and cobblestones"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "school.webp",
+      "path": "public/images/lessons/a1/a1-05/school.webp",
+      "prompt": "A small colourful school building with children walking in with backpacks"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "book.webp",
+      "path": "public/images/lessons/a1/a1-05/book.webp",
+      "prompt": "An open book on a wooden table with a cup of tea beside it"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "water.webp",
+      "path": "public/images/lessons/a1/a1-05/water.webp",
+      "prompt": "A clear glass of water with a slice of lemon on a table"
+    },
+    {
+      "lesson": "a1-05",
+      "file": "city.webp",
+      "path": "public/images/lessons/a1/a1-05/city.webp",
+      "prompt": "A European city skyline with a church tower and rooftops at golden hour"
+    },
+    {
+      "lesson": "a1-06",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-06/cover.webp",
+      "prompt": "Two friends meeting on a sunny street, one waving, a coffee shop in the background"
+    },
+    {
+      "lesson": "a1-06",
+      "file": "group.webp",
+      "path": "public/images/lessons/a1/a1-06/group.webp",
+      "prompt": "A group of four friends standing together and smiling, arms around each other"
+    },
+    {
+      "lesson": "a1-06",
+      "file": "tired.webp",
+      "path": "public/images/lessons/a1/a1-06/tired.webp",
+      "prompt": "A tired person yawning at a desk with a cup of coffee, sleepy eyes"
+    },
+    {
+      "lesson": "a1-06",
+      "file": "hungry.webp",
+      "path": "public/images/lessons/a1/a1-06/hungry.webp",
+      "prompt": "A person looking happily at a plate of food with a hand on their stomach"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-07/cover.webp",
+      "prompt": "A happy multi-generation family sitting together at a dining table, grandparents, parents and children"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "family.webp",
+      "path": "public/images/lessons/a1/a1-07/family.webp",
+      "prompt": "A family portrait outdoors: grandparents, parents, a son and a daughter, standing close together"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "parents.webp",
+      "path": "public/images/lessons/a1/a1-07/parents.webp",
+      "prompt": "A smiling mother and father standing together with a warm expression"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "siblings.webp",
+      "path": "public/images/lessons/a1/a1-07/siblings.webp",
+      "prompt": "A brother and a sister sitting side by side laughing together"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "child.webp",
+      "path": "public/images/lessons/a1/a1-07/child.webp",
+      "prompt": "A young child playing with colourful building blocks on the floor"
+    },
+    {
+      "lesson": "a1-07",
+      "file": "grandparents.webp",
+      "path": "public/images/lessons/a1/a1-07/grandparents.webp",
+      "prompt": "An elderly grandmother and grandfather sitting on a bench holding hands, kind faces"
+    },
+    {
+      "lesson": "a1-08",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-08/cover.webp",
+      "prompt": "A diverse group of people from different countries chatting, with empty colourful speech bubbles above them"
+    },
+    {
+      "lesson": "a1-08",
+      "file": "speech.webp",
+      "path": "public/images/lessons/a1/a1-08/speech.webp",
+      "prompt": "Several overlapping empty speech bubbles in different colours around a small globe"
+    },
+    {
+      "lesson": "a1-08",
+      "file": "globe.webp",
+      "path": "public/images/lessons/a1/a1-08/globe.webp",
+      "prompt": "A globe with a few location pins on it, a small suitcase beside it"
+    },
+    {
+      "lesson": "a1-08",
+      "file": "understand.webp",
+      "path": "public/images/lessons/a1/a1-08/understand.webp",
+      "prompt": "A smiling person with a glowing light bulb above their head, an aha moment"
+    },
+    {
+      "lesson": "a1-08",
+      "file": "slow.webp",
+      "path": "public/images/lessons/a1/a1-08/slow.webp",
+      "prompt": "A person gesturing with a calm hand to slow down, talking to a friend in a friendly chat"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-09/cover.webp",
+      "prompt": "A group of smiling workers in different uniforms standing together: a doctor, a teacher, a chef, a driver, a nurse"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "teacher.webp",
+      "path": "public/images/lessons/a1/a1-09/teacher.webp",
+      "prompt": "A female teacher standing at a classroom board pointing at a blank chart, students at desks"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "doctor.webp",
+      "path": "public/images/lessons/a1/a1-09/doctor.webp",
+      "prompt": "A friendly doctor in a white coat with a stethoscope, smiling in a clinic"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "nurse.webp",
+      "path": "public/images/lessons/a1/a1-09/nurse.webp",
+      "prompt": "A male nurse in scrubs helping an elderly patient in a hospital room"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "cook.webp",
+      "path": "public/images/lessons/a1/a1-09/cook.webp",
+      "prompt": "A chef in a white hat stirring a pot in a bright kitchen"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "driver.webp",
+      "path": "public/images/lessons/a1/a1-09/driver.webp",
+      "prompt": "A driver in a smart shirt sitting behind the wheel of a car, one hand waving"
+    },
+    {
+      "lesson": "a1-09",
+      "file": "waiter.webp",
+      "path": "public/images/lessons/a1/a1-09/waiter.webp",
+      "prompt": "A waiter carrying a tray with a drink and a plate in a cosy cafe"
+    },
+    {
+      "lesson": "a1-10",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-10/cover.webp",
+      "prompt": "A happy student holding a completed test paper with a green tick, a small trophy and a stack of books beside"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-11/cover.webp",
+      "prompt": "A tidy cosy room with a table, a chair, a lamp, a door, a window and a cat on the floor"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "table.webp",
+      "path": "public/images/lessons/a1/a1-11/table.webp",
+      "prompt": "A simple wooden table with a vase of flowers on it"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "lamp.webp",
+      "path": "public/images/lessons/a1/a1-11/lamp.webp",
+      "prompt": "A modern table lamp glowing softly on a bedside table"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "phone.webp",
+      "path": "public/images/lessons/a1/a1-11/phone.webp",
+      "prompt": "A smartphone lying on a desk next to a notebook"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "cat.webp",
+      "path": "public/images/lessons/a1/a1-11/cat.webp",
+      "prompt": "A cute orange cat sitting and looking at the viewer"
+    },
+    {
+      "lesson": "a1-11",
+      "file": "dog.webp",
+      "path": "public/images/lessons/a1/a1-11/dog.webp",
+      "prompt": "A friendly golden dog sitting with its tongue out"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-12/cover.webp",
+      "prompt": "A cosy living room full of things in groups: several books on shelves, chairs around a table, two cats on the sofa"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "tables.webp",
+      "path": "public/images/lessons/a1/a1-12/tables.webp",
+      "prompt": "Three wooden tables of different sizes in a bright room"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "books.webp",
+      "path": "public/images/lessons/a1/a1-12/books.webp",
+      "prompt": "A stack of several books of different colours"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "apples.webp",
+      "path": "public/images/lessons/a1/a1-12/apples.webp",
+      "prompt": "Several red apples in a wooden basket"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "cats.webp",
+      "path": "public/images/lessons/a1/a1-12/cats.webp",
+      "prompt": "Two cats sleeping side by side on a blanket"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "dogs.webp",
+      "path": "public/images/lessons/a1/a1-12/dogs.webp",
+      "prompt": "Three friendly dogs sitting together in a park"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "cars.webp",
+      "path": "public/images/lessons/a1/a1-12/cars.webp",
+      "prompt": "Three small colourful cars parked in a row on a street"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "houses.webp",
+      "path": "public/images/lessons/a1/a1-12/houses.webp",
+      "prompt": "A row of colourful houses on a European street"
+    },
+    {
+      "lesson": "a1-12",
+      "file": "children.webp",
+      "path": "public/images/lessons/a1/a1-12/children.webp",
+      "prompt": "Three children playing together in a park"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-13/cover.webp",
+      "prompt": "A painter's palette with many colourful paint blobs and two brushes, no text"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "red.webp",
+      "path": "public/images/lessons/a1/a1-13/red.webp",
+      "prompt": "A single shiny red apple"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "blue.webp",
+      "path": "public/images/lessons/a1/a1-13/blue.webp",
+      "prompt": "A blue shoulder bag"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "green.webp",
+      "path": "public/images/lessons/a1/a1-13/green.webp",
+      "prompt": "A small green car seen from the side"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "yellow.webp",
+      "path": "public/images/lessons/a1/a1-13/yellow.webp",
+      "prompt": "A bright yellow house with a plain grey roof"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "black.webp",
+      "path": "public/images/lessons/a1/a1-13/black.webp",
+      "prompt": "A black cat sitting and looking at the viewer"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "white.webp",
+      "path": "public/images/lessons/a1/a1-13/white.webp",
+      "prompt": "A white closed book on a light grey background"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "brown.webp",
+      "path": "public/images/lessons/a1/a1-13/brown.webp",
+      "prompt": "A friendly brown dog sitting"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "grey.webp",
+      "path": "public/images/lessons/a1/a1-13/grey.webp",
+      "prompt": "A grey smartphone standing upright"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "orange.webp",
+      "path": "public/images/lessons/a1/a1-13/orange.webp",
+      "prompt": "An orange table lamp, switched on"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "pink.webp",
+      "path": "public/images/lessons/a1/a1-13/pink.webp",
+      "prompt": "A pink handbag"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "purple.webp",
+      "path": "public/images/lessons/a1/a1-13/purple.webp",
+      "prompt": "A bunch of purple lilac flowers"
+    },
+    {
+      "lesson": "a1-13",
+      "file": "colourful.webp",
+      "path": "public/images/lessons/a1/a1-13/colourful.webp",
+      "prompt": "A very colourful parrot sitting on a branch"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-14/cover.webp",
+      "prompt": "A friendly table set with bread, a bowl of rice, a cup of tea, soup and a glass of milk"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "bread.webp",
+      "path": "public/images/lessons/a1/a1-14/bread.webp",
+      "prompt": "A loaf of fresh bread, partly sliced, on a wooden board"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "rice.webp",
+      "path": "public/images/lessons/a1/a1-14/rice.webp",
+      "prompt": "A bowl of steaming white rice"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "egg.webp",
+      "path": "public/images/lessons/a1/a1-14/egg.webp",
+      "prompt": "A boiled egg in an egg cup, sliced open to show the yolk"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "meat.webp",
+      "path": "public/images/lessons/a1/a1-14/meat.webp",
+      "prompt": "A plate of grilled meat pieces with a few vegetables"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "cheese.webp",
+      "path": "public/images/lessons/a1/a1-14/cheese.webp",
+      "prompt": "A wedge of yellow cheese on a small board"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "soup.webp",
+      "path": "public/images/lessons/a1/a1-14/soup.webp",
+      "prompt": "A bowl of hot soup with steam rising and a spoon"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "tea.webp",
+      "path": "public/images/lessons/a1/a1-14/tea.webp",
+      "prompt": "A cup of hot tea on a saucer with steam rising"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "coffee.webp",
+      "path": "public/images/lessons/a1/a1-14/coffee.webp",
+      "prompt": "A cup of coffee on a saucer with steam rising"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "milk.webp",
+      "path": "public/images/lessons/a1/a1-14/milk.webp",
+      "prompt": "A glass bottle and a glass of milk"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "juice.webp",
+      "path": "public/images/lessons/a1/a1-14/juice.webp",
+      "prompt": "A glass of orange juice with a slice of orange"
+    },
+    {
+      "lesson": "a1-14",
+      "file": "appetit.webp",
+      "path": "public/images/lessons/a1/a1-14/appetit.webp",
+      "prompt": "Two people at a table raising their forks happily before a meal"
+    },
+    {
+      "lesson": "a1-15",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a1/a1-15/cover.webp",
+      "prompt": "A happy student holding a completed test paper with a green tick, a trophy, and a plate of food and a cup of tea on the desk"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-01/cover.webp",
+      "prompt": "A person's daily routine shown in four small circular scenes: waking up, shopping, watching TV, tidying a room"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "wakeup.webp",
+      "path": "public/images/lessons/a2/a2-01/wakeup.webp",
+      "prompt": "A person waking up and stretching in bed, alarm clock on the bedside table, morning light"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "phone.webp",
+      "path": "public/images/lessons/a2/a2-01/phone.webp",
+      "prompt": "A smiling person talking on a smartphone"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "shopping.webp",
+      "path": "public/images/lessons/a2/a2-01/shopping.webp",
+      "prompt": "A woman pushing a shopping trolley in a bright supermarket aisle"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "tv.webp",
+      "path": "public/images/lessons/a2/a2-01/tv.webp",
+      "prompt": "A person sitting on a sofa watching a large television in a cosy living room"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "invite.webp",
+      "path": "public/images/lessons/a2/a2-01/invite.webp",
+      "prompt": "A person at a door welcoming two friends with a warm smile and open arms"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "train.webp",
+      "path": "public/images/lessons/a2/a2-01/train.webp",
+      "prompt": "A modern passenger train arriving at a clean station platform"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "goout.webp",
+      "path": "public/images/lessons/a2/a2-01/goout.webp",
+      "prompt": "Two friends walking out together on a city street at dusk, smiling"
+    },
+    {
+      "lesson": "a2-01",
+      "file": "tidy.webp",
+      "path": "public/images/lessons/a2/a2-01/tidy.webp",
+      "prompt": "A person putting books and items neatly on a shelf in a tidy bedroom"
+    },
+    {
+      "lesson": "a2-02",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-02/cover.webp",
+      "prompt": "Six small speech bubbles in a grid, each containing a simple icon: a muscle (can), a clock (must), a heart (want), a key (may), a notepad (should), a coffee cup (would like)"
+    },
+    {
+      "lesson": "a2-02",
+      "file": "can.webp",
+      "path": "public/images/lessons/a2/a2-02/can.webp",
+      "prompt": "A confident person flexing their arm showing strength"
+    },
+    {
+      "lesson": "a2-02",
+      "file": "must.webp",
+      "path": "public/images/lessons/a2/a2-02/must.webp",
+      "prompt": "A person looking at a to-do checklist with a serious focused expression"
+    },
+    {
+      "lesson": "a2-02",
+      "file": "nodrug.webp",
+      "path": "public/images/lessons/a2/a2-02/nodrug.webp",
+      "prompt": "A no-smoking sign on a wall, clean and simple"
+    },
+    {
+      "lesson": "a2-02",
+      "file": "permission.webp",
+      "path": "public/images/lessons/a2/a2-02/permission.webp",
+      "prompt": "A person politely raising their hand to ask a question"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-03/cover.webp",
+      "prompt": "A simple diagram with two boxes: one labelled with a subject arrow and one labelled with an object arrow, with a colourful connector between them"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "see.webp",
+      "path": "public/images/lessons/a2/a2-03/see.webp",
+      "prompt": "A person shielding their eyes and looking into the distance on a sunny street"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "search.webp",
+      "path": "public/images/lessons/a2/a2-03/search.webp",
+      "prompt": "A person looking at a map or sign on a street corner, trying to find a location"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "visit.webp",
+      "path": "public/images/lessons/a2/a2-03/visit.webp",
+      "prompt": "Two friends greeting each other at a front door, one arriving with a small gift"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "pen.webp",
+      "path": "public/images/lessons/a2/a2-03/pen.webp",
+      "prompt": "A pen lying on a notepad on a desk"
+    },
+    {
+      "lesson": "a2-03",
+      "file": "supermarket.webp",
+      "path": "public/images/lessons/a2/a2-03/supermarket.webp",
+      "prompt": "A bright supermarket entrance with trolleys outside and shoppers going in"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-04/cover.webp",
+      "prompt": "A person handing a gift to another person with a warm smile, arrows showing giving and receiving"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "help.webp",
+      "path": "public/images/lessons/a2/a2-04/help.webp",
+      "prompt": "A person extending a helpful hand to another person who is struggling with heavy bags"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "bus.webp",
+      "path": "public/images/lessons/a2/a2-04/bus.webp",
+      "prompt": "A person boarding a city bus at a bus stop"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "gift.webp",
+      "path": "public/images/lessons/a2/a2-04/gift.webp",
+      "prompt": "A wrapped gift box with a ribbon and bow"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "go.webp",
+      "path": "public/images/lessons/a2/a2-04/go.webp",
+      "prompt": "A person walking towards a house with an open door and a friend waving from inside"
+    },
+    {
+      "lesson": "a2-04",
+      "file": "calendar.webp",
+      "path": "public/images/lessons/a2/a2-04/calendar.webp",
+      "prompt": "A wall calendar showing a year with a clock beside it"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-05/cover.webp",
+      "prompt": "A circular clock face in the centre surrounded by small daily routine icons: a coffee cup, a briefcase, a dinner plate, a TV"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "alarm.webp",
+      "path": "public/images/lessons/a2/a2-05/alarm.webp",
+      "prompt": "An alarm clock on a bedside table ringing, morning light through a window"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "shower.webp",
+      "path": "public/images/lessons/a2/a2-05/shower.webp",
+      "prompt": "A person standing in a shower with water falling, seen from outside the glass"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "breakfast.webp",
+      "path": "public/images/lessons/a2/a2-05/breakfast.webp",
+      "prompt": "A breakfast table with bread, a boiled egg, juice and a cup of coffee"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "work.webp",
+      "path": "public/images/lessons/a2/a2-05/work.webp",
+      "prompt": "A person in smart clothes leaving a house with a briefcase, morning light"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "dinner.webp",
+      "path": "public/images/lessons/a2/a2-05/dinner.webp",
+      "prompt": "A family of three at a dinner table with a full meal, candles and warm light"
+    },
+    {
+      "lesson": "a2-05",
+      "file": "halfpast.webp",
+      "path": "public/images/lessons/a2/a2-05/halfpast.webp",
+      "prompt": "A simple clock face showing 7:30"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-06/cover.webp",
+      "prompt": "A bird's eye view of a city map with a dotted route marked on it, arrows showing left and right turns"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "ubahn.webp",
+      "path": "public/images/lessons/a2/a2-06/ubahn.webp",
+      "prompt": "A modern underground metro train arriving at a station platform"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "train.webp",
+      "path": "public/images/lessons/a2/a2-06/train.webp",
+      "prompt": "A passenger train at a station, doors open, passengers boarding"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "bike.webp",
+      "path": "public/images/lessons/a2/a2-06/bike.webp",
+      "prompt": "A person cycling on a city street with a helmet and a backpack"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "walk.webp",
+      "path": "public/images/lessons/a2/a2-06/walk.webp",
+      "prompt": "A person walking on a sunny pavement with a destination sign ahead"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "left.webp",
+      "path": "public/images/lessons/a2/a2-06/left.webp",
+      "prompt": "A large blue arrow pointing left on a plain background"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "right.webp",
+      "path": "public/images/lessons/a2/a2-06/right.webp",
+      "prompt": "A large green arrow pointing right on a plain background"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "busstop.webp",
+      "path": "public/images/lessons/a2/a2-06/busstop.webp",
+      "prompt": "A bus stop sign on a pavement with a bus approaching in the background"
+    },
+    {
+      "lesson": "a2-06",
+      "file": "station.webp",
+      "path": "public/images/lessons/a2/a2-06/station.webp",
+      "prompt": "A train station building entrance with an arched roof and people walking in"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-07/cover.webp",
+      "prompt": "A smiling shopper holding a shopping bag outside a boutique shop window on a sunny European street"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "till.webp",
+      "path": "public/images/lessons/a2/a2-07/till.webp",
+      "prompt": "A modern supermarket checkout till with a cashier smiling and a conveyor belt with groceries"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "size.webp",
+      "path": "public/images/lessons/a2/a2-07/size.webp",
+      "prompt": "Neatly folded clothes on a shelf with clothing tags indicating different sizes"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "fittingroom.webp",
+      "path": "public/images/lessons/a2/a2-07/fittingroom.webp",
+      "prompt": "A curtained fitting room cabin with a full-length mirror and a hook"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "price.webp",
+      "path": "public/images/lessons/a2/a2-07/price.webp",
+      "prompt": "A price comparison with two price tags, one showing a discount tag beside a product"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "cash.webp",
+      "path": "public/images/lessons/a2/a2-07/cash.webp",
+      "prompt": "Euro banknotes and coins neatly fanned out on a wooden counter"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "card.webp",
+      "path": "public/images/lessons/a2/a2-07/card.webp",
+      "prompt": "A person tapping a contactless payment card onto a small card terminal"
+    },
+    {
+      "lesson": "a2-07",
+      "file": "shirt.webp",
+      "path": "public/images/lessons/a2/a2-07/shirt.webp",
+      "prompt": "A neatly pressed collared shirt on a wooden hanger against a clean background"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-08/cover.webp",
+      "prompt": "A friendly doctor in a white coat speaking kindly with a patient in a bright consultation room"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "head.webp",
+      "path": "public/images/lessons/a2/a2-08/head.webp",
+      "prompt": "A person with a gentle hand to their forehead resting on a chair"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "back.webp",
+      "path": "public/images/lessons/a2/a2-08/back.webp",
+      "prompt": "An outline illustration of human back posture sitting ergonomically on a chair"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "body.webp",
+      "path": "public/images/lessons/a2/a2-08/body.webp",
+      "prompt": "A stylised human figure showing the arms and legs in a friendly vector anatomy diagram"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "fever.webp",
+      "path": "public/images/lessons/a2/a2-08/fever.webp",
+      "prompt": "A thermometer resting beside a warm cup of herbal tea and a blanket"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "cough.webp",
+      "path": "public/images/lessons/a2/a2-08/cough.webp",
+      "prompt": "A person drinking warm tea with a cozy scarf wrapped around their neck"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "appointment.webp",
+      "path": "public/images/lessons/a2/a2-08/appointment.webp",
+      "prompt": "A desk calendar with a stethoscope and a pen lying across it"
+    },
+    {
+      "lesson": "a2-08",
+      "file": "prescription.webp",
+      "path": "public/images/lessons/a2/a2-08/prescription.webp",
+      "prompt": "A doctor's prescription note lying beside two medicine blister packs"
+    },
+    {
+      "lesson": "a2-09",
+      "file": "cover.webp",
+      "path": "public/images/lessons/a2/a2-09/cover.webp",
+      "prompt": "A proud student celebrating with a completed quiz paper, a green checkmark, and a small golden star trophy"
+    }
+  ]
+}

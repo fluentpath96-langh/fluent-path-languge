@@ -1,0 +1,135 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "title": "Nationalities & Languages",
+  "title_ur": "قومیتیں اور زبانیں",
+  "goal": "Say which country you come from, what nationality you are, which languages you speak, and ask for help when you do not understand.",
+  "goal_ur": "بتائیں کہ آپ کس ملک سے ہیں، آپ کی قومیت کیا ہے، آپ کون سی زبانیں بولتے ہیں، اور جب بات سمجھ نہ آئے تو مدد کیسے مانگیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "die Sprache", "en": "the language", "ur": "زبان", "example_de": "Deutsch ist eine Sprache.", "example_en": "German is a language.", "example_ur": "جرمن ایک زبان ہے۔", "image": "speech.webp" },
+    { "de": "das Land", "en": "the country", "ur": "ملک", "example_de": "Pakistan ist ein Land.", "example_en": "Pakistan is a country.", "example_ur": "پاکستان ایک ملک ہے۔", "image": "globe.webp" },
+    { "de": "Ich spreche Urdu.", "en": "I speak Urdu.", "ur": "میں اردو بولتا ہوں۔", "example_de": "Ich spreche Urdu und Englisch.", "example_en": "I speak Urdu and English.", "example_ur": "میں اردو اور انگریزی بولتا ہوں۔" },
+    { "de": "Ich spreche ein bisschen Deutsch.", "en": "I speak a little German.", "ur": "میں تھوڑی سی جرمن بولتا ہوں۔", "example_de": "Ich lerne Deutsch. Ich spreche ein bisschen Deutsch.", "example_en": "I am learning German. I speak a little German.", "example_ur": "میں جرمن سیکھ رہا ہوں۔ میں تھوڑی سی جرمن بولتا ہوں۔" },
+    { "de": "Sprichst du Englisch?", "en": "Do you speak English? (informal)", "ur": "کیا تم انگریزی بولتے ہو؟ (بے تکلف)", "example_de": "Max, sprichst du Englisch?", "example_en": "Max, do you speak English?", "example_ur": "میکس، کیا تم انگریزی بولتے ہو؟" },
+    { "de": "Sprechen Sie Deutsch?", "en": "Do you speak German? (formal)", "ur": "کیا آپ جرمن بولتے ہیں؟ (رسمی)", "example_de": "Entschuldigung, sprechen Sie Deutsch?", "example_en": "Excuse me, do you speak German?", "example_ur": "معاف کیجیے گا، کیا آپ جرمن بولتے ہیں؟" },
+    { "de": "Ich bin Pakistaner.", "en": "I am Pakistani. (man)", "ur": "میں پاکستانی ہوں۔ (مرد)", "example_de": "Ali ist Pakistaner.", "example_en": "Ali is Pakistani.", "example_ur": "علی پاکستانی ہے۔" },
+    { "de": "Ich bin Pakistanerin.", "en": "I am Pakistani. (woman)", "ur": "میں پاکستانی ہوں۔ (عورت)", "example_de": "Ayesha ist Pakistanerin.", "example_en": "Ayesha is Pakistani.", "example_ur": "عائشہ پاکستانی ہے۔" },
+    { "de": "Ich bin Deutscher.", "en": "I am German. (man)", "ur": "میں جرمن ہوں۔ (مرد)", "example_de": "Max ist Deutscher.", "example_en": "Max is German.", "example_ur": "میکس جرمن ہے۔" },
+    { "de": "Ich bin Deutsche.", "en": "I am German. (woman)", "ur": "میں جرمن ہوں۔ (عورت)", "example_de": "Anna ist Deutsche.", "example_en": "Anna is German.", "example_ur": "انا جرمن ہے۔" },
+    { "de": "Ich verstehe.", "en": "I understand.", "ur": "میں سمجھ گیا/گئی۔", "example_de": "Ah, ich verstehe!", "example_en": "Ah, I understand!", "example_ur": "اچھا، میں سمجھ گیا!", "image": "understand.webp" },
+    { "de": "Ich verstehe nicht.", "en": "I do not understand.", "ur": "مجھے سمجھ نہیں آیا۔", "example_de": "Entschuldigung, ich verstehe nicht.", "example_en": "Sorry, I do not understand.", "example_ur": "معاف کیجیے گا، مجھے سمجھ نہیں آیا۔" },
+    { "de": "Noch einmal, bitte.", "en": "Once more, please.", "ur": "ایک بار پھر، براہِ مہربانی۔", "example_de": "Noch einmal, bitte. Wie heißen Sie?", "example_en": "Once more, please. What is your name?", "example_ur": "ایک بار پھر، براہِ مہربانی۔ آپ کا نام کیا ہے؟" },
+    { "de": "Langsam, bitte.", "en": "Slowly, please.", "ur": "آہستہ، براہِ مہربانی۔", "example_de": "Langsam, bitte. Ich lerne Deutsch.", "example_en": "Slowly, please. I am learning German.", "example_ur": "آہستہ، براہِ مہربانی۔ میں جرمن سیکھ رہا ہوں۔", "image": "slow.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "Countries, nationalities and languages",
+      "title_ur": "ممالک، قومیتیں اور زبانیں",
+      "explanation": "Every country has a nationality word and a language word. Nationalities and languages are written with a capital letter in German. For a woman, add -in to the nationality: Pakistaner becomes Pakistanerin. Deutsch changes to Deutscher (man) and Deutsche (woman). Do not use an article before nationalities or languages: say 'Ich bin Pakistaner' and 'Ich spreche Deutsch'.",
+      "explanation_ur": "ہر ملک کے لیے قومیت کا ایک لفظ اور زبان کا ایک لفظ ہوتا ہے۔ جرمن میں قومیتیں اور زبانیں بڑے حرف سے لکھی جاتی ہیں۔ عورت کے لیے قومیت کے آخر میں -in لگا دیں: Pakistaner سے Pakistanerin بنتا ہے۔ Deutsch کی شکلیں Deutscher (مرد) اور Deutsche (عورت) ہیں۔ قومیت اور زبان سے پہلے article نہیں لگتا: 'Ich bin Pakistaner' اور 'Ich spreche Deutsch' کہیں۔",
+      "examples": [
+        { "de": "Pakistan – Pakistaner/Pakistanerin – Urdu", "en": "country – nationality (man/woman) – language", "ur": "ملک – قومیت (مرد/عورت) – زبان" },
+        { "de": "Deutschland – Deutscher/Deutsche – Deutsch", "en": "Germany – German (man/woman) – German", "ur": "جرمنی – جرمن (مرد/عورت) – جرمن زبان" },
+        { "de": "England – Engländer/Engländerin – Englisch", "en": "England – English (man/woman) – English", "ur": "انگلینڈ – انگریز (مرد/عورت) – انگریزی" },
+        { "de": "Indien – Inder/Inderin – Hindi", "en": "India – Indian (man/woman) – Hindi", "ur": "بھارت – بھارتی (مرد/عورت) – ہندی" },
+        { "de": "Türkei – Türke/Türkin – Türkisch", "en": "Turkey – Turkish (man/woman) – Turkish", "ur": "ترکی – ترک (مرد/عورت) – ترکی زبان" },
+        { "de": "Saudi-Arabien – Saudi-Araber/Saudi-Araberin – Arabisch", "en": "Saudi Arabia – Saudi (man/woman) – Arabic", "ur": "سعودی عرب – سعودی (مرد/عورت) – عربی" }
+      ]
+    },
+    {
+      "title": "The verb sprechen and yes/no questions",
+      "title_ur": "فعل sprechen اور ہاں/نہیں والے سوالات",
+      "explanation": "The verb 'sprechen' (to speak) changes its vowel with du and er/sie/es: ich spreche, du sprichst, er/sie/es spricht, Sie sprechen. For a question that can be answered with yes or no, the verb goes first: 'Sprichst du Englisch?' or 'Sprechen Sie Deutsch?'. You can answer with 'Ja, ...' or 'Nein, ...', or with 'Ein bisschen' (a little).",
+      "explanation_ur": "فعل 'sprechen' (بولنا) میں du اور er/sie/es کے ساتھ حرفِ علت بدل جاتا ہے: ich spreche, du sprichst, er/sie/es spricht, Sie sprechen۔ جس سوال کا جواب ہاں یا نہیں میں ہو، اس میں فعل سب سے پہلے آتا ہے: 'Sprichst du Englisch؟' یا 'Sprechen Sie Deutsch؟'۔ جواب میں 'Ja, ...' یا 'Nein, ...' کہہ سکتے ہیں، یا 'Ein bisschen' (تھوڑا سا) بھی کہہ سکتے ہیں۔",
+      "examples": [
+        { "de": "ich spreche – du sprichst – Sie sprechen", "en": "I speak – you speak – you (formal) speak", "ur": "میں بولتا ہوں – تم بولتے ہو – آپ بولتے ہیں" },
+        { "de": "Sprichst du Englisch? – Ja, ich spreche Englisch.", "en": "Yes/no question: the verb comes first", "ur": "ہاں/نہیں والا سوال: فعل سب سے پہلے آتا ہے" },
+        { "de": "Sprechen Sie Deutsch? – Ein bisschen.", "en": "Do you speak German? – A little.", "ur": "کیا آپ جرمن بولتے ہیں؟ – تھوڑی سی۔" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Herr Keller", "de": "Guten Tag! Woher kommen Sie?", "en": "Good day! Where are you from?", "ur": "دن بخیر! آپ کہاں سے ہیں؟" },
+    { "speaker": "Ayesha", "de": "Guten Tag! Ich bin Pakistanerin. Ich komme aus Lahore.", "en": "Good day! I am Pakistani. I come from Lahore.", "ur": "دن بخیر! میں پاکستانی ہوں۔ میں لاہور سے ہوں۔" },
+    { "speaker": "Herr Keller", "de": "Sprechen Sie Englisch?", "en": "Do you speak English?", "ur": "کیا آپ انگریزی بولتی ہیں؟" },
+    { "speaker": "Ayesha", "de": "Ja, ich spreche Urdu, Englisch und ein bisschen Deutsch.", "en": "Yes, I speak Urdu, English and a little German.", "ur": "جی ہاں، میں اردو، انگریزی اور تھوڑی سی جرمن بولتی ہوں۔" },
+    { "speaker": "Herr Keller", "de": "Sehr gut! Ich komme aus Deutschland und ich spreche ein bisschen Englisch.", "en": "Very good! I come from Germany and I speak a little English.", "ur": "بہت اچھے! میں جرمنی سے ہوں اور میں تھوڑی سی انگریزی بولتا ہوں۔" },
+    { "speaker": "Ayesha", "de": "Entschuldigung, noch einmal, bitte. Langsam, bitte.", "en": "Excuse me, once more, please. Slowly, please.", "ur": "معاف کیجیے گا، ایک بار پھر، براہِ مہربانی۔ آہستہ، براہِ مہربانی۔" },
+    { "speaker": "Herr Keller", "de": "Gern! Ich bin Deutscher. Ich komme aus Berlin.", "en": "Gladly! I am German. I come from Berlin.", "ur": "ضرور! میں جرمن ہوں۔ میں برلن سے ہوں۔" },
+    { "speaker": "Ayesha", "de": "Ah, ich verstehe! Freut mich!", "en": "Ah, I understand! Nice to meet you!", "ur": "اچھا، میں سمجھ گئی! مل کر خوشی ہوئی!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence means 'I speak a little German'?",
+      "options": ["Ich spreche Deutsch.", "Ich spreche ein bisschen Deutsch.", "Ich verstehe Deutsch.", "Ich bin Deutsch."],
+      "answer": "Ich spreche ein bisschen Deutsch.",
+      "explanation": "'ein bisschen' means 'a little'.",
+      "explanation_ur": "'ein bisschen' کا مطلب 'تھوڑا سا' ہے۔",
+      "hint_ur": "'تھوڑا سا' کے لیے دو الفاظ آتے ہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "A woman from Pakistan says:",
+      "options": ["Ich bin Pakistaner.", "Ich bin Pakistanerin.", "Ich bin Pakistan.", "Ich bin Pakistane."],
+      "answer": "Ich bin Pakistanerin.",
+      "explanation": "For a woman we add -in: Pakistanerin.",
+      "explanation_ur": "عورت کے لیے آخر میں -in لگتا ہے: Pakistanerin۔",
+      "hint_ur": "عورت کی قومیت کے آخر میں in لگائیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you ask your teacher (formal) if they speak English?",
+      "options": ["Sprichst du Englisch?", "Sprechen Sie Englisch?", "Sprecht ihr Englisch?", "Du sprichst Englisch?"],
+      "answer": "Sprechen Sie Englisch?",
+      "explanation": "With a teacher we use the formal 'Sie', and the verb comes first: Sprechen Sie ...?",
+      "explanation_ur": "استاد کے ساتھ رسمی 'Sie' آتا ہے اور فعل سب سے پہلے آتا ہے: Sprechen Sie ...؟",
+      "hint_ur": "رسمی انداز میں Sie آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What do you say when someone speaks too fast?",
+      "options": ["Langsam, bitte.", "Guten Tag.", "Freut mich.", "Tschüss."],
+      "answer": "Langsam, bitte.",
+      "explanation": "'Langsam, bitte' means 'Slowly, please'.",
+      "explanation_ur": "'Langsam, bitte' کا مطلب 'آہستہ، براہِ مہربانی' ہے۔",
+      "hint_ur": "انگریزی slow سے ملتا جلتا لفظ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ Urdu.",
+      "answer": "spreche",
+      "explanation": "With 'ich' the verb sprechen ends in -e: ich spreche.",
+      "explanation_ur": "'ich' کے ساتھ فعل sprechen کے آخر میں -e آتا ہے: ich spreche۔",
+      "hint_ur": "sprechen کا ich والا روپ، sp سے شروع۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "____ du Englisch?",
+      "answer": "Sprichst",
+      "explanation": "With 'du' the vowel changes: du sprichst.",
+      "explanation_ur": "'du' کے ساتھ حرفِ علت بدل جاتا ہے: du sprichst۔",
+      "hint_ur": "e کی جگہ i آتا ہے اور آخر میں st۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I am German. (a man)",
+      "answer": "Ich bin Deutscher",
+      "acceptable": ["ich bin deutscher", "Ich bin Deutscher."],
+      "explanation": "A man says 'Deutscher', a woman says 'Deutsche'.",
+      "explanation_ur": "مرد 'Deutscher' کہتا ہے اور عورت 'Deutsche'۔",
+      "hint_ur": "مرد کے لیے آخر میں r آتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Once more, please.",
+      "answer": "Noch einmal, bitte",
+      "acceptable": ["noch einmal, bitte", "Noch einmal bitte", "noch einmal bitte", "Noch einmal, bitte."],
+      "explanation": "'Noch einmal, bitte' is the polite way to ask someone to repeat.",
+      "explanation_ur": "'Noch einmal, bitte' دہرانے کی درخواست کا مہذب انداز ہے۔",
+      "hint_ur": "تین الفاظ ہیں: Noch، einmal اور bitte۔"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "title": "Accusative Case (Akkusativ)",
+  "title_ur": "Accusative Case (Akkusativ)",
+  "goal": "Understand the accusative case, change the article for masculine nouns, and use accusative correctly after common verbs.",
+  "goal_ur": "accusative case سمجھیں، مذکر اسموں کے لیے article بدلنا سیکھیں اور عام افعال کے بعد accusative درست طریقے سے استعمال کریں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Akkusativ", "en": "the accusative case (the direct object)", "ur": "accusative case (جملے کا مفعول)", "example_de": "Ich sehe den Mann.", "example_en": "I see the man.", "example_ur": "میں آدمی کو دیکھتا ہوں۔" },
+    { "de": "sehen", "en": "to see", "ur": "دیکھنا", "example_de": "Ich sehe den Hund.", "example_en": "I see the dog.", "example_ur": "میں کتے کو دیکھتا ہوں۔", "image": "see.webp" },
+    { "de": "suchen", "en": "to look for, to search", "ur": "ڈھونڈنا، تلاش کرنا", "example_de": "Ich suche den Bahnhof.", "example_en": "I am looking for the train station.", "example_ur": "میں ریلوے اسٹیشن ڈھونڈ رہا ہوں۔", "image": "search.webp" },
+    { "de": "kennen", "en": "to know (a person or place)", "ur": "جاننا (کسی شخص یا جگہ کو)", "example_de": "Ich kenne einen guten Koch.", "example_en": "I know a good cook.", "example_ur": "میں ایک اچھے باورچی کو جانتا ہوں۔" },
+    { "de": "besuchen", "en": "to visit", "ur": "ملنے جانا، دیکھنے جانا", "example_de": "Ich besuche einen Freund.", "example_en": "I visit a friend.", "example_ur": "میں ایک دوست سے ملنے جاتا ہوں۔", "image": "visit.webp" },
+    { "de": "kaufen", "en": "to buy", "ur": "خریدنا", "example_de": "Ich kaufe einen Kaffee.", "example_en": "I buy a coffee.", "example_ur": "میں ایک کافی خریدتا ہوں۔" },
+    { "de": "brauchen", "en": "to need", "ur": "ضرورت ہونا، چاہیے", "example_de": "Ich brauche einen Stift.", "example_en": "I need a pen.", "example_ur": "مجھے ایک قلم چاہیے۔", "image": "pen.webp" },
+    { "de": "lieben", "en": "to love", "ur": "پیار کرنا", "example_de": "Ich liebe meinen Vater.", "example_en": "I love my father.", "example_ur": "میں اپنے والد سے پیار کرتا ہوں۔" },
+    { "de": "den Mann", "en": "the man (accusative of der Mann)", "ur": "آدمی کو (der Mann کا accusative)", "example_de": "Ich sehe den Mann.", "example_en": "I see the man.", "example_ur": "میں آدمی کو دیکھتا ہوں۔" },
+    { "de": "die Frau", "en": "the woman (stays die in accusative)", "ur": "عورت (accusative میں بھی die)", "example_de": "Ich sehe die Frau.", "example_en": "I see the woman.", "example_ur": "میں عورت کو دیکھتا ہوں۔" },
+    { "de": "das Kind", "en": "the child (stays das in accusative)", "ur": "بچہ (accusative میں بھی das)", "example_de": "Ich sehe das Kind.", "example_en": "I see the child.", "example_ur": "میں بچے کو دیکھتا ہوں۔" },
+    { "de": "einen Freund", "en": "a friend (accusative of ein Freund)", "ur": "ایک دوست کو (ein Freund کا accusative)", "example_de": "Ich habe einen Freund in Berlin.", "example_en": "I have a friend in Berlin.", "example_ur": "میرا برلن میں ایک دوست ہے۔" },
+    { "de": "Es gibt + Akkusativ", "en": "There is / there are (always accusative)", "ur": "... موجود ہے / ... ہیں (ہمیشہ accusative)", "example_de": "Es gibt einen Supermarkt hier.", "example_en": "There is a supermarket here.", "example_ur": "یہاں ایک سپرمارکیٹ ہے۔", "image": "supermarket.webp" },
+    { "de": "Wen siehst du?", "en": "Whom do you see? (accusative question word)", "ur": "تم کسے دیکھتے ہو؟ (accusative کا سوالیہ لفظ)", "example_de": "Wen siehst du? – Ich sehe den Lehrer.", "example_en": "Whom do you see? – I see the teacher.", "example_ur": "تم کسے دیکھتے ہو؟ – میں استاد کو دیکھتا ہوں۔" }
+  ],
+  "grammar": [
+    {
+      "title": "The accusative case: only der changes",
+      "title_ur": "Accusative case: صرف der بدلتا ہے",
+      "explanation": "The accusative is used for the direct object, the person or thing that the action is done to. Only the masculine article changes: 'der' becomes 'den' and 'ein' becomes 'einen'. The feminine (die / eine) and neuter (das / ein) articles stay exactly the same in the accusative. The plural 'die' also stays the same. So whenever you see a masculine noun as a direct object, change der to den and ein to einen. This is the only change you need to learn for now.",
+      "explanation_ur": "Accusative جملے کے اس حصے کے لیے ہے جس پر عمل ہو رہا ہو۔ صرف مذکر article بدلتا ہے: 'der' سے 'den' اور 'ein' سے 'einen' بن جاتا ہے۔ مؤنث (die / eine) اور نیوٹر (das / ein) کے articles accusative میں بالکل وہی رہتے ہیں۔ جمع 'die' بھی نہیں بدلتی۔ یعنی جب بھی کوئی مذکر اسم direct object ہو، der کو den اور ein کو einen سے بدلیں۔ ابھی کے لیے یہی واحد تبدیلی یاد کرنی ہے۔",
+      "examples": [
+        { "de": "der Hund → Ich sehe den Hund.", "en": "der becomes den", "ur": "der سے den" },
+        { "de": "ein Mann → Ich kenne einen Mann.", "en": "ein becomes einen", "ur": "ein سے einen" },
+        { "de": "die Frau → Ich sehe die Frau.", "en": "die stays die", "ur": "die وہی رہتا ہے" },
+        { "de": "das Kind → Ich sehe das Kind.", "en": "das stays das", "ur": "das وہی رہتا ہے" }
+      ]
+    },
+    {
+      "title": "Verbs that always take accusative",
+      "title_ur": "وہ افعال جو ہمیشہ accusative لیتے ہیں",
+      "explanation": "These common verbs always take a direct object in the accusative: sehen (to see), suchen (to look for), kennen (to know), besuchen (to visit), kaufen (to buy), brauchen (to need), lieben (to love), haben (to have), essen (to eat), trinken (to drink). The phrase 'es gibt' (there is/are) always takes the accusative too: 'Es gibt einen Supermarkt.' The question word for accusative persons is 'Wen?' (whom?) and for things it is 'Was?' (what?).",
+      "explanation_ur": "یہ عام افعال ہمیشہ accusative میں direct object لیتے ہیں: sehen (دیکھنا)، suchen (ڈھونڈنا)، kennen (جاننا)، besuchen (ملنے جانا)، kaufen (خریدنا)، brauchen (ضرورت ہونا)، lieben (پیار کرنا)، haben (رکھنا)، essen (کھانا)، trinken (پینا)۔ جملے 'es gibt' (موجود ہے/ہیں) کے بعد بھی ہمیشہ accusative آتا ہے: 'Es gibt einen Supermarkt.'۔ accusative میں اشخاص کے لیے سوالیہ لفظ 'Wen؟' (کسے؟) اور چیزوں کے لیے 'Was؟' (کیا؟) ہے۔",
+      "examples": [
+        { "de": "Ich kaufe einen Kaffee.", "en": "kaufen + accusative", "ur": "kaufen + accusative" },
+        { "de": "Es gibt einen Supermarkt.", "en": "es gibt always takes accusative", "ur": "es gibt کے بعد ہمیشہ accusative" },
+        { "de": "Wen siehst du? – Den Lehrer.", "en": "Wen = accusative question for a person", "ur": "Wen = شخص کے لیے accusative سوالیہ لفظ" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Ich suche einen Supermarkt. Kennst du einen?", "en": "I am looking for a supermarket. Do you know one?", "ur": "میں ایک سپرمارکیٹ ڈھونڈ رہی ہوں۔ کیا تم کوئی جانتے ہو؟" },
+    { "speaker": "Max", "de": "Ja, es gibt einen Supermarkt hier in der Nähe.", "en": "Yes, there is a supermarket near here.", "ur": "جی ہاں، یہاں قریب ایک سپرمارکیٹ ہے۔" },
+    { "speaker": "Anna", "de": "Super! Ich brauche Brot und Milch.", "en": "Great! I need bread and milk.", "ur": "بہت خوب! مجھے روٹی اور دودھ چاہیے۔" },
+    { "speaker": "Max", "de": "Ich kaufe auch einen Kaffee. Siehst du den Mann dort?", "en": "I am also buying a coffee. Do you see the man there?", "ur": "میں بھی ایک کافی خرید رہا ہوں۔ کیا تم وہاں کھڑے آدمی کو دیکھتی ہو؟" },
+    { "speaker": "Anna", "de": "Ja, ich sehe den Mann. Wen kennst du hier?", "en": "Yes, I see the man. Whom do you know here?", "ur": "جی ہاں، میں آدمی کو دیکھتی ہوں۔ تم یہاں کسے جانتے ہو؟" },
+    { "speaker": "Max", "de": "Ich kenne einen Freund hier. Er heißt Ali.", "en": "I know a friend here. His name is Ali.", "ur": "میں یہاں ایک دوست کو جانتا ہوں۔ اس کا نام علی ہے۔" },
+    { "speaker": "Anna", "de": "Ich besuche meinen Bruder heute.", "en": "I am visiting my brother today.", "ur": "میں آج اپنے بھائی سے ملنے جا رہی ہوں۔" },
+    { "speaker": "Max", "de": "Ich liebe meine Familie. Ich besuche sie immer am Wochenende.", "en": "I love my family. I always visit them at the weekend.", "ur": "میں اپنے گھر والوں سے پیار کرتا ہوں۔ میں ہمیشہ ہفتے کے آخر میں ان سے ملنے جاتا ہوں۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which article changes in the accusative?",
+      "options": ["die", "das", "der", "all three change"],
+      "answer": "der",
+      "explanation": "Only the masculine 'der' changes to 'den'. The others stay the same.",
+      "explanation_ur": "صرف مذکر 'der' سے 'den' بن جاتا ہے۔ باقی وہی رہتے ہیں۔",
+      "hint_ur": "صرف ایک article بدلتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich sehe ____ Hund.'",
+      "options": ["der", "die", "den", "dem"],
+      "answer": "den",
+      "explanation": "'der Hund' is masculine; in accusative 'der' becomes 'den'.",
+      "explanation_ur": "'der Hund' مذکر ہے؛ accusative میں 'der' سے 'den' بن جاتا ہے۔",
+      "hint_ur": "مذکر اسم + direct object = den۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich kaufe ____ Lampe.'",
+      "options": ["den", "der", "das", "die"],
+      "answer": "die",
+      "explanation": "'die Lampe' is feminine; in accusative 'die' stays 'die'.",
+      "explanation_ur": "'die Lampe' مؤنث ہے؛ accusative میں 'die' وہی رہتا ہے۔",
+      "hint_ur": "مؤنث accusative میں نہیں بدلتا۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Es gibt ____ Supermarkt hier.'",
+      "options": ["der", "den", "einem", "einen"],
+      "answer": "einen",
+      "explanation": "'es gibt' always takes accusative; 'der Supermarkt' is masculine so 'ein' becomes 'einen'.",
+      "explanation_ur": "'es gibt' کے بعد ہمیشہ accusative آتا ہے؛ 'der Supermarkt' مذکر ہے اس لیے 'ein' سے 'einen' بنتا ہے۔",
+      "hint_ur": "es gibt + مذکر اسم = einen۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich besuche ____ Freund in Berlin. (a friend)",
+      "answer": "einen",
+      "explanation": "'der Freund' is masculine; after 'besuchen' (accusative verb) 'ein' becomes 'einen'.",
+      "explanation_ur": "'der Freund' مذکر ہے؛ 'besuchen' (accusative فعل) کے بعد 'ein' سے 'einen' بنتا ہے۔",
+      "hint_ur": "مذکر اسم + besuchen = einen۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "____ siehst du? – Den Lehrer. (whom)",
+      "answer": "Wen",
+      "explanation": "'Wen?' is the accusative question word for a person.",
+      "explanation_ur": "'Wen؟' کسی شخص کے لیے accusative سوالیہ لفظ ہے۔",
+      "hint_ur": "شخص کے بارے میں accusative سوال۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I see the man.",
+      "answer": "Ich sehe den Mann",
+      "acceptable": ["ich sehe den mann", "Ich sehe den Mann."],
+      "explanation": "der Mann → den Mann in the accusative.",
+      "explanation_ur": "der Mann → accusative میں den Mann۔",
+      "hint_ur": "Ich sehe سے شروع کریں اور der کو den سے بدلیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I need a pen.",
+      "answer": "Ich brauche einen Stift",
+      "acceptable": ["ich brauche einen stift", "Ich brauche einen Stift."],
+      "explanation": "'der Stift' is masculine; ein becomes einen after 'brauchen'.",
+      "explanation_ur": "'der Stift' مذکر ہے؛ 'brauchen' کے بعد ein سے einen بنتا ہے۔",
+      "hint_ur": "Ich brauche سے شروع کریں۔"
+    }
+  ]
+}

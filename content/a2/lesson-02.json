@@ -1,0 +1,133 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "title": "Modal Verbs (Modalverben)",
+  "title_ur": "Modal افعال (Modalverben)",
+  "goal": "Learn the six modal verbs, use them to express ability, permission, obligation and desire, and build correct sentences.",
+  "goal_ur": "چھ modal افعال سیکھیں، انہیں صلاحیت، اجازت، ذمہ داری اور خواہش ظاہر کرنے کے لیے استعمال کریں اور درست جملے بنائیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "können", "en": "can, to be able to", "ur": "سکنا، قابل ہونا", "example_de": "Ich kann Deutsch sprechen.", "example_en": "I can speak German.", "example_ur": "میں جرمن بول سکتا ہوں۔", "image": "can.webp" },
+    { "de": "müssen", "en": "must, to have to", "ur": "لازمی کرنا، کرنا پڑنا", "example_de": "Ich muss jetzt gehen.", "example_en": "I have to go now.", "example_ur": "مجھے ابھی جانا ہے۔", "image": "must.webp" },
+    { "de": "wollen", "en": "to want to", "ur": "چاہنا", "example_de": "Ich will Deutsch lernen.", "example_en": "I want to learn German.", "example_ur": "میں جرمن سیکھنا چاہتا ہوں۔" },
+    { "de": "dürfen", "en": "may, to be allowed to", "ur": "اجازت ہونا", "example_de": "Hier darf man nicht rauchen.", "example_en": "One may not smoke here.", "example_ur": "یہاں سگریٹ پینے کی اجازت نہیں۔", "image": "nodrug.webp" },
+    { "de": "sollen", "en": "should, to be supposed to", "ur": "چاہیے، کرنا چاہیے", "example_de": "Du sollst mehr Wasser trinken.", "example_en": "You should drink more water.", "example_ur": "تمہیں زیادہ پانی پینا چاہیے۔" },
+    { "de": "möchten", "en": "would like to (polite want)", "ur": "چاہنا (مہذب انداز)", "example_de": "Ich möchte einen Kaffee, bitte.", "example_en": "I would like a coffee, please.", "example_ur": "میں ایک کافی لینا چاہوں گا، براہِ مہربانی۔" },
+    { "de": "Ich kann nicht kommen.", "en": "I cannot come.", "ur": "میں نہیں آ سکتا۔", "example_de": "Es tut mir leid, ich kann heute nicht kommen.", "example_en": "I am sorry, I cannot come today.", "example_ur": "مجھے افسوس ہے، میں آج نہیں آ سکتا۔" },
+    { "de": "Darf ich ...?", "en": "May I ...? (asking permission)", "ur": "کیا میں ... سکتا ہوں؟ (اجازت مانگنا)", "example_de": "Darf ich das Fenster aufmachen?", "example_en": "May I open the window?", "example_ur": "کیا میں کھڑکی کھول سکتا ہوں؟", "image": "permission.webp" },
+    { "de": "Kann ich Ihnen helfen?", "en": "Can I help you? (formal)", "ur": "کیا میں آپ کی مدد کر سکتا ہوں؟ (رسمی)", "example_de": "Kann ich Ihnen helfen? – Ja, bitte!", "example_en": "Can I help you? – Yes, please!", "example_ur": "کیا میں آپ کی مدد کر سکتا ہوں؟ – جی ہاں، براہِ مہربانی!" },
+    { "de": "müde sein müssen", "en": "must be tired", "ur": "تھکا ہوا ہونا لازم ہے", "example_de": "Du musst müde sein!", "example_en": "You must be tired!", "example_ur": "تم ضرور تھکے ہوئے ہو گے!" },
+    { "de": "hier parken dürfen", "en": "to be allowed to park here", "ur": "یہاں پارک کرنے کی اجازت ہونا", "example_de": "Darf man hier parken?", "example_en": "Are you allowed to park here?", "example_ur": "کیا یہاں پارک کرنے کی اجازت ہے؟" },
+    { "de": "früh aufstehen müssen", "en": "to have to get up early", "ur": "جلدی اٹھنا ضروری ہونا", "example_de": "Morgen muss ich früh aufstehen.", "example_en": "Tomorrow I have to get up early.", "example_ur": "کل مجھے جلدی اٹھنا ہے۔" },
+    { "de": "Kannst du das wiederholen?", "en": "Can you repeat that?", "ur": "کیا تم یہ دہرا سکتے ہو؟", "example_de": "Kannst du das bitte wiederholen?", "example_en": "Can you please repeat that?", "example_ur": "کیا تم براہِ مہربانی یہ دہرا سکتے ہو؟" },
+    { "de": "Ich will nicht.", "en": "I do not want to.", "ur": "میں نہیں چاہتا۔", "example_de": "Ich will heute nicht ausgehen.", "example_en": "I do not want to go out today.", "example_ur": "میں آج باہر نہیں جانا چاہتا۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Modal verb forms and sentence structure",
+      "title_ur": "Modal افعال کی شکلیں اور جملے کی ساخت",
+      "explanation": "Modal verbs change their form for each person. The most important forms to memorize: können (ich kann, du kannst, er kann, wir können, ihr könnt, sie können); müssen (ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen); wollen (ich will, du willst, er will, wir wollen, ihr wollt, sie wollen); dürfen (ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen); sollen (ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen); möchten (ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten). Note: ich and er/sie/es have exactly the same form for all modal verbs (ich kann, er kann). The main verb always goes to the very end as an infinitive: 'Ich kann Deutsch sprechen.'",
+      "explanation_ur": "Modal افعال ہر ضمیر کے ساتھ شکل بدلتے ہیں۔ سب سے اہم شکلیں یاد کریں: können (ich kann, du kannst, er kann, wir können, ihr könnt, sie können)؛ müssen (ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen)؛ wollen (ich will, du willst, er will, wir wollen, ihr wollt, sie wollen)؛ dürfen (ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen)؛ sollen (ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen)؛ möchten (ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten)۔ نوٹ: تمام modal افعال میں ich اور er/sie/es کی شکل ایک جیسی ہوتی ہے (ich kann، er kann)۔ بنیادی فعل ہمیشہ جملے کے بالکل آخر میں infinitive کے طور پر آتا ہے: 'Ich kann Deutsch sprechen.'",
+      "examples": [
+        { "de": "ich kann – du kannst – er kann – wir können", "en": "können: I can – you can – he can – we can", "ur": "können: میں سکتا ہوں – تم سکتے ہو – وہ سکتا ہے – ہم سکتے ہیں" },
+        { "de": "ich muss – du musst – er muss – wir müssen", "en": "müssen: I must – you must – he must – we must", "ur": "müssen: مجھے ... ہے – تمہیں ... ہے – اسے ... ہے – ہمیں ... ہے" },
+        { "de": "Ich kann Deutsch sprechen.", "en": "modal + ... + infinitive at the end", "ur": "modal + ... + infinitive آخر میں" }
+      ]
+    },
+    {
+      "title": "Meaning differences and negation",
+      "title_ur": "معنی کا فرق اور نفی",
+      "explanation": "Each modal has a different meaning. 'können' = ability (I can swim); 'müssen' = necessity (I must work); 'wollen' = personal desire (I want to go); 'dürfen' = permission (you may enter); 'sollen' = instruction from someone else (you should call him); 'möchten' = polite wish (I would like a coffee). Important: 'nicht dürfen' means NOT ALLOWED (Hier darf man nicht rauchen = no smoking here), while 'nicht müssen' means do not need to (Du musst nicht kommen = you do not need to come). To negate, put 'nicht' before the infinitive at the end: 'Ich kann heute nicht kommen.'",
+      "explanation_ur": "ہر modal کا مطلب مختلف ہے۔ 'können' = صلاحیت (میں تیر سکتا ہوں)؛ 'müssen' = ضرورت (مجھے کام کرنا ہے)؛ 'wollen' = ذاتی خواہش (میں جانا چاہتا ہوں)؛ 'dürfen' = اجازت (تم داخل ہو سکتے ہو)؛ 'sollen' = کسی اور کی ہدایت (تمہیں اسے فون کرنا چاہیے)؛ 'möchten' = مہذب خواہش (میں ایک کافی لینا چاہوں گا)۔ اہم فرق: 'nicht dürfen' کا مطلب ممنوع ہے (Hier darf man nicht rauchen = یہاں سگریٹ ممنوع ہے) جبکہ 'nicht müssen' کا مطلب ضرورت نہیں (Du musst nicht kommen = تمہیں آنے کی ضرورت نہیں)۔ نفی کے لیے 'nicht' کو آخر میں موجود infinitive سے پہلے رکھیں: 'Ich kann heute nicht kommen.'",
+      "examples": [
+        { "de": "Ich kann schwimmen.", "en": "können = ability", "ur": "können = صلاحیت" },
+        { "de": "Hier darf man nicht rauchen.", "en": "nicht dürfen = not allowed", "ur": "nicht dürfen = ممنوع" },
+        { "de": "Du musst nicht kommen.", "en": "nicht müssen = do not need to (not: forbidden)", "ur": "nicht müssen = ضرورت نہیں (ممنوع نہیں)" },
+        { "de": "Ich kann heute nicht kommen.", "en": "nicht before the infinitive", "ur": "nicht infinitive سے پہلے" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Ayesha, kannst du mir helfen? Ich muss einen Text schreiben.", "en": "Ayesha, can you help me? I have to write a text.", "ur": "عائشہ، کیا تم میری مدد کر سکتی ہو؟ مجھے ایک متن لکھنا ہے۔" },
+    { "speaker": "Ayesha", "de": "Ja, ich kann dir helfen. Was musst du schreiben?", "en": "Yes, I can help you. What do you have to write?", "ur": "جی ہاں، میں تمہاری مدد کر سکتی ہوں۔ تمہیں کیا لکھنا ہے؟" },
+    { "speaker": "Max", "de": "Ich soll eine E-Mail auf Deutsch schreiben. Aber ich kann das nicht alleine.", "en": "I am supposed to write an email in German. But I cannot do that alone.", "ur": "مجھے جرمن میں ایک ای میل لکھنی ہے۔ لیکن میں یہ اکیلے نہیں کر سکتا۔" },
+    { "speaker": "Ayesha", "de": "Das können wir zusammen machen. Darf ich deinen Computer benutzen?", "en": "We can do that together. May I use your computer?", "ur": "ہم یہ ساتھ مل کر کر سکتے ہیں۔ کیا میں تمہارا کمپیوٹر استعمال کر سکتی ہوں؟" },
+    { "speaker": "Max", "de": "Natürlich darfst du das! Möchtest du einen Tee?", "en": "Of course you may! Would you like a tea?", "ur": "بالکل، تم استعمال کر سکتی ہو! کیا تم چائے لینا چاہتی ہو؟" },
+    { "speaker": "Ayesha", "de": "Ja, gern! Ich muss aber um vier Uhr gehen.", "en": "Yes, gladly! But I have to leave at four o'clock.", "ur": "جی ہاں، ضرور! لیکن مجھے چار بجے جانا ہے۔" },
+    { "speaker": "Max", "de": "Du musst nicht so früh gehen!", "en": "You do not need to leave so early!", "ur": "تمہیں اتنی جلدی جانے کی ضرورت نہیں!" },
+    { "speaker": "Ayesha", "de": "Ich will bleiben, aber ich soll meine Schwester abholen.", "en": "I want to stay, but I am supposed to pick up my sister.", "ur": "میں رہنا چاہتی ہوں، لیکن مجھے اپنی بہن کو لینے جانا ہے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Where does the infinitive go in a modal verb sentence?",
+      "options": ["second position", "right after the modal", "at the very end", "at the beginning"],
+      "answer": "at the very end",
+      "explanation": "In a modal sentence the infinitive goes to the very end: 'Ich kann Deutsch sprechen.'",
+      "explanation_ur": "Modal جملے میں infinitive بالکل آخر میں جاتا ہے: 'Ich kann Deutsch sprechen.'",
+      "hint_ur": "infinitive آخر میں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which modal means 'to be allowed to'?",
+      "options": ["müssen", "wollen", "dürfen", "sollen"],
+      "answer": "dürfen",
+      "explanation": "'dürfen' expresses permission.",
+      "explanation_ur": "'dürfen' اجازت ظاہر کرتا ہے۔",
+      "hint_ur": "Darf ich ...؟ کا modal۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Du musst nicht kommen' mean?",
+      "options": ["You must not come.", "You do not need to come.", "You cannot come.", "You should not come."],
+      "answer": "You do not need to come.",
+      "explanation": "'nicht müssen' means do not need to, not forbidden.",
+      "explanation_ur": "'nicht müssen' کا مطلب ضرورت نہیں ہے، ممنوع نہیں۔",
+      "hint_ur": "musst nicht ≠ ممنوع، بلکہ ضرورت نہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Er ____ Deutsch sprechen.'",
+      "options": ["kann", "kannst", "können", "könnt"],
+      "answer": "kann",
+      "explanation": "er/sie/es has the same form as ich: er kann.",
+      "explanation_ur": "er/sie/es کی شکل ich جیسی ہوتی ہے: er kann۔",
+      "hint_ur": "er کے ساتھ ich والی شکل۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ heute nicht kommen. (können)",
+      "answer": "kann",
+      "explanation": "With 'ich' the form is 'kann'.",
+      "explanation_ur": "'ich' کے ساتھ شکل 'kann' ہے۔",
+      "hint_ur": "ich کے ساتھ 'kann'۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Hier ____ man nicht rauchen. (dürfen)",
+      "answer": "darf",
+      "explanation": "'man' (one) uses the same form as er/sie/es: darf.",
+      "explanation_ur": "'man' (کوئی) er/sie/es والی شکل لیتا ہے: darf۔",
+      "hint_ur": "man کے ساتھ darf۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I want to learn German.",
+      "answer": "Ich will Deutsch lernen",
+      "acceptable": ["ich will deutsch lernen", "Ich will Deutsch lernen.", "Ich möchte Deutsch lernen", "ich möchte deutsch lernen"],
+      "explanation": "'wollen' or 'möchten' both work here; infinitive at the end.",
+      "explanation_ur": "'wollen' یا 'möchten' دونوں ٹھیک ہیں؛ infinitive آخر میں۔",
+      "hint_ur": "Ich will سے شروع، lernen آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: May I open the window?",
+      "answer": "Darf ich das Fenster aufmachen",
+      "acceptable": ["darf ich das fenster aufmachen", "Darf ich das Fenster aufmachen?", "Darf ich das Fenster öffnen", "darf ich das fenster öffnen"],
+      "explanation": "'Darf ich ...?' asks for permission; infinitive at the end.",
+      "explanation_ur": "'Darf ich ...؟' اجازت مانگنے کے لیے ہے؛ infinitive آخر میں۔",
+      "hint_ur": "Darf ich سے شروع، آخر میں aufmachen۔"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "a1-15",
+  "level": "A1",
+  "title": "Mini Test: Review of Lessons 9-14",
+  "title_ur": "مختصر امتحان: اسباق 9 تا 14 کا جائزہ",
+  "goal": "Review jobs, articles, plurals, colours, and food and drinks, and test yourself with 20 questions. You need 70% to pass.",
+  "goal_ur": "پیشے، articles، جمع، رنگ اور کھانے پینے کا جائزہ لیں اور 20 سوالات سے خود کو آزمائیں۔ کامیابی کے لیے 70 فیصد نمبر درکار ہیں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Beruf", "en": "the job, the profession", "ur": "پیشہ، کام", "example_de": "Was ist dein Beruf?", "example_en": "What is your job?", "example_ur": "تمہارا پیشہ کیا ہے؟" },
+    { "de": "Was sind Sie von Beruf?", "en": "What do you do for a living? (formal)", "ur": "آپ کیا کام کرتے ہیں؟ (رسمی)", "example_de": "Guten Tag! Was sind Sie von Beruf?", "example_en": "Good day! What do you do for a living?", "example_ur": "دن بخیر! آپ کیا کام کرتے ہیں؟" },
+    { "de": "der Arzt, die Ärztin", "en": "doctor (man, woman)", "ur": "ڈاکٹر (مرد، عورت)", "example_de": "Meine Mutter ist Ärztin.", "example_en": "My mother is a doctor.", "example_ur": "میری والدہ ڈاکٹر ہیں۔" },
+    { "de": "der Koch, die Köchin", "en": "cook, chef (man, woman)", "ur": "باورچی (مرد، عورت)", "example_de": "Mein Vater ist Koch.", "example_en": "My father is a cook.", "example_ur": "میرے والد باورچی ہیں۔" },
+    { "de": "Ich arbeite als Lehrer.", "en": "I work as a teacher.", "ur": "میں استاد کے طور پر کام کرتا ہوں۔", "example_de": "Ich arbeite als Lehrer in Berlin.", "example_en": "I work as a teacher in Berlin.", "example_ur": "میں برلن میں استاد کے طور پر کام کرتا ہوں۔" },
+    { "de": "der Tisch, die Lampe, das Buch", "en": "the table, the lamp, the book", "ur": "میز، لیمپ، کتاب", "example_de": "Der Tisch ist hier. Die Lampe ist hier. Das Buch ist hier.", "example_en": "The table is here. The lamp is here. The book is here.", "example_ur": "میز یہاں ہے۔ لیمپ یہاں ہے۔ کتاب یہاں ہے۔" },
+    { "de": "das Haus, die Häuser", "en": "the house, the houses", "ur": "گھر، گھر (جمع)", "example_de": "Das sind zwei Häuser.", "example_en": "These are two houses.", "example_ur": "یہ دو گھر ہیں۔" },
+    { "de": "der Hund, die Hunde", "en": "the dog, the dogs", "ur": "کتا، کتے", "example_de": "Das sind drei Hunde.", "example_en": "These are three dogs.", "example_ur": "یہ تین کتے ہیں۔" },
+    { "de": "das Kind, die Kinder", "en": "the child, the children", "ur": "بچہ، بچے", "example_de": "Das sind zwei Kinder.", "example_en": "These are two children.", "example_ur": "یہ دو بچے ہیں۔" },
+    { "de": "rot, blau, grün, gelb", "en": "red, blue, green, yellow", "ur": "سرخ، نیلا، سبز، پیلا", "example_de": "Der Apfel ist rot. Das Auto ist blau.", "example_en": "The apple is red. The car is blue.", "example_ur": "سیب سرخ ہے۔ گاڑی نیلی ہے۔" },
+    { "de": "schwarz, weiß, braun, grau", "en": "black, white, brown, grey", "ur": "کالا، سفید، بھورا، سرمئی", "example_de": "Die Katze ist schwarz und weiß.", "example_en": "The cat is black and white.", "example_ur": "بلی کالی اور سفید ہے۔" },
+    { "de": "Welche Farbe hat das Auto?", "en": "What colour is the car?", "ur": "گاڑی کا رنگ کیا ہے؟", "example_de": "Welche Farbe hat das Auto? – Es ist grün.", "example_en": "What colour is the car? – It is green.", "example_ur": "گاڑی کا رنگ کیا ہے؟ – وہ سبز ہے۔" },
+    { "de": "Ich möchte einen Tee, bitte.", "en": "I would like a tea, please.", "ur": "میں ایک چائے لینا چاہوں گا، براہِ مہربانی۔", "example_de": "Ich möchte einen Kaffee und eine Suppe, bitte.", "example_en": "I would like a coffee and a soup, please.", "example_ur": "میں ایک کافی اور ایک سوپ لینا چاہوں گا، براہِ مہربانی۔" },
+    { "de": "Guten Appetit!", "en": "Enjoy your meal!", "ur": "نوشِ جان!", "example_de": "Guten Appetit! – Danke, gleichfalls!", "example_en": "Enjoy your meal! – Thanks, you too!", "example_ur": "نوشِ جان! – شکریہ، آپ کو بھی!" }
+  ],
+  "grammar": [
+    {
+      "title": "Review: gender, plural and colours",
+      "title_ur": "جائزہ: جنس، جمع اور رنگ",
+      "explanation": "Every noun is der, die or das, so learn it with its article. Plurals follow five patterns (-e, -n/-en, -er, no ending, -s) and always take 'die'. After 'sein' colours never change (Die Tasche ist rot; Die Äpfel sind rot). Masculine words take 'einen' after 'haben' and 'möchte' (Ich möchte einen Tee), feminine words take 'eine' and neuter words take 'ein'.",
+      "explanation_ur": "ہر اسم der, die یا das ہوتا ہے، اس لیے اسے article کے ساتھ یاد کریں۔ جمع پانچ طریقوں سے بنتی ہے (-e, -n/-en, -er، کوئی اختتام نہیں، -s) اور ہمیشہ 'die' لیتی ہے۔ 'sein' کے بعد رنگ کی شکل نہیں بدلتی (Die Tasche ist rot؛ Die Äpfel sind rot)۔ 'haben' اور 'möchte' کے بعد مذکر الفاظ 'einen' لیتے ہیں (Ich möchte einen Tee)، مؤنث 'eine' اور نیوٹر 'ein' لیتے ہیں۔",
+      "examples": [
+        { "de": "der Hund → die Hunde, das Kind → die Kinder", "en": "plural patterns: -e and -er", "ur": "جمع کے طریقے: -e اور -er" },
+        { "de": "Die Tasche ist rot. Die Äpfel sind rot.", "en": "colour stays the same, only the verb changes", "ur": "رنگ وہی رہتا ہے، صرف فعل بدلتا ہے" },
+        { "de": "einen Tee, eine Suppe, ein Brot", "en": "einen (der), eine (die), ein (das)", "ur": "einen (der)، eine (die)، ein (das)" }
+      ]
+    },
+    {
+      "title": "Review: jobs, essen/trinken and möchte",
+      "title_ur": "جائزہ: پیشے، essen/trinken اور möchte",
+      "explanation": "Job words have a feminine form with -in (Lehrer → Lehrerin, Arzt → Ärztin) and no article after 'sein' (Ich bin Lehrerin). The verb 'arbeiten' adds an extra e (du arbeitest, er arbeitet). 'essen' changes to du isst and er isst, while 'trinken' is regular (du trinkst, er trinkt). Use 'Ich möchte ...' to order politely.",
+      "explanation_ur": "پیشوں کے الفاظ کی مؤنث شکل -in کے ساتھ بنتی ہے (Lehrer → Lehrerin، Arzt → Ärztin) اور 'sein' کے بعد article نہیں لگتا (Ich bin Lehrerin)۔ فعل 'arbeiten' میں اضافی e آ جاتا ہے (du arbeitest, er arbeitet)۔ 'essen' میں du isst اور er isst بنتا ہے جبکہ 'trinken' باقاعدہ ہے (du trinkst, er trinkt)۔ مہذب آرڈر کے لیے 'Ich möchte ...' استعمال کریں۔",
+      "examples": [
+        { "de": "Ich bin Lehrerin. Er arbeitet als Koch.", "en": "no article after sein; arbeitet + als", "ur": "sein کے بعد article نہیں؛ arbeitet + als" },
+        { "de": "Du isst Brot. Er trinkt Tee.", "en": "essen: du isst; trinken: er trinkt", "ur": "essen: du isst؛ trinken: er trinkt" },
+        { "de": "Was möchten Sie? – Ich möchte eine Suppe, bitte.", "en": "polite ordering", "ur": "مہذب آرڈر" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Ali", "de": "Guten Tag, Frau Weber! Ich möchte einen Kaffee. Und Sie?", "en": "Good day, Mrs. Weber! I would like a coffee. And you?", "ur": "دن بخیر، مسز ویبر! میں ایک کافی لینا چاہوں گا۔ اور آپ؟" },
+    { "speaker": "Frau Weber", "de": "Ich möchte einen Tee, bitte. Ich bin Lehrerin und ich habe Hunger.", "en": "I would like a tea, please. I am a teacher and I am hungry.", "ur": "میں ایک چائے لینا چاہوں گی۔ میں استانی ہوں اور مجھے بھوک لگی ہے۔" },
+    { "speaker": "Ali", "de": "Ich bin Krankenpfleger. Ich habe auch Hunger. Möchten Sie eine Suppe?", "en": "I am a nurse. I am hungry too. Would you like a soup?", "ur": "میں نرس ہوں۔ مجھے بھی بھوک لگی ہے۔ کیا آپ سوپ لینا چاہیں گی؟" },
+    { "speaker": "Frau Weber", "de": "Ja, gern! Und ein Brot. Wo ist der Kellner?", "en": "Yes, gladly! And some bread. Where is the waiter?", "ur": "جی ہاں، ضرور! اور روٹی بھی۔ ویٹر کہاں ہے؟" },
+    { "speaker": "Ali", "de": "Er ist hier. Entschuldigung, zwei Suppen und ein Brot, bitte!", "en": "He is here. Excuse me, two soups and a bread, please!", "ur": "وہ یہاں ہے۔ معاف کیجیے گا، دو سوپ اور ایک روٹی، براہِ مہربانی!" },
+    { "speaker": "Kellner", "de": "Gern! Ein Tee, ein Kaffee, zwei Suppen und ein Brot. Guten Appetit!", "en": "Gladly! A tea, a coffee, two soups and a bread. Enjoy your meal!", "ur": "ضرور! ایک چائے، ایک کافی، دو سوپ اور ایک روٹی۔ نوشِ جان!" },
+    { "speaker": "Frau Weber", "de": "Danke! Die Suppe ist gelb und das Brot ist braun.", "en": "Thank you! The soup is yellow and the bread is brown.", "ur": "شکریہ! سوپ پیلا ہے اور روٹی بھوری ہے۔" },
+    { "speaker": "Ali", "de": "Guten Appetit, Frau Weber!", "en": "Enjoy your meal, Mrs. Weber!", "ur": "نوشِ جان، مسز ویبر!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'a female teacher'?",
+      "options": ["die Lehrer", "die Lehrerin", "der Lehrerin", "das Lehrerin"],
+      "answer": "die Lehrerin",
+      "explanation": "For a woman we add -in and use 'die'.",
+      "explanation_ur": "عورت کے لیے -in لگتا ہے اور 'die' استعمال ہوتا ہے۔",
+      "hint_ur": "مؤنث لفظ کے لیے article die ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Er ____ als Koch.'",
+      "options": ["arbeite", "arbeitest", "arbeitet", "arbeiten"],
+      "answer": "arbeitet",
+      "explanation": "With er/sie/es we add -et: er arbeitet.",
+      "explanation_ur": "er/sie/es کے ساتھ -et لگتا ہے: er arbeitet۔",
+      "hint_ur": "آخر میں et۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Was sind Sie von ____?",
+      "answer": "Beruf",
+      "explanation": "'Was sind Sie von Beruf?' asks for someone's job.",
+      "explanation_ur": "'Was sind Sie von Beruf؟' کسی کا پیشہ پوچھنے کے لیے ہے۔",
+      "hint_ur": "اس لفظ کا مطلب پیشہ ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which article goes with 'Fenster'?",
+      "options": ["der", "die", "das", "den"],
+      "answer": "das",
+      "explanation": "'das Fenster' is neuter.",
+      "explanation_ur": "'das Fenster' نیوٹر ہے۔",
+      "hint_ur": "اسے رٹنا پڑتا ہے: das Fenster۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct word: 'Das ist ____ Tasche.'",
+      "options": ["ein", "eine", "einen", "einem"],
+      "answer": "eine",
+      "explanation": "'die Tasche' is feminine, so we use 'eine'.",
+      "explanation_ur": "'die Tasche' مؤنث ہے، اس لیے 'eine' آتا ہے۔",
+      "hint_ur": "die والے لفظ کے ساتھ آخر میں e۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wo ist der Stuhl? – ____ ist hier.",
+      "answer": "Er",
+      "explanation": "A der-word is replaced by 'er'.",
+      "explanation_ur": "der والے لفظ کی جگہ 'er' آتا ہے۔",
+      "hint_ur": "دو حروف کی ضمیر۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'das Kind'?",
+      "options": ["Kinds", "Kinden", "Kinder", "Kindes"],
+      "answer": "Kinder",
+      "explanation": "Kind adds -er: die Kinder.",
+      "explanation_ur": "Kind میں -er لگتا ہے: die Kinder۔",
+      "hint_ur": "آخر میں er۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'die Lampe'?",
+      "options": ["Lampes", "Lampen", "Lamper", "Lampe"],
+      "answer": "Lampen",
+      "explanation": "Feminine words ending in -e add -n: die Lampen.",
+      "explanation_ur": "-e پر ختم ہونے والے مؤنث الفاظ میں -n لگتا ہے: die Lampen۔",
+      "hint_ur": "آخر میں n۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the plural of 'das Auto'?",
+      "options": ["Autos", "Auten", "Auter", "Autoe"],
+      "answer": "Autos",
+      "explanation": "Words from other languages often add -s: die Autos.",
+      "explanation_ur": "دوسری زبانوں سے آئے الفاظ میں اکثر -s لگتا ہے: die Autos۔",
+      "hint_ur": "آخر میں s۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das ist ein Haus. Das sind zwei ____.",
+      "answer": "Häuser",
+      "explanation": "Haus becomes Häuser: -er and an umlaut.",
+      "explanation_ur": "Haus سے Häuser بنتا ہے: -er اور اوملاؤٹ۔",
+      "hint_ur": "اوملاؤٹ والا ä اور آخر میں er۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'green' in German?",
+      "options": ["gelb", "grün", "grau", "braun"],
+      "answer": "grün",
+      "explanation": "'grün' means green.",
+      "explanation_ur": "'grün' کا مطلب سبز ہے۔",
+      "hint_ur": "اس میں ü آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Die Katze sind schwarz.", "Die Katze ist schwarz.", "Die Katze ist schwarze.", "Die Katzen ist schwarz."],
+      "answer": "Die Katze ist schwarz.",
+      "explanation": "One cat needs 'ist', and the colour does not change.",
+      "explanation_ur": "ایک بلی کے ساتھ 'ist' آتا ہے اور رنگ نہیں بدلتا۔",
+      "hint_ur": "ایک بلی، یعنی واحد۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Der Apfel ist ____. (red)",
+      "answer": "rot",
+      "explanation": "'rot' means red.",
+      "explanation_ur": "'rot' کا مطلب سرخ ہے۔",
+      "hint_ur": "تین حروف کا لفظ۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: What colour is the dog?",
+      "answer": "Welche Farbe hat der Hund",
+      "acceptable": ["welche farbe hat der hund", "Welche Farbe hat der Hund?"],
+      "explanation": "German says 'Welche Farbe hat ...?'.",
+      "explanation_ur": "جرمن میں کہتے ہیں 'Welche Farbe hat ...؟'۔",
+      "hint_ur": "Welche Farbe سے شروع کریں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich ____ Tee.'",
+      "options": ["trinke", "trinkst", "trinkt", "trinken"],
+      "answer": "trinke",
+      "explanation": "With 'ich' the verb ends in -e.",
+      "explanation_ur": "'ich' کے ساتھ فعل کے آخر میں -e آتا ہے۔",
+      "hint_ur": "ich کے ساتھ آخر میں e۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Er ____ Brot.'",
+      "options": ["esse", "isst", "esst", "essen"],
+      "answer": "isst",
+      "explanation": "With er/sie/es the verb essen becomes 'isst'.",
+      "explanation_ur": "er/sie/es کے ساتھ essen کی شکل 'isst' بنتی ہے۔",
+      "hint_ur": "e کی جگہ i آتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct word: 'Ich möchte ____ Saft.'",
+      "options": ["ein", "eine", "einen", "einem"],
+      "answer": "einen",
+      "explanation": "'der Saft' is masculine, so after 'möchte' we use 'einen'.",
+      "explanation_ur": "'der Saft' مذکر ہے، اس لیے 'möchte' کے بعد 'einen' آتا ہے۔",
+      "hint_ur": "der والے لفظ کے ساتھ ein کے آخر میں en۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich möchte ____ Suppe, bitte. (a)",
+      "answer": "eine",
+      "explanation": "'die Suppe' is feminine, so we use 'eine'.",
+      "explanation_ur": "'die Suppe' مؤنث ہے، اس لیے 'eine' آتا ہے۔",
+      "hint_ur": "die والے لفظ کے لیے آخر میں e۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: My mother is a doctor and she drinks tea.",
+      "answer": "Meine Mutter ist Ärztin und sie trinkt Tee",
+      "acceptable": ["meine mutter ist ärztin und sie trinkt tee", "Meine Mutter ist Ärztin und sie trinkt Tee.", "Meine Mutter ist Aerztin und sie trinkt Tee", "meine mutter ist aerztin und sie trinkt tee"],
+      "explanation": "Mutter is a die-word (meine), a woman doctor is 'Ärztin', and with sie the verb ends in -t: sie trinkt.",
+      "explanation_ur": "Mutter die والا لفظ ہے (meine)، خاتون ڈاکٹر 'Ärztin' ہے اور sie کے ساتھ فعل کے آخر میں -t لگتا ہے: sie trinkt۔",
+      "hint_ur": "دو جملے 'und' سے جڑے ہیں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I would like a coffee, please.",
+      "answer": "Ich möchte einen Kaffee, bitte",
+      "acceptable": ["ich möchte einen kaffee, bitte", "Ich möchte einen Kaffee bitte", "ich möchte einen kaffee bitte", "Ich möchte einen Kaffee, bitte.", "Ich moechte einen Kaffee, bitte"],
+      "explanation": "'der Kaffee' is masculine, so we say 'einen Kaffee'.",
+      "explanation_ur": "'der Kaffee' مذکر ہے، اس لیے 'einen Kaffee' کہتے ہیں۔",
+      "hint_ur": "Ich möchte سے شروع کریں۔"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "title": "Transport & Directions (Verkehr und Wegbeschreibung)",
+  "title_ur": "ٹرانسپورٹ اور راستہ بتانا",
+  "goal": "Name common types of transport, ask for and give directions, and use two-way prepositions with accusative and dative.",
+  "goal_ur": "ٹرانسپورٹ کی اقسام کے نام سیکھیں، راستہ پوچھنا اور بتانا سیکھیں اور accusative اور dative دونوں لینے والے prepositions استعمال کریں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "die U-Bahn", "en": "the underground, the subway", "ur": "زیرِ زمین ٹرین، میٹرو", "example_de": "Ich fahre mit der U-Bahn.", "example_en": "I travel by underground.", "example_ur": "میں میٹرو سے سفر کرتا ہوں۔", "image": "ubahn.webp" },
+    { "de": "der Zug", "en": "the train", "ur": "ٹرین", "example_de": "Der Zug fährt um acht Uhr ab.", "example_en": "The train departs at eight o'clock.", "example_ur": "ٹرین آٹھ بجے روانہ ہوتی ہے۔", "image": "train.webp" },
+    { "de": "das Fahrrad", "en": "the bicycle", "ur": "سائیکل", "example_de": "Ich fahre mit dem Fahrrad zur Arbeit.", "example_en": "I cycle to work.", "example_ur": "میں سائیکل سے کام پر جاتا ہوں۔", "image": "bike.webp" },
+    { "de": "zu Fuß gehen", "en": "to walk, to go on foot", "ur": "پیدل جانا", "example_de": "Ich gehe zu Fuß zum Bahnhof.", "example_en": "I walk to the train station.", "example_ur": "میں پیدل اسٹیشن جاتا ہوں۔", "image": "walk.webp" },
+    { "de": "links", "en": "left", "ur": "بائیں", "example_de": "Biegen Sie links ab.", "example_en": "Turn left.", "example_ur": "بائیں مڑیں۔", "image": "left.webp" },
+    { "de": "rechts", "en": "right", "ur": "دائیں", "example_de": "Biegen Sie rechts ab.", "example_en": "Turn right.", "example_ur": "دائیں مڑیں۔", "image": "right.webp" },
+    { "de": "geradeaus", "en": "straight ahead", "ur": "سیدھا آگے", "example_de": "Gehen Sie geradeaus.", "example_en": "Go straight ahead.", "example_ur": "سیدھے آگے جائیں۔" },
+    { "de": "die Haltestelle", "en": "the (bus / tram) stop", "ur": "بس / ٹرام کا اسٹاپ", "example_de": "Die Haltestelle ist hier.", "example_en": "The stop is here.", "example_ur": "بس اسٹاپ یہاں ہے۔", "image": "busstop.webp" },
+    { "de": "der Bahnhof", "en": "the train station", "ur": "ریلوے اسٹیشن", "example_de": "Wo ist der Bahnhof?", "example_en": "Where is the train station?", "example_ur": "ریلوے اسٹیشن کہاں ہے؟", "image": "station.webp" },
+    { "de": "die Ampel", "en": "the traffic light", "ur": "ٹریفک لائٹ", "example_de": "An der Ampel links abbiegen.", "example_en": "Turn left at the traffic light.", "example_ur": "ٹریفک لائٹ پر بائیں مڑیں۔" },
+    { "de": "in der Nähe", "en": "nearby, close by", "ur": "قریب میں", "example_de": "Der Supermarkt ist in der Nähe.", "example_en": "The supermarket is nearby.", "example_ur": "سپرمارکیٹ قریب میں ہے۔" },
+    { "de": "Entschuldigung, wie komme ich zum ...?", "en": "Excuse me, how do I get to ...?", "ur": "معاف کیجیے گا، ... تک کیسے جاؤں؟", "example_de": "Entschuldigung, wie komme ich zum Bahnhof?", "example_en": "Excuse me, how do I get to the train station?", "example_ur": "معاف کیجیے گا، اسٹیشن تک کیسے جاؤں؟" },
+    { "de": "Es dauert etwa ... Minuten.", "en": "It takes about ... minutes.", "ur": "اس میں تقریباً ... منٹ لگتے ہیں۔", "example_de": "Es dauert etwa zehn Minuten zu Fuß.", "example_en": "It takes about ten minutes on foot.", "example_ur": "پیدل جانے میں تقریباً دس منٹ لگتے ہیں۔" },
+    { "de": "umsteigen", "en": "to change (transport)", "ur": "ٹرانسپورٹ بدلنا، گاڑی بدلنا", "example_de": "Sie müssen am Hauptbahnhof umsteigen.", "example_en": "You have to change at the main station.", "example_ur": "آپ کو مرکزی اسٹیشن پر گاڑی بدلنی ہو گی۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Two-way prepositions: accusative or dative?",
+      "title_ur": "دو طرفہ prepositions: accusative یا dative؟",
+      "explanation": "Nine prepositions can take either accusative or dative: an, auf, hinter, in, neben, über, unter, vor, zwischen. The key rule: use ACCUSATIVE for movement towards a destination (the question is Wohin? = where to?), and use DATIVE for a fixed location or no movement (the question is Wo? = where?). Examples: Ich gehe in die Stadt (accusative, Wohin? = movement) but Ich bin in der Stadt (dative, Wo? = location).",
+      "explanation_ur": "نو prepositions accusative یا dative دونوں لے سکتے ہیں: an, auf, hinter, in, neben, über, unter, vor, zwischen۔ اصل اصول: کسی منزل کی طرف حرکت کے لیے ACCUSATIVE استعمال کریں (سوال: Wohin؟ = کہاں کو؟) اور کسی مقررہ جگہ یا بغیر حرکت کے لیے DATIVE استعمال کریں (سوال: Wo؟ = کہاں؟)۔ مثال: Ich gehe in die Stadt (accusative، Wohin؟ = حرکت) لیکن Ich bin in der Stadt (dative، Wo؟ = جگہ)۔",
+      "examples": [
+        { "de": "Wohin? Ich gehe in die Stadt. (accusative)", "en": "movement towards: accusative", "ur": "کہاں کو؟ حرکت = accusative" },
+        { "de": "Wo? Ich bin in der Stadt. (dative)", "en": "fixed location: dative", "ur": "کہاں؟ مقررہ جگہ = dative" },
+        { "de": "Wohin? Ich stelle das Buch auf den Tisch.", "en": "onto the table: accusative (movement)", "ur": "میز پر رکھنا = accusative (حرکت)" },
+        { "de": "Wo? Das Buch liegt auf dem Tisch.", "en": "on the table: dative (location)", "ur": "میز پر پڑا ہے = dative (جگہ)" }
+      ]
+    },
+    {
+      "title": "Giving directions: imperatives and prepositions",
+      "title_ur": "راستہ بتانا: حکمیہ جملے اور prepositions",
+      "explanation": "To give directions, use the formal imperative with Sie: 'Gehen Sie ...' (go), 'Fahren Sie ...' (drive/take), 'Biegen Sie ... ab' (turn). With 'zu' (to a person or specific place), 'zum' is a shortcut for 'zu dem' (masculine/neuter) and 'zur' for 'zu der' (feminine): zum Bahnhof (to the station), zur Haltestelle (to the stop). With 'in' and direction: 'in die Stadtmitte' (into the city centre, accusative).",
+      "explanation_ur": "راستہ بتانے کے لیے رسمی imperative Sie کے ساتھ استعمال کریں: 'Gehen Sie ...' (جائیں)، 'Fahren Sie ...' (جائیں، چلائیں)، 'Biegen Sie ... ab' (مڑیں)۔ 'zu' کے ساتھ: 'zum' مذکر/نیوٹر کے لیے 'zu dem' کا مختصر ہے اور 'zur' مؤنث کے لیے 'zu der' کا: zum Bahnhof (اسٹیشن تک)، zur Haltestelle (اسٹاپ تک)۔ 'in' کے ساتھ سمت: 'in die Stadtmitte' (شہر کے مرکز میں، accusative)۔",
+      "examples": [
+        { "de": "Gehen Sie geradeaus.", "en": "formal imperative: Sie + verb", "ur": "رسمی حکم: Sie + فعل" },
+        { "de": "Biegen Sie links ab.", "en": "separable verb in imperative", "ur": "imperative میں separable verb" },
+        { "de": "zum Bahnhof (= zu dem Bahnhof)", "en": "zu + dem = zum", "ur": "zu + dem = zum" },
+        { "de": "zur Haltestelle (= zu der Haltestelle)", "en": "zu + der = zur", "ur": "zu + der = zur" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Ayesha", "de": "Entschuldigung, wie komme ich zum Bahnhof?", "en": "Excuse me, how do I get to the train station?", "ur": "معاف کیجیے گا، ریلوے اسٹیشن تک کیسے جاؤں؟" },
+    { "speaker": "Passant", "de": "Gehen Sie geradeaus bis zur Ampel.", "en": "Go straight ahead as far as the traffic light.", "ur": "ٹریفک لائٹ تک سیدھے چلتے جائیں۔" },
+    { "speaker": "Ayesha", "de": "Und dann?", "en": "And then?", "ur": "اور پھر؟" },
+    { "speaker": "Passant", "de": "An der Ampel biegen Sie rechts ab. Der Bahnhof ist dann links.", "en": "At the traffic light turn right. The station is then on the left.", "ur": "ٹریفک لائٹ پر دائیں مڑیں۔ پھر اسٹیشن بائیں طرف ہو گا۔" },
+    { "speaker": "Ayesha", "de": "Wie weit ist das? Kann ich zu Fuß gehen?", "en": "How far is it? Can I walk?", "ur": "کتنا دور ہے؟ کیا میں پیدل جا سکتی ہوں؟" },
+    { "speaker": "Passant", "de": "Ja, es dauert etwa zehn Minuten zu Fuß.", "en": "Yes, it takes about ten minutes on foot.", "ur": "جی ہاں، پیدل جانے میں تقریباً دس منٹ لگتے ہیں۔" },
+    { "speaker": "Ayesha", "de": "Muss ich umsteigen?", "en": "Do I have to change?", "ur": "کیا مجھے گاڑی بدلنی ہو گی؟" },
+    { "speaker": "Passant", "de": "Nein, der Zug fährt direkt. Die Haltestelle ist in der Nähe.", "en": "No, the train goes directly. The stop is nearby.", "ur": "نہیں، ٹرین سیدھی جاتی ہے۔ اسٹاپ قریب ہے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "When do you use accusative with a two-way preposition?",
+      "options": ["for a fixed location", "for movement towards a destination", "after modal verbs", "always with 'in'"],
+      "answer": "for movement towards a destination",
+      "explanation": "Accusative answers Wohin? (where to?), dative answers Wo? (where?)",
+      "explanation_ur": "Accusative Wohin؟ (کہاں کو؟) کا جواب دیتا ہے، dative Wo؟ (کہاں؟) کا۔",
+      "hint_ur": "حرکت = accusative، جگہ = dative۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Das Buch liegt auf ____ Tisch.'",
+      "options": ["den", "der", "dem", "die"],
+      "answer": "dem",
+      "explanation": "'liegen' is location (Wo?), so dative: 'der Tisch' → 'dem Tisch'.",
+      "explanation_ur": "'liegen' جگہ ظاہر کرتا ہے (Wo؟)، اس لیے dative: 'der Tisch' → 'dem Tisch'۔",
+      "hint_ur": "جگہ = dative = dem (مذکر کے لیے)۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Ich gehe in ____ Stadt.'",
+      "options": ["der", "dem", "den", "die"],
+      "answer": "die",
+      "explanation": "'gehen in' shows movement (Wohin?), so accusative: 'die Stadt' stays 'die'.",
+      "explanation_ur": "'gehen in' حرکت ظاہر کرتا ہے (Wohin؟)، اس لیے accusative: 'die Stadt' وہی رہتا ہے۔",
+      "hint_ur": "حرکت = accusative، مؤنث accusative میں نہیں بدلتی۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is 'zu dem Bahnhof' shortened to?",
+      "options": ["zur Bahnhof", "zum Bahnhof", "zu Bahnhof", "den Bahnhof"],
+      "answer": "zum Bahnhof",
+      "explanation": "'zu + dem' always contracts to 'zum'.",
+      "explanation_ur": "'zu + dem' ہمیشہ 'zum' بن جاتا ہے۔",
+      "hint_ur": "zu + dem = zum۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Gehen Sie ____ bis zur Ampel. (straight ahead)",
+      "answer": "geradeaus",
+      "explanation": "'geradeaus' means straight ahead.",
+      "explanation_ur": "'geradeaus' کا مطلب سیدھا آگے ہے۔",
+      "hint_ur": "g سے شروع ہونے والا لفظ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Es dauert etwa zehn Minuten ____ Fuß.",
+      "answer": "zu",
+      "explanation": "'zu Fuß' means on foot.",
+      "explanation_ur": "'zu Fuß' کا مطلب پیدل ہے۔",
+      "hint_ur": "zu Fuß = پیدل۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Excuse me, how do I get to the train station?",
+      "answer": "Entschuldigung, wie komme ich zum Bahnhof",
+      "acceptable": ["entschuldigung, wie komme ich zum bahnhof", "Entschuldigung, wie komme ich zum Bahnhof?"],
+      "explanation": "'zum Bahnhof' = zu dem Bahnhof (masculine, dative after 'zu').",
+      "explanation_ur": "'zum Bahnhof' = zu dem Bahnhof (مذکر، 'zu' کے بعد dative)۔",
+      "hint_ur": "Entschuldigung, wie komme ich سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Turn left at the traffic light.",
+      "answer": "Biegen Sie an der Ampel links ab",
+      "acceptable": ["biegen sie an der ampel links ab", "Biegen Sie an der Ampel links ab.", "An der Ampel biegen Sie links ab", "an der ampel biegen sie links ab"],
+      "explanation": "Formal imperative: Biegen Sie ... ab; Ampel is feminine so 'an der'.",
+      "explanation_ur": "رسمی imperative: Biegen Sie ... ab؛ Ampel مؤنث ہے اس لیے 'an der'۔",
+      "hint_ur": "Biegen Sie سے شروع کریں اور ab آخر میں۔"
+    }
+  ]
+}
