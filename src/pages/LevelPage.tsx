@@ -4,7 +4,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock,
-  Code2,
   Lock,
   Play,
   RotateCcw,
@@ -188,14 +187,14 @@ export const LevelPage: React.FC<LevelPageProps> = ({
               </ul>
             </div>
 
-            {/* Zero-Code Info for Developers */}
-            <div className="max-w-lg mx-auto p-4 rounded-xl bg-amber-50/60 border border-amber-200 text-left text-xs text-amber-900 space-y-1">
+            {/* Student Update Banner */}
+            <div className="max-w-lg mx-auto p-4 rounded-xl bg-amber-50/70 border border-amber-200 text-left text-xs text-amber-950 space-y-1">
               <div className="flex items-center gap-1.5 font-bold">
-                <Code2 size={15} className="text-amber-700" />
-                <span>Zero-Code Lesson Addition</span>
+                <Sparkles size={15} className="text-amber-700" />
+                <span>New Lessons In Development</span>
               </div>
-              <p className="text-[11px] text-amber-800">
-                Save any valid lesson JSON file to <code>content/{levelId.toLowerCase()}/lesson-01.json</code>. Vite will auto-discover and render it immediately without touching any code!
+              <p className="text-[11px] text-amber-900 leading-relaxed">
+                Native dialogues, pronunciation audio, and grammar exercises for {levelId} are being curated. Follow our Instagram <strong>@fluent_path96</strong> for release announcements!
               </p>
             </div>
 

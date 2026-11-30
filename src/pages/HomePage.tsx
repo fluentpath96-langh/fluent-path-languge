@@ -331,8 +331,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                       />
                     </div>
                   ) : (
-                    <div className="text-[11px] text-slate-400 italic">
-                      Ready for content drop in /content/{lvl.toLowerCase()}/
+                    <div className="text-[11px] text-slate-400 font-medium">
+                      Curriculum in development • Coming soon
                     </div>
                   )}
 
