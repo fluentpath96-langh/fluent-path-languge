@@ -1,0 +1,132 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "title": "Weather & Seasons (Wetter und Jahreszeiten)",
+  "title_ur": "موسم اور فصلیں (Wetter und Jahreszeiten)",
+  "goal": "Describe the weather, name the four seasons, talk about what you do in each season, and understand a basic weather forecast.",
+  "goal_ur": "موسم بیان کریں، چار موسموں کے نام سیکھیں، ہر موسم میں کیا کریں بتائیں اور بنیادی موسم کی پیشگوئی سمجھیں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Wie ist das Wetter heute?", "en": "What is the weather like today?", "ur": "آج موسم کیسا ہے؟", "example_de": "Wie ist das Wetter heute? – Es ist sonnig.", "example_en": "What is the weather like today? – It is sunny.", "example_ur": "آج موسم کیسا ہے؟ – دھوپ نکلی ہے۔" },
+    { "de": "Es ist sonnig.", "en": "It is sunny.", "ur": "دھوپ نکلی ہے۔", "example_de": "Heute ist es sonnig und warm.", "example_en": "Today it is sunny and warm.", "example_ur": "آج دھوپ نکلی ہے اور گرم ہے۔", "image": "sunny.webp" },
+    { "de": "Es regnet. / Es hat geregnet.", "en": "It is raining. / It rained.", "ur": "بارش ہو رہی ہے۔ / بارش ہوئی۔", "example_de": "Es regnet heute. Nimm einen Regenschirm mit!", "example_en": "It is raining today. Take an umbrella with you!", "example_ur": "آج بارش ہو رہی ہے۔ چھتری ساتھ لے جاؤ!", "image": "rain.webp" },
+    { "de": "Es schneit.", "en": "It is snowing.", "ur": "برف پڑ رہی ہے۔", "example_de": "Im Winter schneit es oft.", "example_en": "In winter it often snows.", "example_ur": "سردیوں میں اکثر برف پڑتی ہے۔", "image": "snow.webp" },
+    { "de": "Es ist bewölkt.", "en": "It is cloudy.", "ur": "بادل چھائے ہوئے ہیں۔", "example_de": "Heute ist es bewölkt und kalt.", "example_en": "Today it is cloudy and cold.", "example_ur": "آج بادل چھائے ہوئے ہیں اور سردی ہے۔", "image": "cloudy.webp" },
+    { "de": "Es ist windig.", "en": "It is windy.", "ur": "ہوا چل رہی ہے۔", "example_de": "Im Herbst ist es oft windig.", "example_en": "In autumn it is often windy.", "example_ur": "خزاں میں اکثر ہوا چلتی ہے۔" },
+    { "de": "die Temperatur / Grad", "en": "the temperature / degrees", "ur": "درجہ حرارت / ڈگری", "example_de": "Es sind zwanzig Grad heute.", "example_en": "It is twenty degrees today.", "example_ur": "آج بیس ڈگری ہے۔", "image": "thermometer.webp" },
+    { "de": "der Frühling", "en": "spring", "ur": "بہار", "example_de": "Im Frühling ist es warm und die Blumen blühen.", "example_en": "In spring it is warm and the flowers bloom.", "example_ur": "بہار میں موسم گرم ہوتا ہے اور پھول کھلتے ہیں۔", "image": "spring.webp" },
+    { "de": "der Sommer", "en": "summer", "ur": "گرمیاں", "example_de": "Im Sommer ist es heiß und sonnig.", "example_en": "In summer it is hot and sunny.", "example_ur": "گرمیوں میں موسم گرم اور دھوپ ہوتی ہے۔", "image": "summer.webp" },
+    { "de": "der Herbst", "en": "autumn, fall", "ur": "خزاں، پت جھڑ", "example_de": "Im Herbst fallen die Blätter.", "example_en": "In autumn the leaves fall.", "example_ur": "خزاں میں پتے گرتے ہیں۔", "image": "autumn.webp" },
+    { "de": "der Winter", "en": "winter", "ur": "سردیاں", "example_de": "Im Winter ist es kalt und es schneit.", "example_en": "In winter it is cold and it snows.", "example_ur": "سردیوں میں موسم ٹھنڈا ہوتا ہے اور برف پڑتی ہے۔", "image": "winter.webp" },
+    { "de": "Es wird morgen regnen.", "en": "It will rain tomorrow. (forecast)", "ur": "کل بارش ہو گی۔ (پیشگوئی)", "example_de": "Laut Wetterbericht wird es morgen regnen.", "example_en": "According to the forecast it will rain tomorrow.", "example_ur": "موسمی پیشگوئی کے مطابق کل بارش ہو گی۔" },
+    { "de": "warm / heiß / kalt / kühl", "en": "warm / hot / cold / cool", "ur": "گرم / بہت گرم / ٹھنڈا / خنک", "example_de": "Im Sommer ist es heiß. Im Frühling ist es warm.", "example_en": "In summer it is hot. In spring it is warm.", "example_ur": "گرمیوں میں بہت گرم ہوتا ہے۔ بہار میں گرم ہوتا ہے۔" },
+    { "de": "der Regenschirm", "en": "the umbrella", "ur": "چھتری", "example_de": "Nimm den Regenschirm mit!", "example_en": "Take the umbrella with you!", "example_ur": "چھتری ساتھ لے جاؤ!", "image": "umbrella.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "Weather expressions with 'es'",
+      "title_ur": "موسم کے جملے 'es' کے ساتھ",
+      "explanation": "Most weather expressions in German use 'es' as a dummy subject: Es regnet. (It is raining.) Es schneit. (It is snowing.) Es ist sonnig/bewölkt/windig. (It is sunny/cloudy/windy.) The subject 'es' has no meaning by itself; it just fills the first position in the sentence. For the Perfekt: Es hat geregnet. (It rained.) Es hat geschneit. (It snowed.) For the future: Es wird regnen. (It will rain.) For temperatures use 'es sind + number + Grad': Es sind zwanzig Grad.",
+      "explanation_ur": "جرمن میں زیادہ تر موسمی جملوں میں 'es' بطور placeholder subject آتا ہے: Es regnet. (بارش ہو رہی ہے)۔ Es schneit. (برف پڑ رہی ہے)۔ Es ist sonnig/bewölkt/windig. (دھوپ / بادل / ہوا ہے)۔ Subject 'es' کا خود کوئی مطلب نہیں؛ یہ صرف جملے میں پہلی جگہ بھرتا ہے۔ Perfekt کے لیے: Es hat geregnet. (بارش ہوئی)۔ Es hat geschneit. (برف پڑی)۔ مستقبل کے لیے: Es wird regnen. (بارش ہو گی)۔ درجہ حرارت کے لیے 'es sind + عدد + Grad': Es sind zwanzig Grad۔",
+      "examples": [
+        { "de": "Es regnet. / Es hat geregnet. / Es wird regnen.", "en": "present / Perfekt / future", "ur": "حال / Perfekt / مستقبل" },
+        { "de": "Es sind zwanzig Grad.", "en": "temperature with 'sind'", "ur": "درجہ حرارت 'sind' کے ساتھ" },
+        { "de": "Es ist heiß im Sommer.", "en": "adjective after ist", "ur": "ist کے بعد صفت" }
+      ]
+    },
+    {
+      "title": "Seasons with 'im' and activities",
+      "title_ur": "'im' کے ساتھ موسم اور سرگرمیاں",
+      "explanation": "All four seasons are masculine (der) and use 'im' (= in + dem): im Frühling (in spring), im Sommer (in summer), im Herbst (in autumn), im Winter (in winter). To say what you like to do in a season, use 'Im Sommer + verb: Im Sommer schwimme ich gern.' To say what the weather is like: 'Im Winter ist es kalt und es schneit.' To ask about favourite season: 'Welche Jahreszeit magst du am liebsten?'",
+      "explanation_ur": "چاروں موسم مذکر ہیں (der) اور 'im' (= in + dem) کے ساتھ آتے ہیں: im Frühling (بہار میں)، im Sommer (گرمیوں میں)، im Herbst (خزاں میں)، im Winter (سردیوں میں)۔ کسی موسم میں پسندیدہ کام بتانے کے لیے: 'Im Sommer + فعل: Im Sommer schwimme ich gern.'۔ موسم کا حال بتانے کے لیے: 'Im Winter ist es kalt und es schneit.'۔ پسندیدہ موسم پوچھنے کے لیے: 'Welche Jahreszeit magst du am liebsten؟'",
+      "examples": [
+        { "de": "im Frühling / im Sommer / im Herbst / im Winter", "en": "im + season (all masculine, dative)", "ur": "im + موسم (سب مذکر، dative)" },
+        { "de": "Im Sommer schwimme ich gern.", "en": "inversion after time word", "ur": "وقت کے لفظ کے بعد inversion" },
+        { "de": "Welche Jahreszeit magst du am liebsten?", "en": "asking about favourite season", "ur": "پسندیدہ موسم پوچھنا" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Wie ist das Wetter heute bei dir in Lahore?", "en": "What is the weather like today where you are in Lahore?", "ur": "آج لاہور میں تمہارے پاس موسم کیسا ہے؟" },
+    { "speaker": "Ayesha", "de": "Es ist sehr heiß! Es sind fast vierzig Grad.", "en": "It is very hot! It is almost forty degrees.", "ur": "بہت گرم ہے! تقریباً چالیس ڈگری ہے۔" },
+    { "speaker": "Max", "de": "Wow! Hier in Berlin ist es bewölkt und es regnet.", "en": "Wow! Here in Berlin it is cloudy and it is raining.", "ur": "واہ! یہاں برلن میں بادل چھائے ہوئے ہیں اور بارش ہو رہی ہے۔" },
+    { "speaker": "Ayesha", "de": "Oh nein! Welche Jahreszeit magst du am liebsten?", "en": "Oh no! Which season do you like the most?", "ur": "اوہ نہیں! تمہیں کون سا موسم سب سے زیادہ پسند ہے؟" },
+    { "speaker": "Max", "de": "Ich mag den Frühling am liebsten. Es ist warm und die Blumen sind schön.", "en": "I like spring the most. It is warm and the flowers are beautiful.", "ur": "مجھے بہار سب سے زیادہ پسند ہے۔ گرم ہوتا ہے اور پھول خوبصورت ہوتے ہیں۔" },
+    { "speaker": "Ayesha", "de": "Ich finde den Winter schön. Es hat letztes Jahr in Lahore geschneit!", "en": "I find winter beautiful. It snowed in Lahore last year!", "ur": "مجھے سردیاں اچھی لگتی ہیں۔ پچھلے سال لاہور میں برف پڑی تھی!" },
+    { "speaker": "Max", "de": "Wirklich? Laut Wetterbericht wird es morgen hier sonnig.", "en": "Really? According to the forecast it will be sunny here tomorrow.", "ur": "واقعی؟ موسمی پیشگوئی کے مطابق کل یہاں دھوپ نکلے گی۔" },
+    { "speaker": "Ayesha", "de": "Das ist schön! Im Sommer fahre ich gern nach Deutschland.", "en": "That is nice! In summer I like to travel to Germany.", "ur": "بہت اچھا! گرمیوں میں مجھے جرمنی جانا پسند ہے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "How do you say 'It is raining' in German?",
+      "options": ["Es ist Regen.", "Es regnet.", "Es macht Regen.", "Regen ist heute."],
+      "answer": "Es regnet.",
+      "explanation": "Weather verb: Es regnet. (no adjective needed)",
+      "explanation_ur": "موسمی فعل: Es regnet. (صفت کی ضرورت نہیں)",
+      "hint_ur": "Es + فعل۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which preposition goes with a season?",
+      "options": ["am", "um", "im", "in"],
+      "answer": "im",
+      "explanation": "Seasons are masculine and use 'im' (= in + dem): im Sommer.",
+      "explanation_ur": "موسم مذکر ہیں اور 'im' (= in + dem) لیتے ہیں: im Sommer۔",
+      "hint_ur": "in + dem = im۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is 'Es hat geregnet'?",
+      "options": ["It is raining.", "It will rain.", "It rained.", "It does not rain."],
+      "answer": "It rained.",
+      "explanation": "'Es hat geregnet' is the Perfekt of 'es regnet'.",
+      "explanation_ur": "'Es hat geregnet' فعل 'es regnet' کا Perfekt ہے۔",
+      "hint_ur": "hat + geregnet = ماضی۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "How do you say the temperature is 25 degrees?",
+      "options": ["Es ist 25 Grad.", "Es sind 25 Grad.", "Es hat 25 Grad.", "25 Grad sind es."],
+      "answer": "Es sind 25 Grad.",
+      "explanation": "For temperatures use 'es sind': Es sind 25 Grad.",
+      "explanation_ur": "درجہ حرارت کے لیے 'es sind' آتا ہے: Es sind 25 Grad۔",
+      "hint_ur": "Grad کے ساتھ sind آتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Im ____ ist es heiß und sonnig. (summer)",
+      "answer": "Sommer",
+      "explanation": "im Sommer = in summer.",
+      "explanation_ur": "im Sommer = گرمیوں میں۔",
+      "hint_ur": "S سے شروع ہوتا ہے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Es wird morgen ____. (regnen)",
+      "answer": "regnen",
+      "explanation": "Future: Es wird + infinitive at the end.",
+      "explanation_ur": "مستقبل: Es wird + آخر میں infinitive۔",
+      "hint_ur": "werden کے بعد infinitive آتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: What is the weather like today?",
+      "answer": "Wie ist das Wetter heute",
+      "acceptable": ["wie ist das wetter heute", "Wie ist das Wetter heute?"],
+      "explanation": "'Wie ist das Wetter?' is the standard question for weather.",
+      "explanation_ur": "'Wie ist das Wetter؟' موسم پوچھنے کا معیاری طریقہ ہے۔",
+      "hint_ur": "Wie ist das Wetter سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: In winter it is cold and it snows.",
+      "answer": "Im Winter ist es kalt und es schneit",
+      "acceptable": ["im winter ist es kalt und es schneit", "Im Winter ist es kalt und es schneit."],
+      "explanation": "im Winter (dative); inversion after time word; es schneit for snow.",
+      "explanation_ur": "im Winter (dative)؛ وقت کے لفظ کے بعد inversion؛ برف کے لیے es schneit۔",
+      "hint_ur": "Im Winter سے شروع کریں اور inversion یاد رکھیں۔"
+    }
+  ]
+}

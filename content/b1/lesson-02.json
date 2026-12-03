@@ -1,0 +1,132 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "title": "Relative Clauses (Relativsätze)",
+  "title_ur": "Relative Clauses (Relativsätze)",
+  "goal": "Describe people and things using relative clauses, choose the correct relative pronoun, and position the verb correctly.",
+  "goal_ur": "relative clauses سے لوگوں اور چیزوں کو بیان کریں، صحیح relative pronoun چنیں اور فعل کو درست جگہ رکھیں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "der Mann, der ...", "en": "the man who/that ... (masculine)", "ur": "وہ آدمی جو ... (مذکر)", "example_de": "Das ist der Mann, der gut Deutsch spricht.", "example_en": "That is the man who speaks German well.", "example_ur": "یہ وہ آدمی ہے جو جرمن اچھی طرح بولتا ہے۔", "image": "manwho.webp" },
+    { "de": "die Frau, die ...", "en": "the woman who/that ... (feminine)", "ur": "وہ عورت جو ... (مؤنث)", "example_de": "Das ist die Frau, die hier arbeitet.", "example_en": "That is the woman who works here.", "example_ur": "یہ وہ عورت ہے جو یہاں کام کرتی ہے۔" },
+    { "de": "das Kind, das ...", "en": "the child that/who ... (neuter)", "ur": "وہ بچہ جو ... (نیوٹر)", "example_de": "Das ist das Kind, das immer lacht.", "example_en": "That is the child who always laughs.", "example_ur": "یہ وہ بچہ ہے جو ہمیشہ ہنستا ہے۔" },
+    { "de": "die Leute, die ...", "en": "the people who ... (plural)", "ur": "وہ لوگ جو ... (جمع)", "example_de": "Das sind die Leute, die in Berlin wohnen.", "example_en": "Those are the people who live in Berlin.", "example_ur": "یہ وہ لوگ ہیں جو برلن میں رہتے ہیں۔" },
+    { "de": "den Mann, den ich kenne", "en": "the man whom I know (accusative)", "ur": "وہ آدمی جسے میں جانتا ہوں (accusative)", "example_de": "Der Mann, den ich kenne, heißt Max.", "example_en": "The man whom I know is called Max.", "example_ur": "وہ آدمی جسے میں جانتا ہوں اس کا نام میکس ہے۔" },
+    { "de": "dem Mann, dem ich helfe", "en": "the man whom I help (dative)", "ur": "وہ آدمی جس کی میں مدد کرتا ہوں (dative)", "example_de": "Der Mann, dem ich helfe, ist sehr nett.", "example_en": "The man whom I help is very nice.", "example_ur": "وہ آدمی جس کی میں مدد کرتا ہوں بہت اچھا ہے۔" },
+    { "de": "Das ist etwas, das mir gefällt.", "en": "That is something that I like.", "ur": "یہ کچھ ایسا ہے جو مجھے پسند ہے۔", "example_de": "Lesen ist etwas, das mir sehr gut gefällt.", "example_en": "Reading is something that I really like.", "example_ur": "پڑھنا کچھ ایسا ہے جو مجھے بہت پسند ہے۔" },
+    { "de": "jemand, der / niemand, der", "en": "someone who / nobody who", "ur": "کوئی جو / کوئی نہیں جو", "example_de": "Ich suche jemanden, der mir helfen kann.", "example_en": "I am looking for someone who can help me.", "example_ur": "میں کسی کو ڈھونڈ رہا ہوں جو میری مدد کر سکے۔" },
+    { "de": "alles, was", "en": "everything that/which", "ur": "سب کچھ جو", "example_de": "Alles, was er sagt, ist wahr.", "example_en": "Everything that he says is true.", "example_ur": "سب کچھ جو وہ کہتا ہے سچ ہے۔" },
+    { "de": "Das Buch, das ich lese, ...", "en": "The book that I am reading, ...", "ur": "وہ کتاب جو میں پڑھ رہا ہوں ...", "example_de": "Das Buch, das ich lese, ist sehr spannend.", "example_en": "The book that I am reading is very exciting.", "example_ur": "وہ کتاب جو میں پڑھ رہا ہوں بہت دلچسپ ہے۔", "image": "book.webp" },
+    { "de": "Die Stadt, in der ich wohne, ...", "en": "The city in which I live, ...", "ur": "وہ شہر جس میں میں رہتا ہوں ...", "example_de": "Die Stadt, in der ich wohne, ist sehr schön.", "example_en": "The city in which I live is very beautiful.", "example_ur": "وہ شہر جس میں میں رہتا ہوں بہت خوبصورت ہے۔" },
+    { "de": "Der Freund, mit dem ich spiele, ...", "en": "The friend with whom I play, ...", "ur": "وہ دوست جس کے ساتھ میں کھیلتا ہوں ...", "example_de": "Der Freund, mit dem ich Fußball spiele, heißt Ali.", "example_en": "The friend with whom I play football is called Ali.", "example_ur": "وہ دوست جس کے ساتھ میں فٹ بال کھیلتا ہوں اس کا نام علی ہے۔" },
+    { "de": "was (after alles, nichts, etwas)", "en": "which/that (after alles, nichts, etwas)", "ur": "جو (alles، nichts، etwas کے بعد)", "example_de": "Das ist alles, was ich weiß.", "example_en": "That is everything that I know.", "example_ur": "یہ سب کچھ ہے جو میں جانتا ہوں۔" },
+    { "de": "Ich kenne viele Leute, die in Pakistan leben.", "en": "I know many people who live in Pakistan.", "ur": "میں بہت سے ایسے لوگوں کو جانتا ہوں جو پاکستان میں رہتے ہیں۔", "example_de": "Ich kenne viele Leute, die gut kochen können.", "example_en": "I know many people who can cook well.", "example_ur": "میں بہت سے ایسے لوگوں کو جانتا ہوں جو اچھا کھانا پکا سکتے ہیں۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Relative pronouns: der/die/das by gender and case",
+      "title_ur": "Relative pronouns: جنس اور case کے مطابق der/die/das",
+      "explanation": "A relative clause describes a noun. The relative pronoun (der, die, das, die) matches the gender and number of the noun it refers to, but its case depends on its role INSIDE the relative clause. Nominative (subject of the clause): der/die/das/die. Accusative (direct object): den/die/das/die. Dative (indirect object or after dative preposition): dem/der/dem/denen. The verb always goes to the end of the relative clause. Commas surround the relative clause. The forms are almost the same as the definite articles, with two exceptions: dative plural is 'denen' (not den) and all genitive forms add -ss- but we skip genitive at B1.",
+      "explanation_ur": "Relative clause کسی اسم کی وضاحت کرتا ہے۔ Relative pronoun (der، die، das، die) اس اسم کی جنس اور تعداد سے ملتا ہے جس کی وہ وضاحت کرتا ہے، لیکن اس کا case relative clause کے اندر اس کے کردار پر منحصر ہوتا ہے۔ Nominative (clause کا subject): der/die/das/die۔ Accusative (direct object): den/die/das/die۔ Dative (indirect object یا dative preposition کے بعد): dem/der/dem/denen۔ فعل ہمیشہ relative clause کے آخر میں جاتا ہے۔ Commas relative clause کو گھیرتے ہیں۔ شکلیں تقریباً definite articles جیسی ہیں، دو فرق کے ساتھ: dative plural 'denen' (den نہیں) اور genitive B1 میں نہیں آتا۔",
+      "examples": [
+        { "de": "Der Mann, der hier wohnt, ist nett. (nom.)", "en": "der = masculine nominative (subject of clause)", "ur": "der = مذکر nominative (clause کا subject)" },
+        { "de": "Der Mann, den ich kenne, ist nett. (acc.)", "en": "den = masculine accusative (object of clause)", "ur": "den = مذکر accusative (clause کا object)" },
+        { "de": "Der Mann, dem ich helfe, ist nett. (dat.)", "en": "dem = masculine dative (after helfen)", "ur": "dem = مذکر dative (helfen کے بعد)" }
+      ]
+    },
+    {
+      "title": "Relative clauses with prepositions",
+      "title_ur": "Prepositions کے ساتھ relative clauses",
+      "explanation": "When the relative pronoun follows a preposition inside the relative clause, the preposition comes directly before the pronoun. The pronoun's case is determined by the preposition as usual: 'Die Stadt, in der ich wohne, ...' (in + dative → der for feminine), 'Der Freund, mit dem ich spiele, ...' (mit + dative → dem for masculine), 'Das Haus, in dem er wohnt, ...' (in + dative → dem for neuter). With 'was': use 'was' instead of 'das' after indefinite pronouns like alles (everything), nichts (nothing), etwas (something) and after a whole sentence: 'Er kommt nicht, was mich überrascht.'",
+      "explanation_ur": "جب relative clause کے اندر relative pronoun کے ساتھ preposition آئے تو preposition pronoun سے بالکل پہلے آتا ہے۔ Pronoun کا case preposition کے مطابق ہوتا ہے: 'Die Stadt, in der ich wohne, ...' (in + dative → مؤنث کے لیے der)، 'Der Freund, mit dem ich spiele, ...' (mit + dative → مذکر کے لیے dem)، 'Das Haus, in dem er wohnt, ...' (in + dative → نیوٹر کے لیے dem)۔ 'was' کا استعمال: alles، nichts، etwas جیسے غیرمعین ضمائر کے بعد اور پورے جملے کے بعد 'das' کی جگہ 'was' آتا ہے: 'Er kommt nicht, was mich überrascht.'",
+      "examples": [
+        { "de": "Die Stadt, in der ich wohne, ist groß.", "en": "in + dative → der (feminine)", "ur": "in + dative → der (مؤنث)" },
+        { "de": "Das Haus, in dem er wohnt, ist alt.", "en": "in + dative → dem (neuter)", "ur": "in + dative → dem (نیوٹر)" },
+        { "de": "Alles, was er sagt, stimmt.", "en": "was after alles", "ur": "alles کے بعد was" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Ayesha", "de": "Max, wer ist der Mann, der dort steht?", "en": "Max, who is the man who is standing over there?", "ur": "میکس، وہ کون ہے جو وہاں کھڑا ہے؟" },
+    { "speaker": "Max", "de": "Das ist mein Kollege Ali. Er ist der Mann, dem ich immer beim Deutschlernen helfe.", "en": "That is my colleague Ali. He is the man whom I always help with learning German.", "ur": "یہ میرا ساتھی علی ہے۔ یہ وہی شخص ہے جس کی میں ہمیشہ جرمن سیکھنے میں مدد کرتا ہوں۔" },
+    { "speaker": "Ayesha", "de": "Interessant! Und die Frau, die mit ihm spricht?", "en": "Interesting! And the woman who is talking with him?", "ur": "دلچسپ! اور وہ عورت جو اس سے بات کر رہی ہے؟" },
+    { "speaker": "Max", "de": "Das ist Anna. Sie ist die Lehrerin, die mir Deutsch beigebracht hat.", "en": "That is Anna. She is the teacher who taught me German.", "ur": "یہ انا ہے۔ یہ وہ استانی ہے جس نے مجھے جرمن سکھائی۔" },
+    { "speaker": "Ayesha", "de": "Das Café, in dem wir jetzt sitzen, ist sehr schön.", "en": "The café in which we are sitting now is very nice.", "ur": "یہ کیفے جس میں ہم ابھی بیٹھے ہیں بہت خوبصورت ہے۔" },
+    { "speaker": "Max", "de": "Ja! Es ist das Café, das Ali empfohlen hat. Alles, was er empfiehlt, ist gut.", "en": "Yes! It is the café that Ali recommended. Everything that he recommends is good.", "ur": "جی ہاں! یہ وہ کیفے ہے جسے علی نے تجویز کیا۔ سب کچھ جو وہ تجویز کرتا ہے اچھا ہوتا ہے۔" },
+    { "speaker": "Ayesha", "de": "Ich suche ein Restaurant, das auch pakistanisches Essen hat.", "en": "I am looking for a restaurant that also has Pakistani food.", "ur": "میں ایک ایسا ریستوران ڈھونڈ رہی ہوں جہاں پاکستانی کھانا بھی ملے۔" },
+    { "speaker": "Max", "de": "Ich kenne jemanden, der das weiß! Ali kennt alle Restaurants in der Stadt, die verschiedenes Essen anbieten.", "en": "I know someone who knows that! Ali knows all the restaurants in the city that offer different food.", "ur": "میں کسی کو جانتا ہوں جو یہ جانتا ہے! علی شہر کے تمام ایسے ریستوران جانتا ہے جو مختلف کھانا پیش کرتے ہیں۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct relative pronoun: 'Das ist der Mann, ____ hier wohnt.'",
+      "options": ["die", "das", "der", "den"],
+      "answer": "der",
+      "explanation": "Mann is masculine; the pronoun is the subject of the clause (nominative) → der.",
+      "explanation_ur": "Mann مذکر ہے؛ pronoun clause کا subject ہے (nominative) → der۔",
+      "hint_ur": "مذکر + nominative = der۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'Das ist die Frau, ____ ich kenne.'",
+      "options": ["die", "der", "den", "dem"],
+      "answer": "die",
+      "explanation": "Frau is feminine; pronoun is direct object (accusative) → die stays die.",
+      "explanation_ur": "Frau مؤنث ہے؛ pronoun direct object ہے (accusative) → die وہی رہتا ہے۔",
+      "hint_ur": "مؤنث accusative = die۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'Das ist das Kind, ____ ich helfe.'",
+      "options": ["das", "den", "dem", "die"],
+      "answer": "dem",
+      "explanation": "Kind is neuter; helfen takes dative → dem.",
+      "explanation_ur": "Kind نیوٹر ہے؛ helfen dative لیتا ہے → dem۔",
+      "hint_ur": "helfen dative لیتا ہے۔ نیوٹر dative = dem۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'Die Stadt, in ____ ich wohne, ist schön.'",
+      "options": ["der", "die", "dem", "den"],
+      "answer": "der",
+      "explanation": "Stadt is feminine; in + dative → der (feminine dative).",
+      "explanation_ur": "Stadt مؤنث ہے؛ in + dative → der (مؤنث dative)۔",
+      "hint_ur": "in + dative + مؤنث = der۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Alles, ____ er sagt, ist wahr.",
+      "answer": "was",
+      "explanation": "After 'alles' use 'was' instead of 'das'.",
+      "explanation_ur": "'alles' کے بعد 'das' کی جگہ 'was' آتا ہے۔",
+      "hint_ur": "alles کے بعد was۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Der Freund, mit ____ ich Fußball spiele, heißt Ali.",
+      "answer": "dem",
+      "explanation": "Freund is masculine; mit + dative → dem.",
+      "explanation_ur": "Freund مذکر ہے؛ mit + dative → dem۔",
+      "hint_ur": "mit + dative + مذکر = dem۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: That is the woman who works here.",
+      "answer": "Das ist die Frau, die hier arbeitet",
+      "acceptable": ["das ist die frau, die hier arbeitet", "Das ist die Frau, die hier arbeitet."],
+      "explanation": "Frau = feminine, subject of clause = nominative → die. Verb at end.",
+      "explanation_ur": "Frau مؤنث، clause کا subject = nominative → die۔ فعل آخر میں۔",
+      "hint_ur": "Das ist die Frau, die سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: I am looking for someone who can help me.",
+      "answer": "Ich suche jemanden, der mir helfen kann",
+      "acceptable": ["ich suche jemanden, der mir helfen kann", "Ich suche jemanden, der mir helfen kann."],
+      "explanation": "jemanden (accusative); der = masculine nominative (subject of clause); modal at end.",
+      "explanation_ur": "jemanden (accusative)؛ der = مذکر nominative (clause کا subject)؛ modal آخر میں۔",
+      "hint_ur": "Ich suche jemanden, der سے شروع کریں۔"
+    }
+  ]
+}

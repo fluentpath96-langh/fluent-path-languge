@@ -1,0 +1,132 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "title": "Making Plans & Invitations (Pläne machen)",
+  "title_ur": "منصوبے بنانا اور دعوت دینا",
+  "goal": "Invite someone, accept or decline an invitation, make plans using the future tense, and use common phrases for making arrangements.",
+  "goal_ur": "کسی کو دعوت دیں، دعوت قبول یا رد کریں، مستقبل کے منصوبے بنائیں اور ملاقات طے کرنے کے عام جملے استعمال کریں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Hast du am Samstag Zeit?", "en": "Do you have time on Saturday?", "ur": "کیا تمہارے پاس ہفتے کو وقت ہے؟", "example_de": "Hast du am Samstag Zeit? – Ja, was hast du vor?", "example_en": "Do you have time on Saturday? – Yes, what are you planning?", "example_ur": "کیا تمہارے پاس ہفتے کو وقت ہے؟ – جی ہاں، کیا ارادہ ہے؟", "image": "calendar.webp" },
+    { "de": "Ich lade dich ein.", "en": "I invite you. (separable: einladen)", "ur": "میں تمہیں دعوت دیتا ہوں۔", "example_de": "Ich lade dich zu meiner Party ein.", "example_en": "I invite you to my party.", "example_ur": "میں تمہیں اپنی پارٹی پر دعوت دیتا ہوں۔", "image": "invite.webp" },
+    { "de": "Ja, gern! / Sehr gern!", "en": "Yes, gladly! / With great pleasure!", "ur": "جی ہاں، ضرور! / بہت خوشی سے!", "example_de": "Kommst du mit? – Ja, sehr gern!", "example_en": "Are you coming along? – Yes, with great pleasure!", "example_ur": "کیا تم ساتھ آؤ گے؟ – جی ہاں، بہت خوشی سے!" },
+    { "de": "Leider kann ich nicht.", "en": "Unfortunately I cannot.", "ur": "افسوس، میں نہیں آ سکتا۔", "example_de": "Kommst du mit? – Leider kann ich nicht.", "example_en": "Are you coming? – Unfortunately I cannot.", "example_ur": "کیا تم آ رہے ہو؟ – افسوس، میں نہیں آ سکتا۔" },
+    { "de": "Was hast du vor?", "en": "What are you planning? (vorhaben = separable)", "ur": "تمہارا کیا ارادہ ہے؟", "example_de": "Was hast du am Wochenende vor?", "example_en": "What are you planning for the weekend?", "example_ur": "ہفتے کے آخر میں تمہارا کیا ارادہ ہے؟" },
+    { "de": "Ich werde ... (future)", "en": "I will ... (future tense with werden)", "ur": "میں ... گا (مستقبل)", "example_de": "Ich werde morgen kommen.", "example_en": "I will come tomorrow.", "example_ur": "میں کل آؤں گا۔", "image": "future.webp" },
+    { "de": "Wann treffen wir uns?", "en": "When shall we meet?", "ur": "ہم کب ملیں گے؟", "example_de": "Wann treffen wir uns? – Um acht Uhr vor dem Kino.", "example_en": "When shall we meet? – At eight in front of the cinema.", "example_ur": "ہم کب ملیں گے؟ – سینما کے سامنے آٹھ بجے۔" },
+    { "de": "Es tut mir leid.", "en": "I am sorry.", "ur": "مجھے افسوس ہے۔", "example_de": "Es tut mir leid, ich habe keine Zeit.", "example_en": "I am sorry, I do not have time.", "example_ur": "مجھے افسوس ہے، میرے پاس وقت نہیں ہے۔" },
+    { "de": "Vielleicht ein anderes Mal.", "en": "Maybe another time.", "ur": "شاید کسی اور وقت۔", "example_de": "Leider kann ich nicht – vielleicht ein anderes Mal!", "example_en": "Unfortunately I cannot – maybe another time!", "example_ur": "افسوس، میں نہیں آ سکتا – شاید کسی اور وقت!" },
+    { "de": "Ich freue mich darauf!", "en": "I am looking forward to it!", "ur": "مجھے اس کا بہت انتظار ہے!", "example_de": "Wir gehen morgen ins Kino. – Ich freue mich darauf!", "example_en": "We are going to the cinema tomorrow. – I am looking forward to it!", "example_ur": "ہم کل سینما جائیں گے۔ – مجھے اس کا بہت انتظار ہے!" },
+    { "de": "das Wochenende", "en": "the weekend", "ur": "ہفتے کا آخر", "example_de": "Was machst du am Wochenende?", "example_en": "What are you doing at the weekend?", "example_ur": "تم ہفتے کے آخر میں کیا کر رہے ہو؟", "image": "weekend.webp" },
+    { "de": "mitkommen", "en": "to come along (separable)", "ur": "ساتھ آنا (separable)", "example_de": "Kommst du mit?", "example_en": "Are you coming along?", "example_ur": "کیا تم ساتھ آؤ گے؟" },
+    { "de": "Ich bringe etwas mit.", "en": "I will bring something along.", "ur": "میں کچھ ساتھ لاؤں گا۔", "example_de": "Ich bringe einen Kuchen mit.", "example_en": "I will bring a cake along.", "example_ur": "میں ایک کیک ساتھ لاؤں گا۔", "image": "cake.webp" },
+    { "de": "Abgemacht!", "en": "It is a deal! / Agreed!", "ur": "طے ہو گیا! / منظور!", "example_de": "Treffen wir uns um sieben? – Abgemacht!", "example_en": "Shall we meet at seven? – It is a deal!", "example_ur": "کیا ہم سات بجے ملیں؟ – طے ہو گیا!" }
+  ],
+  "grammar": [
+    {
+      "title": "Future tense with werden",
+      "title_ur": "werden کے ساتھ مستقبل",
+      "explanation": "German has two ways to talk about the future. The most common in everyday speech is simply using the present tense with a time word: 'Ich komme morgen.' (I am coming tomorrow.) For a more explicit future or for predictions, use 'werden' + infinitive at the end. Forms of werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden. The infinitive goes to the very end: 'Ich werde morgen kommen.' This is exactly the same structure as a modal verb sentence.",
+      "explanation_ur": "جرمن میں مستقبل کے لیے دو طریقے ہیں۔ روزمرہ گفتگو میں سب سے عام طریقہ present tense کے ساتھ وقت کا لفظ لگانا ہے: 'Ich komme morgen.' (میں کل آ رہا ہوں)۔ واضح مستقبل یا پیشگوئی کے لیے 'werden' + infinitive آخر میں استعمال کریں۔ werden کی شکلیں: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden۔ Infinitive بالکل آخر میں جاتا ہے: 'Ich werde morgen kommen.'۔ یہ بالکل modal verb کی ساخت جیسا ہے۔",
+      "examples": [
+        { "de": "Ich werde morgen kommen.", "en": "werden + infinitive at the end", "ur": "werden + آخر میں infinitive" },
+        { "de": "Es wird morgen regnen.", "en": "prediction: it will rain tomorrow", "ur": "پیشگوئی: کل بارش ہو گی" },
+        { "de": "Ich komme morgen. (also future)", "en": "present + time word = future in everyday speech", "ur": "present + وقت کا لفظ = روزمرہ مستقبل" }
+      ]
+    },
+    {
+      "title": "Reflexive verbs: sich treffen, sich freuen",
+      "title_ur": "Reflexive verbs: sich treffen، sich freuen",
+      "explanation": "Some German verbs need a reflexive pronoun (sich). The reflexive pronouns are: ich – mich, du – dich, er/sie/es – sich, wir – uns, ihr – euch, sie/Sie – sich. 'Sich treffen' (to meet each other): Wir treffen uns um acht. 'Sich freuen auf' (to look forward to): Ich freue mich auf den Urlaub. 'Sich vorstellen' (to introduce oneself): Ich stelle mich vor. The reflexive pronoun comes directly after the verb in a main clause.",
+      "explanation_ur": "کچھ جرمن افعال کے ساتھ reflexive pronoun (sich) لگتا ہے۔ Reflexive pronouns: ich – mich, du – dich, er/sie/es – sich, wir – uns, ihr – euch, sie/Sie – sich۔ 'Sich treffen' (ایک دوسرے سے ملنا): Wir treffen uns um acht۔ 'Sich freuen auf' (انتظار کرنا): Ich freue mich auf den Urlaub۔ 'Sich vorstellen' (اپنا تعارف کروانا): Ich stelle mich vor۔ Reflexive pronoun main clause میں فعل کے فوراً بعد آتا ہے۔",
+      "examples": [
+        { "de": "Wir treffen uns um acht.", "en": "uns = we meet each other", "ur": "uns = ہم ایک دوسرے سے ملتے ہیں" },
+        { "de": "Ich freue mich auf die Party.", "en": "mich = I look forward to", "ur": "mich = مجھے انتظار ہے" },
+        { "de": "Freust du dich?", "en": "dich = your reflexive pronoun", "ur": "dich = تمہارا reflexive pronoun" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Hallo Max! Hast du am Samstag Zeit?", "en": "Hello Max! Do you have time on Saturday?", "ur": "ہیلو میکس! کیا تمہارے پاس ہفتے کو وقت ہے؟" },
+    { "speaker": "Max", "de": "Ja, ich glaube schon. Was hast du vor?", "en": "Yes, I think so. What are you planning?", "ur": "جی ہاں، شاید۔ تمہارا کیا ارادہ ہے؟" },
+    { "speaker": "Anna", "de": "Ich mache eine Party. Ich lade dich ein!", "en": "I am having a party. I invite you!", "ur": "میں پارٹی کر رہی ہوں۔ میں تمہیں دعوت دیتی ہوں!" },
+    { "speaker": "Max", "de": "Super! Ich freue mich sehr. Wann treffen wir uns?", "en": "Great! I am very happy. When shall we meet?", "ur": "بہت خوب! مجھے بہت خوشی ہے۔ ہم کب ملیں گے؟" },
+    { "speaker": "Anna", "de": "Die Party fängt um acht Uhr an. Ich werde auch Ali einladen.", "en": "The party starts at eight o'clock. I will also invite Ali.", "ur": "پارٹی آٹھ بجے شروع ہو گی۔ میں علی کو بھی دعوت دوں گی۔" },
+    { "speaker": "Max", "de": "Ich bringe einen Kuchen mit. Abgemacht?", "en": "I will bring a cake. Is it a deal?", "ur": "میں ایک کیک ساتھ لاؤں گا۔ طے ہو گیا؟" },
+    { "speaker": "Anna", "de": "Abgemacht! Kannst du auch Ayesha fragen?", "en": "It is a deal! Can you also ask Ayesha?", "ur": "طے ہو گیا! کیا تم عائشہ سے بھی پوچھ سکتے ہو؟" },
+    { "speaker": "Max", "de": "Ich werde sie anrufen. Ich freue mich auf die Party!", "en": "I will call her. I am looking forward to the party!", "ur": "میں اسے فون کروں گا۔ مجھے پارٹی کا بہت انتظار ہے!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Leider kann ich nicht.' mean?",
+      "options": ["I am happy to come.", "Unfortunately I cannot.", "I do not know.", "Maybe another time."],
+      "answer": "Unfortunately I cannot.",
+      "explanation": "'Leider' means unfortunately.",
+      "explanation_ur": "'Leider' کا مطلب افسوس ہے۔",
+      "hint_ur": "یہ دعوت رد کرنے کا مہذب طریقہ ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form of werden: 'Er ____ morgen kommen.'",
+      "options": ["werde", "wirst", "wird", "werden"],
+      "answer": "wird",
+      "explanation": "With er/sie/es the form is 'wird'.",
+      "explanation_ur": "er/sie/es کے ساتھ شکل 'wird' ہے۔",
+      "hint_ur": "er کے ساتھ wird۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence means 'We will meet at eight'?",
+      "options": ["Wir treffen uns um acht.", "Wir treffen sich um acht.", "Wir treffen mich um acht.", "Wir treffen euch um acht."],
+      "answer": "Wir treffen uns um acht.",
+      "explanation": "With 'wir' the reflexive pronoun is 'uns'.",
+      "explanation_ur": "'wir' کے ساتھ reflexive pronoun 'uns' ہے۔",
+      "hint_ur": "wir = uns۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Abgemacht!' mean?",
+      "options": ["Let us go!", "I am sorry.", "It is a deal!", "What are you planning?"],
+      "answer": "It is a deal!",
+      "explanation": "'Abgemacht!' means agreed / it is a deal.",
+      "explanation_ur": "'Abgemacht!' کا مطلب طے ہو گیا ہے۔",
+      "hint_ur": "معاہدے کو پکا کرنے کا لفظ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich lade dich zu meiner Party ____. (einladen)",
+      "answer": "ein",
+      "explanation": "einladen is separable: prefix 'ein' goes to the end.",
+      "explanation_ur": "einladen separable ہے: prefix 'ein' آخر میں جاتا ہے۔",
+      "hint_ur": "prefix آخر میں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich freue ____ auf die Party.",
+      "answer": "mich",
+      "explanation": "With 'ich' the reflexive pronoun is 'mich'.",
+      "explanation_ur": "'ich' کے ساتھ reflexive pronoun 'mich' ہے۔",
+      "hint_ur": "ich = mich۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I will call her tomorrow.",
+      "answer": "Ich werde sie morgen anrufen",
+      "acceptable": ["ich werde sie morgen anrufen", "Ich werde sie morgen anrufen.", "Ich rufe sie morgen an", "ich rufe sie morgen an"],
+      "explanation": "werden + infinitive at the end; or present tense with time word.",
+      "explanation_ur": "werden + آخر میں infinitive؛ یا present tense کے ساتھ وقت کا لفظ۔",
+      "hint_ur": "Ich werde سے شروع، anrufen آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: Do you have time on Saturday?",
+      "answer": "Hast du am Samstag Zeit",
+      "acceptable": ["hast du am samstag zeit", "Hast du am Samstag Zeit?"],
+      "explanation": "am Samstag (dative: am = an + dem); Zeit = time.",
+      "explanation_ur": "am Samstag (dative: am = an + dem)؛ Zeit = وقت۔",
+      "hint_ur": "Hast du am Samstag سے شروع کریں۔"
+    }
+  ]
+}

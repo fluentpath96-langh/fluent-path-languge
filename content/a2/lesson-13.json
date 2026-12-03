@@ -1,0 +1,132 @@
+{
+  "id": "a2-13",
+  "level": "A2",
+  "title": "Housing & Rooms (Die Wohnung)",
+  "title_ur": "گھر اور کمرے (Die Wohnung)",
+  "goal": "Describe your home, name the rooms and furniture, talk about where things are using two-way prepositions, and understand a flat advertisement.",
+  "goal_ur": "اپنا گھر بیان کریں، کمروں اور فرنیچر کے نام سیکھیں، چیزیں کہاں ہیں two-way prepositions سے بتائیں اور فلیٹ کا اشتہار سمجھیں۔",
+  "estimatedMinutes": 25,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "die Wohnung", "en": "the flat, the apartment", "ur": "فلیٹ، اپارٹمنٹ", "example_de": "Ich wohne in einer kleinen Wohnung.", "example_en": "I live in a small flat.", "example_ur": "میں ایک چھوٹے فلیٹ میں رہتا ہوں۔", "image": "flat.webp" },
+    { "de": "das Wohnzimmer", "en": "the living room", "ur": "بیٹھک، لونگ روم", "example_de": "Das Sofa steht im Wohnzimmer.", "example_en": "The sofa is in the living room.", "example_ur": "صوفہ بیٹھک میں ہے۔", "image": "livingroom.webp" },
+    { "de": "das Schlafzimmer", "en": "the bedroom", "ur": "سونے کا کمرہ، بیڈ روم", "example_de": "Mein Schlafzimmer ist klein.", "example_en": "My bedroom is small.", "example_ur": "میرا بیڈ روم چھوٹا ہے۔", "image": "bedroom.webp" },
+    { "de": "die Küche", "en": "the kitchen", "ur": "باورچی خانہ، کچن", "example_de": "Ich koche in der Küche.", "example_en": "I cook in the kitchen.", "example_ur": "میں کچن میں کھانا پکاتا ہوں۔", "image": "kitchen.webp" },
+    { "de": "das Badezimmer", "en": "the bathroom", "ur": "باتھ روم، غسل خانہ", "example_de": "Das Badezimmer ist neben dem Schlafzimmer.", "example_en": "The bathroom is next to the bedroom.", "example_ur": "باتھ روم بیڈ روم کے ساتھ والا ہے۔" },
+    { "de": "der Flur", "en": "the hallway, the corridor", "ur": "دالان، گزرگاہ", "example_de": "Die Jacken hängen im Flur.", "example_en": "The jackets hang in the hallway.", "example_ur": "جیکٹیں دالان میں لٹکی ہوئی ہیں۔" },
+    { "de": "das Sofa", "en": "the sofa", "ur": "صوفہ", "example_de": "Das Sofa steht vor dem Fernseher.", "example_en": "The sofa is in front of the television.", "example_ur": "صوفہ ٹی وی کے سامنے ہے۔", "image": "sofa.webp" },
+    { "de": "der Schrank", "en": "the wardrobe, the cupboard", "ur": "الماری", "example_de": "Der Schrank steht neben dem Bett.", "example_en": "The wardrobe is next to the bed.", "example_ur": "الماری بستر کے ساتھ کھڑی ہے۔" },
+    { "de": "das Bett", "en": "the bed", "ur": "بستر", "example_de": "Das Bett steht an der Wand.", "example_en": "The bed is against the wall.", "example_ur": "بستر دیوار کے ساتھ لگا ہوا ہے۔", "image": "bed.webp" },
+    { "de": "neben / zwischen / vor / hinter", "en": "next to / between / in front of / behind", "ur": "کے پاس / درمیان / سامنے / پیچھے", "example_de": "Der Tisch steht neben dem Sofa.", "example_en": "The table is next to the sofa.", "example_ur": "میز صوفے کے ساتھ کھڑی ہے۔" },
+    { "de": "Es gibt ... Zimmer.", "en": "There are ... rooms.", "ur": "... کمرے ہیں۔", "example_de": "Die Wohnung hat drei Zimmer.", "example_en": "The flat has three rooms.", "example_ur": "فلیٹ میں تین کمرے ہیں۔" },
+    { "de": "die Miete", "en": "the rent", "ur": "کرایہ", "example_de": "Die Miete ist fünfhundert Euro im Monat.", "example_en": "The rent is five hundred euros per month.", "example_ur": "کرایہ پانچ سو یورو ماہانہ ہے۔", "image": "rent.webp" },
+    { "de": "Ich suche eine Wohnung.", "en": "I am looking for a flat.", "ur": "میں فلیٹ تلاش کر رہا ہوں۔", "example_de": "Ich suche eine Wohnung mit zwei Zimmern.", "example_en": "I am looking for a flat with two rooms.", "example_ur": "میں دو کمروں والا فلیٹ تلاش کر رہا ہوں۔" },
+    { "de": "hell / dunkel / ruhig / laut", "en": "bright / dark / quiet / loud", "ur": "روشن / تاریک / پرسکون / شور والا", "example_de": "Die Wohnung ist hell und ruhig.", "example_en": "The flat is bright and quiet.", "example_ur": "فلیٹ روشن اور پرسکون ہے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "Two-way prepositions in housing: stehen, liegen, hängen",
+      "title_ur": "گھر میں دو طرفہ prepositions: stehen، liegen، hängen",
+      "explanation": "When describing where things are in a room, use the DATIVE because there is no movement (Wo?). Three important position verbs: stehen (to stand, for upright objects: Schrank, Sofa, Tisch), liegen (to lie, for flat objects: Buch, Teppich), hängen (to hang, for things on walls: Bild, Jacke). Common prepositions: an der Wand (on the wall), auf dem Tisch (on the table), neben dem Bett (next to the bed), vor dem Sofa (in front of the sofa), hinter der Tür (behind the door), zwischen dem Sofa und dem Tisch (between the sofa and the table), im Wohnzimmer (in the living room).",
+      "explanation_ur": "کمرے میں چیزوں کی جگہ بتانے کے لیے DATIVE استعمال کریں کیونکہ کوئی حرکت نہیں (Wo؟)۔ تین اہم position verbs: stehen (کھڑا ہونا، سیدھی اشیاء کے لیے: الماری، صوفہ، میز)، liegen (لیٹا ہونا، چپٹی اشیاء کے لیے: کتاب، قالین)، hängen (لٹکنا، دیوار پر لگی اشیاء کے لیے: تصویر، جیکٹ)۔ عام prepositions: an der Wand (دیوار پر)، auf dem Tisch (میز پر)، neben dem Bett (بستر کے ساتھ)، vor dem Sofa (صوفے کے سامنے)، hinter der Tür (دروازے کے پیچھے)، zwischen dem Sofa und dem Tisch (صوفے اور میز کے درمیان)، im Wohnzimmer (بیٹھک میں)۔",
+      "examples": [
+        { "de": "Das Sofa steht vor dem Fernseher. (Wo?→dative)", "en": "steht: upright object, dative location", "ur": "steht: سیدھی چیز، dative جگہ" },
+        { "de": "Das Buch liegt auf dem Tisch. (Wo?→dative)", "en": "liegt: flat object, dative location", "ur": "liegt: چپٹی چیز، dative جگہ" },
+        { "de": "Das Bild hängt an der Wand. (Wo?→dative)", "en": "hängt: hanging object, dative location", "ur": "hängt: لٹکی چیز، dative جگہ" }
+      ]
+    },
+    {
+      "title": "Describing a flat: adjectives and 'es gibt'",
+      "title_ur": "فلیٹ بیان کرنا: صفات اور 'es gibt'",
+      "explanation": "To describe a flat use adjectives after 'sein': Die Wohnung ist groß / klein / hell / dunkel / ruhig / modern. 'Es gibt' (there is/are) always takes accusative: Es gibt einen Balkon. Es gibt keine Garage. To say how many rooms: Die Wohnung hat zwei Zimmer (accusative after haben). A useful phrase from flat ads: 2-Zimmer-Wohnung (a two-room flat), 60 qm (sixty square metres), Kaltmiete (rent excluding bills), Warmmiete (rent including bills). To say you are looking for something: Ich suche eine Wohnung mit ... (I am looking for a flat with ...).",
+      "explanation_ur": "فلیٹ بیان کرنے کے لیے 'sein' کے بعد صفات استعمال کریں: Die Wohnung ist groß / klein / hell / dunkel / ruhig / modern۔ 'Es gibt' (ہے/ہیں) کے بعد ہمیشہ accusative آتا ہے: Es gibt einen Balkon. Es gibt keine Garage.۔ کمروں کی تعداد بتانے کے لیے: Die Wohnung hat zwei Zimmer (haben کے بعد accusative)۔ فلیٹ کے اشتہار میں کام کے الفاظ: 2-Zimmer-Wohnung (دو کمروں والا فلیٹ)، 60 qm (ساٹھ مربع میٹر)، Kaltmiete (بلوں کے بغیر کرایہ)، Warmmiete (بلوں سمیت کرایہ)۔ تلاش کے لیے: Ich suche eine Wohnung mit ... (مجھے ... والا فلیٹ چاہیے)۔",
+      "examples": [
+        { "de": "Die Wohnung ist hell und ruhig.", "en": "adjective after sein", "ur": "sein کے بعد صفت" },
+        { "de": "Es gibt einen Balkon. (accusative)", "en": "es gibt + accusative", "ur": "es gibt + accusative" },
+        { "de": "Die Wohnung hat drei Zimmer.", "en": "haben + accusative for rooms", "ur": "haben + accusative کمروں کے لیے" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Ayesha", "de": "Ich suche eine neue Wohnung. Hast du eine Idee?", "en": "I am looking for a new flat. Do you have an idea?", "ur": "میں نیا فلیٹ تلاش کر رہی ہوں۔ کیا تمہارے پاس کوئی آئیڈیا ہے؟" },
+    { "speaker": "Anna", "de": "In meiner Straße gibt es eine freie Wohnung. Sie hat drei Zimmer.", "en": "In my street there is a free flat. It has three rooms.", "ur": "میری گلی میں ایک خالی فلیٹ ہے۔ اس میں تین کمرے ہیں۔" },
+    { "speaker": "Ayesha", "de": "Wie ist die Wohnung? Ist sie hell?", "en": "What is the flat like? Is it bright?", "ur": "فلیٹ کیسا ہے؟ کیا یہ روشن ہے؟" },
+    { "speaker": "Anna", "de": "Ja, sie ist sehr hell und ruhig. Es gibt auch einen Balkon.", "en": "Yes, it is very bright and quiet. There is also a balcony.", "ur": "جی ہاں، بہت روشن اور پرسکون ہے۔ ایک بالکنی بھی ہے۔" },
+    { "speaker": "Ayesha", "de": "Wie hoch ist die Miete?", "en": "How high is the rent?", "ur": "کرایہ کتنا ہے؟" },
+    { "speaker": "Anna", "de": "Die Warmmiete ist sechshundert Euro im Monat. Das Schlafzimmer ist groß und neben dem Badezimmer.", "en": "The all-inclusive rent is six hundred euros per month. The bedroom is large and next to the bathroom.", "ur": "بلوں سمیت کرایہ چھ سو یورو ماہانہ ہے۔ بیڈ روم بڑا ہے اور باتھ روم کے ساتھ ہے۔" },
+    { "speaker": "Ayesha", "de": "Wo steht das Sofa im Wohnzimmer?", "en": "Where is the sofa in the living room?", "ur": "بیٹھک میں صوفہ کہاں ہے؟" },
+    { "speaker": "Anna", "de": "Das Sofa steht vor dem Fenster und der Schrank steht zwischen dem Sofa und der Tür.", "en": "The sofa is in front of the window and the wardrobe is between the sofa and the door.", "ur": "صوفہ کھڑکی کے سامنے ہے اور الماری صوفے اور دروازے کے درمیان ہے۔" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Which verb describes an upright object like a sofa or wardrobe?",
+      "options": ["liegen", "hängen", "stehen", "sitzen"],
+      "answer": "stehen",
+      "explanation": "'stehen' is used for upright objects: Das Sofa steht.",
+      "explanation_ur": "'stehen' سیدھی اشیاء کے لیے: Das Sofa steht۔",
+      "hint_ur": "صوفہ اور الماری کھڑی ہوتی ہیں۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Das Buch liegt auf ____ Tisch.'",
+      "options": ["der", "den", "dem", "die"],
+      "answer": "dem",
+      "explanation": "Location (Wo?) needs dative; der Tisch → dem Tisch.",
+      "explanation_ur": "جگہ (Wo؟) کے لیے dative؛ der Tisch → dem Tisch۔",
+      "hint_ur": "جگہ = dative = dem (مذکر)۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct form: 'Es gibt ____ Balkon.'",
+      "options": ["der", "dem", "den", "einen"],
+      "answer": "einen",
+      "explanation": "'es gibt' always takes accusative; der Balkon → einen Balkon.",
+      "explanation_ur": "'es gibt' ہمیشہ accusative لیتا ہے؛ der Balkon → einen Balkon۔",
+      "hint_ur": "es gibt + مذکر = einen۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'ruhig' mean?",
+      "options": ["bright", "big", "quiet", "cheap"],
+      "answer": "quiet",
+      "explanation": "'ruhig' means quiet / peaceful.",
+      "explanation_ur": "'ruhig' کا مطلب پرسکون ہے۔",
+      "hint_ur": "شور کے مخالف معنی۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Das Bild hängt an ____ Wand. (the)",
+      "answer": "der",
+      "explanation": "Location dative; die Wand → an der Wand.",
+      "explanation_ur": "جگہ dative؛ die Wand → an der Wand۔",
+      "hint_ur": "مؤنث dative = der۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich suche eine Wohnung mit zwei ____. (rooms)",
+      "answer": "Zimmern",
+      "explanation": "Plural dative of das Zimmer is Zimmern (adds -n to plural Zimmer).",
+      "explanation_ur": "das Zimmer کی جمع dative Zimmern ہے (-n لگتا ہے)۔",
+      "hint_ur": "جمع dative میں آخر میں n لگتا ہے۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: The sofa is in front of the television.",
+      "answer": "Das Sofa steht vor dem Fernseher",
+      "acceptable": ["das sofa steht vor dem fernseher", "Das Sofa steht vor dem Fernseher."],
+      "explanation": "Location (Wo?): dative. vor + dem Fernseher (masculine dative).",
+      "explanation_ur": "جگہ (Wo؟): dative۔ vor + dem Fernseher (مذکر dative)۔",
+      "hint_ur": "Das Sofa steht سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: The flat is bright and quiet.",
+      "answer": "Die Wohnung ist hell und ruhig",
+      "acceptable": ["die wohnung ist hell und ruhig", "Die Wohnung ist hell und ruhig."],
+      "explanation": "Adjectives after sein do not change.",
+      "explanation_ur": "sein کے بعد صفات نہیں بدلتے۔",
+      "hint_ur": "Die Wohnung ist سے شروع کریں۔"
+    }
+  ]
+}

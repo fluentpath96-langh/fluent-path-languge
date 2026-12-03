@@ -1,0 +1,133 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "title": "Subordinate Clauses (Nebensätze)",
+  "title_ur": "ماتحت جملے (Nebensätze)",
+  "goal": "Build complex sentences using weil, dass, wenn and obwohl, understand how the verb moves to the end in a subordinate clause.",
+  "goal_ur": "weil، dass، wenn اور obwohl سے پیچیدہ جملے بنائیں اور سمجھیں کہ ماتحت جملے میں فعل آخر میں کیوں جاتا ہے۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "weil", "en": "because", "ur": "کیونکہ", "example_de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.", "example_en": "I am learning German because I want to work in Germany.", "example_ur": "میں جرمن سیکھتا ہوں کیونکہ میں جرمنی میں کام کرنا چاہتا ہوں۔", "image": "because.webp" },
+    { "de": "dass", "en": "that (conjunction)", "ur": "کہ (ربط)", "example_de": "Ich denke, dass Deutsch interessant ist.", "example_en": "I think that German is interesting.", "example_ur": "میں سمجھتا ہوں کہ جرمن دلچسپ ہے۔" },
+    { "de": "wenn", "en": "when / if (for repeated or future events)", "ur": "جب / اگر (بار بار ہونے والے یا مستقبل کے واقعات کے لیے)", "example_de": "Wenn ich Zeit habe, lese ich gern.", "example_en": "When I have time, I like to read.", "example_ur": "جب میرے پاس وقت ہوتا ہے، میں پڑھنا پسند کرتا ہوں۔", "image": "when.webp" },
+    { "de": "obwohl", "en": "although, even though", "ur": "اگرچہ، باوجود اس کے", "example_de": "Ich gehe spazieren, obwohl es regnet.", "example_en": "I go for a walk although it is raining.", "example_ur": "میں سیر کو جاتا ہوں اگرچہ بارش ہو رہی ہے۔", "image": "although.webp" },
+    { "de": "damit", "en": "so that (purpose)", "ur": "تاکہ", "example_de": "Ich lerne viel, damit ich die Prüfung bestehe.", "example_en": "I study a lot so that I pass the exam.", "example_ur": "میں بہت پڑھتا ہوں تاکہ امتحان پاس کروں۔" },
+    { "de": "ob", "en": "whether, if (indirect question)", "ur": "کیا (بالواسطہ سوال)", "example_de": "Ich weiß nicht, ob er kommt.", "example_en": "I do not know whether he is coming.", "example_ur": "مجھے نہیں پتہ کہ وہ آئے گا یا نہیں۔" },
+    { "de": "bevor", "en": "before", "ur": "سے پہلے", "example_de": "Bevor ich schlafe, lese ich ein Buch.", "example_en": "Before I sleep, I read a book.", "example_ur": "سونے سے پہلے میں کتاب پڑھتا ہوں۔" },
+    { "de": "nachdem", "en": "after (with Perfekt in the clause)", "ur": "کے بعد (clause میں Perfekt کے ساتھ)", "example_de": "Nachdem ich gegessen habe, gehe ich spazieren.", "example_en": "After I have eaten, I go for a walk.", "example_ur": "کھانے کے بعد میں سیر کو جاتا ہوں۔" },
+    { "de": "Ich denke, dass ...", "en": "I think that ...", "ur": "میں سمجھتا ہوں کہ ...", "example_de": "Ich denke, dass er recht hat.", "example_en": "I think that he is right.", "example_ur": "میں سمجھتا ہوں کہ وہ ٹھیک ہے۔" },
+    { "de": "Ich weiß, dass ...", "en": "I know that ...", "ur": "میں جانتا ہوں کہ ...", "example_de": "Ich weiß, dass sie morgen kommt.", "example_en": "I know that she is coming tomorrow.", "example_ur": "میں جانتا ہوں کہ وہ کل آئے گی۔" },
+    { "de": "Es ist schade, dass ...", "en": "It is a pity that ...", "ur": "افسوس کہ ...", "example_de": "Es ist schade, dass du nicht kommen kannst.", "example_en": "It is a pity that you cannot come.", "example_ur": "افسوس کہ تم نہیں آ سکتے۔" },
+    { "de": "Ich bin froh, dass ...", "en": "I am glad that ...", "ur": "مجھے خوشی ہے کہ ...", "example_de": "Ich bin froh, dass du da bist.", "example_en": "I am glad that you are here.", "example_ur": "مجھے خوشی ہے کہ تم یہاں ہو۔" },
+    { "de": "Es ist wichtig, dass ...", "en": "It is important that ...", "ur": "یہ ضروری ہے کہ ...", "example_de": "Es ist wichtig, dass wir pünktlich sind.", "example_en": "It is important that we are on time.", "example_ur": "یہ ضروری ہے کہ ہم وقت پر ہوں۔" },
+    { "de": "obwohl / trotzdem", "en": "although / nevertheless", "ur": "اگرچہ / پھر بھی", "example_de": "Obwohl er krank ist, geht er zur Arbeit. Er ist krank, trotzdem geht er zur Arbeit.", "example_en": "Although he is sick, he goes to work. He is sick; nevertheless he goes to work.", "example_ur": "اگرچہ وہ بیمار ہے، کام پر جاتا ہے۔ وہ بیمار ہے، پھر بھی کام پر جاتا ہے۔" }
+  ],
+  "grammar": [
+    {
+      "title": "The golden rule: verb goes to the END",
+      "title_ur": "سنہری اصول: فعل آخر میں جاتا ہے",
+      "explanation": "In a main clause the verb is in second position: 'Ich lerne Deutsch.' In a subordinate clause (after weil, dass, wenn, obwohl, etc.) the verb jumps to the very end: 'Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.' Note the comma before the conjunction. If the sentence has a modal verb, the modal goes to the end after the infinitive: '...weil ich in Deutschland arbeiten möchte.' If it is Perfekt, the auxiliary goes to the very last position: '...weil ich viel gelernt habe.' If the subordinate clause comes FIRST, the main clause starts with the verb (inversion): 'Weil es regnet, bleibe ich zu Hause.'",
+      "explanation_ur": "Main clause میں فعل دوسرے نمبر پر ہوتا ہے: 'Ich lerne Deutsch.'۔ Subordinate clause میں (weil، dass، wenn، obwohl کے بعد) فعل بالکل آخر میں چلا جاتا ہے: 'Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.'۔ conjunction سے پہلے comma لگتا ہے۔ Modal verb ہو تو modal، infinitive کے بعد آخر میں جاتا ہے: '...weil ich in Deutschland arbeiten möchte.'۔ Perfekt ہو تو auxiliary سب سے آخر میں: '...weil ich viel gelernt habe.'۔ اگر subordinate clause پہلے آئے تو main clause فعل سے شروع ہوتا ہے (inversion): 'Weil es regnet, bleibe ich zu Hause.'",
+      "examples": [
+        { "de": "Ich lerne Deutsch, weil es interessant ist.", "en": "weil: verb 'ist' at the end", "ur": "weil: فعل 'ist' آخر میں" },
+        { "de": "Ich weiß, dass er morgen kommt.", "en": "dass: verb 'kommt' at the end", "ur": "dass: فعل 'kommt' آخر میں" },
+        { "de": "Weil es regnet, bleibe ich zu Hause.", "en": "subordinate clause first → inversion in main clause", "ur": "subordinate clause پہلے → main clause میں inversion" },
+        { "de": "...weil ich viel gelernt habe.", "en": "Perfekt in subordinate clause: haben at the very end", "ur": "Perfekt میں haben سب سے آخر میں" }
+      ]
+    },
+    {
+      "title": "weil vs. denn, wenn vs. als, obwohl vs. trotzdem",
+      "title_ur": "weil بنام denn، wenn بنام als، obwohl بنام trotzdem",
+      "explanation": "'weil' sends the verb to the end (subordinate clause). 'denn' does NOT change word order and means the same thing: 'Ich lerne Deutsch, denn es ist interessant.' Use 'wenn' for repeated/future conditions (every time when, if). Use 'als' for a single completed past event: 'Als ich jung war, spielte ich Fußball.' (When I was young, I played football.) 'obwohl' sends the verb to the end. 'trotzdem' (nevertheless) is a main-clause word that causes inversion: 'Er ist krank. Trotzdem geht er zur Arbeit.'",
+      "explanation_ur": "'weil' فعل کو آخر میں بھیجتا ہے (subordinate clause)۔ 'denn' word order نہیں بدلتا اور مطلب ایک ہی ہے: 'Ich lerne Deutsch, denn es ist interessant.'۔ بار بار ہونے والے یا مستقبل کے حالات کے لیے 'wenn' استعمال کریں۔ ماضی کے ایک مکمل واقعے کے لیے 'als': 'Als ich jung war, spielte ich Fußball.' (جب میں جوان تھا، فٹ بال کھیلتا تھا)۔ 'obwohl' فعل کو آخر میں بھیجتا ہے۔ 'trotzdem' (پھر بھی) main clause کا لفظ ہے جو inversion کراتا ہے: 'Er ist krank. Trotzdem geht er zur Arbeit.'",
+      "examples": [
+        { "de": "weil es regnet (verb to end) vs. denn es regnet (normal order)", "en": "weil = verb end; denn = normal order", "ur": "weil = فعل آخر میں؛ denn = عام ترتیب" },
+        { "de": "wenn ich Zeit habe (whenever) vs. als ich jung war (once in the past)", "en": "wenn = repeated/future; als = single past event", "ur": "wenn = بار بار/مستقبل؛ als = ماضی کا ایک واقعہ" },
+        { "de": "obwohl er krank ist (verb end) vs. Er ist krank. Trotzdem geht er. (inversion)", "en": "obwohl = verb end; trotzdem = inversion", "ur": "obwohl = فعل آخر میں؛ trotzdem = inversion" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Max, warum lernst du so viel Deutsch?", "en": "Max, why are you studying so much German?", "ur": "میکس، تم اتنی جرمن کیوں پڑھتے ہو؟" },
+    { "speaker": "Max", "de": "Weil ich nächstes Jahr in Deutschland arbeiten möchte. Und weil mir die Sprache Spaß macht!", "en": "Because I want to work in Germany next year. And because I enjoy the language!", "ur": "کیونکہ میں اگلے سال جرمنی میں کام کرنا چاہتا ہوں۔ اور کیونکہ یہ زبان مجھے مزہ دیتی ہے!" },
+    { "speaker": "Anna", "de": "Ich denke, dass Deutsch am Anfang schwer ist, aber dann leichter wird.", "en": "I think that German is difficult at the beginning but then gets easier.", "ur": "میں سمجھتی ہوں کہ جرمن شروع میں مشکل ہے لیکن پھر آسان ہو جاتی ہے۔" },
+    { "speaker": "Max", "de": "Das stimmt! Obwohl die Grammatik kompliziert ist, macht es viel Spaß.", "en": "That is true! Although the grammar is complicated, it is a lot of fun.", "ur": "یہ سچ ہے! اگرچہ گرامر پیچیدہ ہے، پھر بھی بہت مزہ آتا ہے۔" },
+    { "speaker": "Anna", "de": "Wenn ich Zeit habe, lerne ich auch immer ein bisschen.", "en": "Whenever I have time, I always learn a little too.", "ur": "جب بھی میرے پاس وقت ہوتا ہے، میں بھی تھوڑا پڑھتی ہوں۔" },
+    { "speaker": "Max", "de": "Es ist wichtig, dass man jeden Tag übt.", "en": "It is important that one practises every day.", "ur": "یہ ضروری ہے کہ ہر روز مشق کی جائے۔" },
+    { "speaker": "Anna", "de": "Ich bin froh, dass es diesen Kurs gibt. Nachdem ich die Lektion gemacht habe, fühle ich mich besser.", "en": "I am glad that this course exists. After I have done the lesson, I feel better.", "ur": "مجھے خوشی ہے کہ یہ کورس ہے۔ سبق کرنے کے بعد مجھے بہتر محسوس ہوتا ہے۔" },
+    { "speaker": "Max", "de": "Es ist schade, dass Ayesha heute nicht da ist. Weißt du, ob sie morgen kommt?", "en": "It is a pity that Ayesha is not here today. Do you know whether she is coming tomorrow?", "ur": "افسوس کہ عائشہ آج یہاں نہیں ہے۔ کیا تمہیں پتہ ہے کہ وہ کل آئے گی؟" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "Where does the verb go in a subordinate clause?",
+      "options": ["second position", "first position", "at the very end", "right after the conjunction"],
+      "answer": "at the very end",
+      "explanation": "In a subordinate clause (after weil, dass, wenn, etc.) the verb goes to the very end.",
+      "explanation_ur": "Subordinate clause میں (weil، dass، wenn کے بعد) فعل بالکل آخر میں جاتا ہے۔",
+      "hint_ur": "Subordinate clause کا سنہری اصول۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Ich lerne Deutsch, weil es ist interessant.", "Ich lerne Deutsch, weil es interessant ist.", "Ich lerne Deutsch weil, es interessant ist.", "Ich lerne Deutsch, weil interessant es ist."],
+      "answer": "Ich lerne Deutsch, weil es interessant ist.",
+      "explanation": "After 'weil': verb 'ist' goes to the end. Comma before 'weil'.",
+      "explanation_ur": "'weil' کے بعد: فعل 'ist' آخر میں۔ 'weil' سے پہلے comma۔",
+      "hint_ur": "فعل آخر میں، weil سے پہلے comma۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the difference between 'wenn' and 'als'?",
+      "options": ["No difference, they mean the same.", "'wenn' for repeated/future events, 'als' for a single past event.", "'als' for future, 'wenn' for past.", "'wenn' only for questions."],
+      "answer": "'wenn' for repeated/future events, 'als' for a single past event.",
+      "explanation": "'Als ich jung war' (single past), 'Wenn ich Zeit habe' (whenever/repeated).",
+      "explanation_ur": "'Als ich jung war' (ماضی کا ایک واقعہ)، 'Wenn ich Zeit habe' (جب بھی/بار بار)۔",
+      "hint_ur": "als = ایک بار ماضی میں؛ wenn = بار بار یا مستقبل۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct sentence: 'Because it is raining, I stay at home.'",
+      "options": ["Weil es regnet, ich bleibe zu Hause.", "Weil es regnet, bleibe ich zu Hause.", "Weil es bleibt, regnet ich zu Hause.", "Ich bleibe zu Hause, weil ich regnet."],
+      "answer": "Weil es regnet, bleibe ich zu Hause.",
+      "explanation": "When the subordinate clause comes first, the main clause starts with the verb (inversion).",
+      "explanation_ur": "جب subordinate clause پہلے آئے تو main clause فعل سے شروع ہوتا ہے (inversion)۔",
+      "hint_ur": "Subordinate clause پہلے → main clause میں فعل پہلے۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich denke, dass Deutsch ____ interessant ____. (ist)",
+      "answer": "ist",
+      "explanation": "After 'dass': verb goes to the end: dass Deutsch interessant ist.",
+      "explanation_ur": "'dass' کے بعد: فعل آخر میں: dass Deutsch interessant ist۔",
+      "hint_ur": "فعل بالکل آخر میں۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Obwohl er krank ____, geht er zur Arbeit.",
+      "answer": "ist",
+      "explanation": "After 'obwohl': verb 'ist' goes to the end of the subordinate clause.",
+      "explanation_ur": "'obwohl' کے بعد: فعل 'ist' subordinate clause کے آخر میں۔",
+      "hint_ur": "obwohl کے بعد فعل آخر میں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I learn German because I want to work in Germany.",
+      "answer": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte",
+      "acceptable": ["ich lerne deutsch, weil ich in deutschland arbeiten möchte", "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.", "ich lerne deutsch weil ich in deutschland arbeiten möchte"],
+      "explanation": "weil + verb-to-end; modal 'möchte' goes to the very end after infinitive.",
+      "explanation_ur": "weil + فعل آخر میں؛ modal 'möchte' infinitive کے بعد بالکل آخر میں۔",
+      "hint_ur": "Ich lerne Deutsch, weil سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: It is a pity that you cannot come.",
+      "answer": "Es ist schade, dass du nicht kommen kannst",
+      "acceptable": ["es ist schade, dass du nicht kommen kannst", "Es ist schade, dass du nicht kommen kannst.", "Es ist schade dass du nicht kommen kannst"],
+      "explanation": "dass clause: modal 'kannst' goes to the end, after the infinitive 'kommen'.",
+      "explanation_ur": "dass clause میں: modal 'kannst' آخر میں، infinitive 'kommen' سے بعد۔",
+      "hint_ur": "Es ist schade, dass سے شروع کریں۔"
+    }
+  ]
+}

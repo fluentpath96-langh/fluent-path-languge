@@ -1,0 +1,132 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "title": "Konjunktiv II: Wishes & Politeness",
+  "title_ur": "Konjunktiv II: خواہشات اور شائستگی",
+  "goal": "Express wishes, hypothetical situations and polite requests using Konjunktiv II with würde, könnte, sollte and common irregular forms.",
+  "goal_ur": "würde، könnte، sollte اور عام بے قاعدہ شکلوں سے Konjunktiv II کا استعمال کرتے ہوئے خواہشات، فرضی صورتحال اور شائستہ درخواستیں ظاہر کریں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Ich würde gern ... (I would like to ...)", "en": "I would like to ... (polite wish)", "ur": "میں ... کرنا چاہوں گا (شائستہ خواہش)", "example_de": "Ich würde gern nach Deutschland reisen.", "example_en": "I would like to travel to Germany.", "example_ur": "میں جرمنی جانا چاہوں گا۔", "image": "wish.webp" },
+    { "de": "Könnten Sie mir helfen?", "en": "Could you help me? (very polite)", "ur": "کیا آپ میری مدد کر سکتے ہیں؟ (بہت شائستہ)", "example_de": "Könnten Sie mir bitte helfen?", "example_en": "Could you please help me?", "example_ur": "کیا آپ براہِ مہربانی میری مدد کر سکتے ہیں؟", "image": "polite.webp" },
+    { "de": "Was würden Sie empfehlen?", "en": "What would you recommend?", "ur": "آپ کیا تجویز کریں گے؟", "example_de": "Was würden Sie in Berlin empfehlen?", "example_en": "What would you recommend in Berlin?", "example_ur": "آپ برلن میں کیا تجویز کریں گے؟" },
+    { "de": "Ich wäre froh, wenn ...", "en": "I would be glad if ...", "ur": "مجھے خوشی ہوتی اگر ...", "example_de": "Ich wäre froh, wenn du kommen würdest.", "example_en": "I would be glad if you would come.", "example_ur": "مجھے خوشی ہوتی اگر تم آتے۔" },
+    { "de": "Wenn ich reich wäre, ...", "en": "If I were rich, ...", "ur": "اگر میں امیر ہوتا ...", "example_de": "Wenn ich reich wäre, würde ich viel reisen.", "example_en": "If I were rich, I would travel a lot.", "example_ur": "اگر میں امیر ہوتا تو بہت سفر کرتا۔", "image": "ifonly.webp" },
+    { "de": "Das wäre schön!", "en": "That would be nice!", "ur": "یہ تو اچھا ہوتا!", "example_de": "Ein Urlaub in Paris? Das wäre schön!", "example_en": "A holiday in Paris? That would be nice!", "example_ur": "پیرس میں چھٹیاں؟ یہ تو اچھا ہوتا!" },
+    { "de": "Ich sollte mehr Sport machen.", "en": "I should do more sport.", "ur": "مجھے زیادہ ورزش کرنی چاہیے۔", "example_de": "Ich sollte früher schlafen gehen.", "example_en": "I should go to sleep earlier.", "example_ur": "مجھے جلدی سونا چاہیے۔" },
+    { "de": "Du solltest ...", "en": "You should ... (advice)", "ur": "تمہیں ... چاہیے (مشورہ)", "example_de": "Du solltest mehr Wasser trinken.", "example_en": "You should drink more water.", "example_ur": "تمہیں زیادہ پانی پینا چاہیے۔" },
+    { "de": "Dürfte ich ...?", "en": "Might I ...? (very polite permission)", "ur": "کیا میں ... سکتا ہوں؟ (بہت شائستہ اجازت)", "example_de": "Dürfte ich das Fenster aufmachen?", "example_en": "Might I open the window?", "example_ur": "کیا میں کھڑکی کھول سکتا ہوں؟" },
+    { "de": "Hätte ich das gewusst, ...", "en": "If I had known that, ...", "ur": "اگر مجھے پتہ ہوتا ...", "example_de": "Hätte ich das gewusst, wäre ich früher gekommen.", "example_en": "If I had known that, I would have come earlier.", "example_ur": "اگر مجھے پتہ ہوتا تو میں جلدی آتا۔" },
+    { "de": "Es wäre besser, wenn ...", "en": "It would be better if ...", "ur": "بہتر ہوتا اگر ...", "example_de": "Es wäre besser, wenn wir früh aufstehen würden.", "example_en": "It would be better if we got up early.", "example_ur": "بہتر ہوتا اگر ہم جلدی اٹھیں۔" },
+    { "de": "Ich an deiner Stelle würde ...", "en": "If I were in your position, I would ...", "ur": "اگر میں تمہاری جگہ ہوتا تو ...", "example_de": "Ich an deiner Stelle würde den Arzt anrufen.", "example_en": "If I were in your position, I would call the doctor.", "example_ur": "اگر میں تمہاری جگہ ہوتا تو ڈاکٹر کو فون کرتا۔" },
+    { "de": "Hätten Sie einen Moment?", "en": "Would you have a moment? (very polite)", "ur": "کیا آپ کے پاس ایک لمحہ ہے؟ (بہت شائستہ)", "example_de": "Hätten Sie einen Moment für mich?", "example_en": "Would you have a moment for me?", "example_ur": "کیا آپ کے پاس میرے لیے ایک لمحہ ہے؟" },
+    { "de": "Wäre es möglich, ...?", "en": "Would it be possible to ...?", "ur": "کیا یہ ممکن ہو گا کہ ...؟", "example_de": "Wäre es möglich, einen Termin zu machen?", "example_en": "Would it be possible to make an appointment?", "example_ur": "کیا یہ ممکن ہو گا کہ اپائنٹمنٹ لیں؟" }
+  ],
+  "grammar": [
+    {
+      "title": "Forming Konjunktiv II: würde + infinitive",
+      "title_ur": "Konjunktiv II بنانا: würde + infinitive",
+      "explanation": "Konjunktiv II is used for wishes, hypothetical situations, polite requests and advice. The easiest and most common way is: würde + infinitive at the end. Forms of würde: ich würde, du würdest, er/sie/es würde, wir würden, ihr würdet, sie/Sie würden. This works for almost all verbs: Ich würde gern reisen. Er würde das kaufen. For polite questions: Würden Sie mir helfen? In the if-clause (wenn-clause) you can also use würde: Wenn ich Zeit hätte, würde ich kommen. The most common irregular Konjunktiv II forms that are used WITHOUT würde: sein → wäre, haben → hätte, können → könnte, müssen → müsste, dürfen → dürfte, sollen → sollte, wollen → wollte, wissen → wüsste.",
+      "explanation_ur": "Konjunktiv II خواہشات، فرضی صورتحال، شائستہ درخواستوں اور مشوروں کے لیے استعمال ہوتا ہے۔ سب سے آسان اور عام طریقہ: würde + آخر میں infinitive۔ würde کی شکلیں: ich würde, du würdest, er/sie/es würde, wir würden, ihr würdet, sie/Sie würden۔ یہ تقریباً تمام افعال کے ساتھ کام کرتا ہے: Ich würde gern reisen. Er würde das kaufen.۔ شائستہ سوال: Würden Sie mir helfen؟۔ wenn-clause میں بھی würde استعمال ہو سکتا ہے: Wenn ich Zeit hätte, würde ich kommen.۔ سب سے عام بے قاعدہ شکلیں جو würde کے بغیر استعمال ہوتی ہیں: sein → wäre، haben → hätte، können → könnte، müssen → müsste، dürfen → dürfte، sollen → sollte، wollen → wollte، wissen → wüsste۔",
+      "examples": [
+        { "de": "Ich würde gern nach Berlin reisen.", "en": "würde + infinitive (wish)", "ur": "würde + infinitive (خواہش)" },
+        { "de": "Würden Sie mir helfen?", "en": "polite request with würde", "ur": "würde سے شائستہ درخواست" },
+        { "de": "Ich wäre / hätte / könnte / sollte", "en": "irregular forms (no würde needed)", "ur": "بے قاعدہ شکلیں (würde ضروری نہیں)" }
+      ]
+    },
+    {
+      "title": "If-clauses with Konjunktiv II",
+      "title_ur": "Konjunktiv II کے ساتھ if-clauses",
+      "explanation": "Real conditions use 'wenn' + present tense: 'Wenn ich Zeit habe, komme ich.' (If I have time, I will come — it is likely.) Hypothetical/unreal conditions use Konjunktiv II in BOTH clauses: 'Wenn ich Zeit hätte, würde ich kommen.' (If I had time, I would come — but I do not have time.) The wenn-clause has the verb at the end. The main clause has the verb first (inversion) if the wenn-clause comes first: 'Wenn ich reich wäre, würde ich viel reisen.' As advice, use 'ich an deiner Stelle würde...': 'Ich an deiner Stelle würde das nicht machen.'",
+      "explanation_ur": "حقیقی شرط 'wenn' + present tense استعمال کرتی ہے: 'Wenn ich Zeit habe, komme ich.' (اگر وقت ہو گا تو آؤں گا — ممکن ہے)۔ فرضی/غیرحقیقی شرط دونوں clauses میں Konjunktiv II استعمال کرتی ہے: 'Wenn ich Zeit hätte, würde ich kommen.' (اگر وقت ہوتا تو آتا — لیکن وقت نہیں ہے)۔ wenn-clause میں فعل آخر میں جاتا ہے۔ Main clause میں فعل پہلے (inversion) ہوتا ہے اگر wenn-clause پہلے آئے: 'Wenn ich reich wäre, würde ich viel reisen.'۔ مشورے کے طور پر 'ich an deiner Stelle würde...' استعمال کریں: 'Ich an deiner Stelle würde das nicht machen.'",
+      "examples": [
+        { "de": "Wenn ich Zeit hätte, würde ich kommen.", "en": "unreal condition: hätte + würde", "ur": "فرضی شرط: hätte + würde" },
+        { "de": "Wenn ich reich wäre, würde ich viel reisen.", "en": "wäre in wenn-clause + würde in main clause", "ur": "wenn-clause میں wäre + main clause میں würde" },
+        { "de": "Ich an deiner Stelle würde den Arzt anrufen.", "en": "giving advice", "ur": "مشورہ دینا" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Ich bin so müde. Ich sollte früher ins Bett gehen.", "en": "I am so tired. I should go to bed earlier.", "ur": "میں بہت تھکی ہوئی ہوں۔ مجھے جلدی سونا چاہیے۔" },
+    { "speaker": "Max", "de": "Ich an deiner Stelle würde heute Abend früh schlafen gehen.", "en": "If I were in your position, I would go to sleep early this evening.", "ur": "اگر میں تمہاری جگہ ہوتا تو آج شام جلدی سو جاتا۔" },
+    { "speaker": "Anna", "de": "Das wäre schön! Wenn ich Zeit hätte, würde ich auch mehr Sport machen.", "en": "That would be nice! If I had time, I would also do more sport.", "ur": "یہ تو اچھا ہوتا! اگر میرے پاس وقت ہوتا تو زیادہ ورزش بھی کرتی۔" },
+    { "speaker": "Max", "de": "Wenn ich in Berlin wäre, würde ich gern das Museum besuchen.", "en": "If I were in Berlin, I would like to visit the museum.", "ur": "اگر میں برلن میں ہوتا تو میوزیم دیکھنا پسند کرتا۔" },
+    { "speaker": "Anna", "de": "Das wäre wirklich toll! Könntest du das für uns organisieren?", "en": "That would be really great! Could you organise that for us?", "ur": "واقعی بہت اچھا ہوتا! کیا تم ہمارے لیے اس کا انتظام کر سکتے ہو؟" },
+    { "speaker": "Max", "de": "Ich würde das sehr gern machen. Wäre es möglich, nächsten Monat zu fahren?", "en": "I would very gladly do that. Would it be possible to go next month?", "ur": "میں یہ بہت خوشی سے کروں گا۔ کیا اگلے مہینے جانا ممکن ہو گا؟" },
+    { "speaker": "Anna", "de": "Leider nicht. Hätte ich das früher gewusst, hätte ich Urlaub genommen.", "en": "Unfortunately not. If I had known that earlier, I would have taken holiday.", "ur": "افسوس، نہیں۔ اگر مجھے پہلے پتہ ہوتا تو چھٹی لے لیتی۔" },
+    { "speaker": "Max", "de": "Vielleicht im Sommer? Das wäre perfekt!", "en": "Maybe in summer? That would be perfect!", "ur": "شاید گرمیوں میں؟ یہ تو بالکل ٹھیک رہتا!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What is the Konjunktiv II form of 'sein'?",
+      "options": ["würde sein", "wäre", "seiend", "sei"],
+      "answer": "wäre",
+      "explanation": "sein → wäre is an irregular Konjunktiv II form used without würde.",
+      "explanation_ur": "sein → wäre بے قاعدہ Konjunktiv II شکل ہے، würde کے بغیر استعمال ہوتی ہے۔",
+      "hint_ur": "sein کی Konjunktiv II شکل بے قاعدہ ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose the correct polite request: 'Could you help me?'",
+      "options": ["Können Sie mir helfen?", "Könnten Sie mir helfen?", "Würden können Sie mir helfen?", "Sie könnten mir helfen?"],
+      "answer": "Könnten Sie mir helfen?",
+      "explanation": "'Könnten' is the Konjunktiv II of können and sounds more polite than 'Können'.",
+      "explanation_ur": "'Könnten' فعل können کا Konjunktiv II ہے اور 'Können' سے زیادہ شائستہ لگتا ہے۔",
+      "hint_ur": "Könnten = können کا Konjunktiv II۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence expresses an unreal condition?",
+      "options": ["Wenn ich Zeit habe, komme ich.", "Wenn ich Zeit hätte, würde ich kommen.", "Ich komme, weil ich Zeit habe.", "Ich habe Zeit, also komme ich."],
+      "answer": "Wenn ich Zeit hätte, würde ich kommen.",
+      "explanation": "Unreal condition: Konjunktiv II in both clauses (hätte + würde).",
+      "explanation_ur": "فرضی شرط: دونوں clauses میں Konjunktiv II (hätte + würde)۔",
+      "hint_ur": "hätte + würde = فرضی (ابھی وقت نہیں ہے)۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Choose: 'You should drink more water.' (advice)",
+      "options": ["Du sollst mehr Wasser trinken.", "Du solltest mehr Wasser trinken.", "Du würdest mehr Wasser trinken.", "Du musst mehr Wasser trinken."],
+      "answer": "Du solltest mehr Wasser trinken.",
+      "explanation": "'solltest' is the Konjunktiv II of sollen, used for advice.",
+      "explanation_ur": "'solltest' فعل sollen کا Konjunktiv II ہے، مشورے کے لیے استعمال ہوتا ہے۔",
+      "hint_ur": "مشورے کے لیے sollte (Konjunktiv II)۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ gern nach Berlin reisen. (würden)",
+      "answer": "würde",
+      "explanation": "With 'ich' the form is 'würde'.",
+      "explanation_ur": "'ich' کے ساتھ شکل 'würde' ہے۔",
+      "hint_ur": "ich کے ساتھ würde۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Wenn ich reich ____, würde ich viel reisen. (wäre)",
+      "answer": "wäre",
+      "explanation": "wäre is the Konjunktiv II of sein.",
+      "explanation_ur": "wäre فعل sein کا Konjunktiv II ہے۔",
+      "hint_ur": "sein کا Konjunktiv II۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: I would like to travel to Germany.",
+      "answer": "Ich würde gern nach Deutschland reisen",
+      "acceptable": ["ich würde gern nach deutschland reisen", "Ich würde gern nach Deutschland reisen.", "Ich möchte gern nach Deutschland reisen", "ich möchte gern nach deutschland reisen"],
+      "explanation": "würde + infinitive at the end for wishes.",
+      "explanation_ur": "خواہش کے لیے würde + آخر میں infinitive۔",
+      "hint_ur": "Ich würde gern سے شروع کریں۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate: Would it be possible to make an appointment?",
+      "answer": "Wäre es möglich, einen Termin zu machen",
+      "acceptable": ["wäre es möglich, einen termin zu machen", "Wäre es möglich, einen Termin zu machen?"],
+      "explanation": "wäre = Konjunktiv II of sein; Termin = masculine so 'einen'.",
+      "explanation_ur": "wäre = sein کا Konjunktiv II؛ Termin مذکر ہے اس لیے 'einen'۔",
+      "hint_ur": "Wäre es möglich سے شروع کریں۔"
+    }
+  ]
+}

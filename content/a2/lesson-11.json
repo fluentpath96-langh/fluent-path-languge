@@ -1,0 +1,132 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "title": "Past Tense: Perfekt",
+  "title_ur": "ماضی: Perfekt",
+  "goal": "Talk about past events using the Perfekt tense, form past participles, and choose between haben and sein as the auxiliary.",
+  "goal_ur": "Perfekt tense کا استعمال کرتے ہوئے ماضی کے واقعات بیان کریں، past participles بنائیں اور haben یا sein میں سے صحیح auxiliary چنیں۔",
+  "estimatedMinutes": 30,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Ich habe gegessen.", "en": "I have eaten. / I ate.", "ur": "میں نے کھایا۔", "example_de": "Ich habe heute Morgen Brot gegessen.", "example_en": "I ate bread this morning.", "example_ur": "میں نے آج صبح روٹی کھائی۔", "image": "eaten.webp" },
+    { "de": "Ich habe getrunken.", "en": "I have drunk. / I drank.", "ur": "میں نے پیا۔", "example_de": "Ich habe Tee getrunken.", "example_en": "I drank tea.", "example_ur": "میں نے چائے پی۔" },
+    { "de": "Ich habe gearbeitet.", "en": "I have worked. / I worked.", "ur": "میں نے کام کیا۔", "example_de": "Ich habe gestern gearbeitet.", "example_en": "I worked yesterday.", "example_ur": "میں نے کل کام کیا۔", "image": "worked.webp" },
+    { "de": "Ich habe gekauft.", "en": "I have bought. / I bought.", "ur": "میں نے خریدا۔", "example_de": "Ich habe ein Hemd gekauft.", "example_en": "I bought a shirt.", "example_ur": "میں نے ایک قمیص خریدی۔" },
+    { "de": "Ich habe angerufen.", "en": "I have called. / I called.", "ur": "میں نے فون کیا۔", "example_de": "Ich habe meine Mutter angerufen.", "example_en": "I called my mother.", "example_ur": "میں نے اپنی والدہ کو فون کیا۔" },
+    { "de": "Ich bin gegangen.", "en": "I have gone. / I went.", "ur": "میں گیا۔", "example_de": "Ich bin zur Arbeit gegangen.", "example_en": "I went to work.", "example_ur": "میں کام پر گیا۔", "image": "went.webp" },
+    { "de": "Ich bin gefahren.", "en": "I have travelled. / I travelled.", "ur": "میں سفر کیا۔ / گاڑی میں گیا۔", "example_de": "Ich bin mit dem Bus gefahren.", "example_en": "I travelled by bus.", "example_ur": "میں بس میں گیا۔" },
+    { "de": "Ich bin aufgestanden.", "en": "I have got up. / I got up.", "ur": "میں اٹھا۔", "example_de": "Ich bin um sieben Uhr aufgestanden.", "example_en": "I got up at seven o'clock.", "example_ur": "میں سات بجے اٹھا۔" },
+    { "de": "Ich bin angekommen.", "en": "I have arrived. / I arrived.", "ur": "میں پہنچا۔", "example_de": "Ich bin um zehn Uhr angekommen.", "example_en": "I arrived at ten o'clock.", "example_ur": "میں دس بجے پہنچا۔", "image": "arrived.webp" },
+    { "de": "gestern / vorgestern / letzte Woche", "en": "yesterday / the day before yesterday / last week", "ur": "کل / پرسوں / پچھلے ہفتے", "example_de": "Ich habe gestern Deutsch gelernt.", "example_en": "I learnt German yesterday.", "example_ur": "میں نے کل جرمن سیکھی۔" },
+    { "de": "schon / noch nicht", "en": "already / not yet", "ur": "پہلے سے / ابھی تک نہیں", "example_de": "Hast du schon gegessen? – Nein, noch nicht.", "example_en": "Have you already eaten? – No, not yet.", "example_ur": "کیا تم کھانا کھا چکے؟ – نہیں، ابھی تک نہیں۔" },
+    { "de": "Hast du das gemacht?", "en": "Did you do that? / Have you done that?", "ur": "کیا تم نے یہ کیا؟", "example_de": "Hast du die Hausaufgaben gemacht?", "example_en": "Did you do the homework?", "example_ur": "کیا تم نے ہوم ورک کیا؟" },
+    { "de": "Was hast du gestern gemacht?", "en": "What did you do yesterday?", "ur": "تم نے کل کیا کیا؟", "example_de": "Was hast du gestern gemacht? – Ich habe eingekauft.", "example_en": "What did you do yesterday? – I went shopping.", "example_ur": "تم نے کل کیا کیا؟ – میں نے خریداری کی۔" },
+    { "de": "Ich habe geschlafen.", "en": "I slept.", "ur": "میں سویا۔", "example_de": "Ich habe gut geschlafen.", "example_en": "I slept well.", "example_ur": "میں اچھی طرح سویا۔", "image": "slept.webp" }
+  ],
+  "grammar": [
+    {
+      "title": "Forming the Perfekt: ge- + stem + -(e)t or -en",
+      "title_ur": "Perfekt بنانا: ge- + مادہ + -(e)t یا -en",
+      "explanation": "The Perfekt is formed with haben or sein + past participle at the end. For regular verbs: ge- + verb stem + -t (machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet). For irregular verbs: ge- + changed stem + -en (trinken → getrunken, fahren → gefahren, schlafen → geschlafen). For separable verbs: the ge- goes between the prefix and the stem (anrufen → angerufen, aufstehen → aufgestanden, einkaufen → eingekauft). Verbs ending in -ieren do not add ge- (studieren → studiert, telefonieren → telefoniert).",
+      "explanation_ur": "Perfekt بنانے کے لیے haben یا sein + آخر میں past participle استعمال ہوتا ہے۔ باقاعدہ افعال کے لیے: ge- + فعل کا مادہ + -t (machen → gemacht، kaufen → gekauft، arbeiten → gearbeitet)۔ بے قاعدہ افعال کے لیے: ge- + بدلا ہوا مادہ + -en (trinken → getrunken، fahren → gefahren، schlafen → geschlafen)۔ Separable verbs کے لیے: ge- prefix اور مادے کے درمیان جاتا ہے (anrufen → angerufen، aufstehen → aufgestanden، einkaufen → eingekauft)۔ -ieren پر ختم ہونے والے افعال میں ge- نہیں لگتا (studieren → studiert)۔",
+      "examples": [
+        { "de": "machen → gemacht (regular)", "en": "regular: ge- + stem + -t", "ur": "باقاعدہ: ge- + مادہ + -t" },
+        { "de": "trinken → getrunken (irregular)", "en": "irregular: ge- + changed stem + -en", "ur": "بے قاعدہ: ge- + بدلا ہوا مادہ + -en" },
+        { "de": "anrufen → angerufen (separable)", "en": "separable: prefix + ge- + stem + -en", "ur": "separable: prefix + ge- + مادہ + -en" }
+      ]
+    },
+    {
+      "title": "haben or sein? The key rule",
+      "title_ur": "haben یا sein؟ اصل اصول",
+      "explanation": "Most verbs use haben. Use sein for: (1) verbs of movement from A to B: gehen (gegangen), fahren (gefahren), kommen (gekommen), fliegen (geflogen), laufen (gelaufen); (2) verbs of change of state: aufstehen (aufgestanden), einschlafen (eingeschlafen), aufwachen (aufgewacht); (3) the verbs sein (gewesen), bleiben (geblieben) and werden (geworden). A quick test: if you can answer the question 'Wohin?' (where to?) with the verb, it usually takes sein. All other verbs take haben.",
+      "explanation_ur": "زیادہ تر افعال haben لیتے ہیں۔ sein ان کے لیے استعمال کریں: (1) A سے B تک حرکت کے افعال: gehen (gegangen)، fahren (gefahren)، kommen (gekommen)، fliegen (geflogen)، laufen (gelaufen)؛ (2) حال بدلنے کے افعال: aufstehen (aufgestanden)، einschlafen (eingeschlafen)، aufwachen (aufgewacht)؛ (3) افعال sein (gewesen)، bleiben (geblieben) اور werden (geworden)۔ ایک آسان ترکیب: اگر فعل کے ساتھ 'Wohin؟' (کہاں کو؟) کا جواب آ سکے، تو عموماً sein لیتا ہے۔ باقی تمام افعال haben لیتے ہیں۔",
+      "examples": [
+        { "de": "Ich bin gegangen. (movement A→B)", "en": "gehen takes sein", "ur": "gehen sein لیتا ہے (حرکت A سے B)" },
+        { "de": "Ich habe gegessen. (no movement)", "en": "essen takes haben", "ur": "essen haben لیتا ہے (کوئی حرکت نہیں)" },
+        { "de": "Ich bin aufgestanden. (change of state)", "en": "aufstehen takes sein", "ur": "aufstehen sein لیتا ہے (حال میں تبدیلی)" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Anna", "de": "Hallo Max! Was hast du gestern gemacht?", "en": "Hello Max! What did you do yesterday?", "ur": "ہیلو میکس! تم نے کل کیا کیا؟" },
+    { "speaker": "Max", "de": "Ich bin früh aufgestanden und dann zum Markt gegangen.", "en": "I got up early and then went to the market.", "ur": "میں جلدی اٹھا اور پھر بازار گیا۔" },
+    { "speaker": "Anna", "de": "Was hast du dort gekauft?", "en": "What did you buy there?", "ur": "تم نے وہاں کیا خریدا؟" },
+    { "speaker": "Max", "de": "Ich habe Brot, Käse und Äpfel gekauft. Und ich habe einen Freund getroffen!", "en": "I bought bread, cheese and apples. And I met a friend!", "ur": "میں نے روٹی، پنیر اور سیب خریدے۔ اور ایک دوست سے ملا!" },
+    { "speaker": "Anna", "de": "Schön! Hast du auch meiner Mutter angerufen?", "en": "Nice! Did you also call my mother?", "ur": "خوب! کیا تم نے میری والدہ کو بھی فون کیا؟" },
+    { "speaker": "Max", "de": "Ja, ich habe sie angerufen. Sie ist gut angekommen.", "en": "Yes, I called her. She arrived safely.", "ur": "جی ہاں، میں نے انہیں فون کیا۔ وہ ٹھیک سے پہنچ گئیں۔" },
+    { "speaker": "Anna", "de": "Super! Wie bist du zum Markt gefahren?", "en": "Great! How did you get to the market?", "ur": "بہت خوب! تم بازار کیسے گئے؟" },
+    { "speaker": "Max", "de": "Ich bin mit dem Fahrrad gefahren. Es hat sehr viel Spaß gemacht!", "en": "I went by bicycle. It was a lot of fun!", "ur": "میں سائیکل پر گیا۔ بہت مزا آیا!" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What is the past participle of 'machen'?",
+      "options": ["gemaked", "gemacht", "macht", "gegemacht"],
+      "answer": "gemacht",
+      "explanation": "Regular verb: ge- + mach + -t = gemacht.",
+      "explanation_ur": "باقاعدہ فعل: ge- + mach + -t = gemacht۔",
+      "hint_ur": "ge + مادہ + t۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the past participle of 'trinken'?",
+      "options": ["getrinkt", "getrunken", "trinkt", "getrunkt"],
+      "answer": "getrunken",
+      "explanation": "Irregular verb: ge- + trunken (vowel changes: i→u).",
+      "explanation_ur": "بے قاعدہ فعل: ge- + trunken (حرفِ علت بدلتا ہے: i→u)۔",
+      "hint_ur": "بے قاعدہ: آخر میں en اور حرفِ علت بدلتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which auxiliary does 'gehen' take in the Perfekt?",
+      "options": ["haben", "sein", "werden", "both are possible"],
+      "answer": "sein",
+      "explanation": "gehen = movement A to B → takes sein: Ich bin gegangen.",
+      "explanation_ur": "gehen = A سے B حرکت → sein لیتا ہے: Ich bin gegangen۔",
+      "hint_ur": "حرکت A سے B = sein۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence is correct?",
+      "options": ["Ich habe gegangen.", "Ich bin gegessen.", "Ich bin gegangen.", "Ich habe gefahren nach Hause."],
+      "answer": "Ich bin gegangen.",
+      "explanation": "gehen takes sein: Ich bin gegangen.",
+      "explanation_ur": "gehen sein لیتا ہے: Ich bin gegangen۔",
+      "hint_ur": "gehen = sein لیتا ہے۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What is the past participle of the separable verb 'anrufen'?",
+      "options": ["gerufenan", "angerufen", "angeruft", "gerufan"],
+      "answer": "angerufen",
+      "explanation": "Separable verb: an + ge + rufen = angerufen.",
+      "explanation_ur": "Separable verb: an + ge + rufen = angerufen۔",
+      "hint_ur": "prefix + ge + مادہ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ gestern viel gearbeitet. (haben)",
+      "answer": "habe",
+      "explanation": "arbeiten takes haben; with 'ich' it is 'habe'.",
+      "explanation_ur": "arbeiten haben لیتا ہے؛ 'ich' کے ساتھ 'habe'۔",
+      "hint_ur": "haben کی ich والی شکل۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich ____ um sieben Uhr aufgestanden. (sein)",
+      "answer": "bin",
+      "explanation": "aufstehen = change of state → takes sein; ich bin.",
+      "explanation_ur": "aufstehen = حال میں تبدیلی → sein لیتا ہے؛ ich bin۔",
+      "hint_ur": "sein کی ich والی شکل۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I bought a shirt yesterday.",
+      "answer": "Ich habe gestern ein Hemd gekauft",
+      "acceptable": ["ich habe gestern ein hemd gekauft", "Ich habe gestern ein Hemd gekauft.", "Gestern habe ich ein Hemd gekauft"],
+      "explanation": "kaufen takes haben; past participle: gekauft.",
+      "explanation_ur": "kaufen haben لیتا ہے؛ past participle: gekauft۔",
+      "hint_ur": "Ich habe سے شروع، gekauft آخر میں۔"
+    }
+  ]
+}

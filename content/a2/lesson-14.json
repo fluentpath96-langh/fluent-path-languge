@@ -1,0 +1,132 @@
+{
+  "id": "a2-14",
+  "level": "A2",
+  "title": "Hobbies & Free Time (Freizeit)",
+  "title_ur": "مشاغل اور فارغ وقت (Freizeit)",
+  "goal": "Talk about your hobbies and free time activities, say how often you do them, express preferences using gern / lieber / am liebsten.",
+  "goal_ur": "اپنے مشاغل اور فارغ وقت کی سرگرمیاں بیان کریں، کتنی بار کرتے ہیں بتائیں، اور gern / lieber / am liebsten سے پسند ظاہر کریں۔",
+  "estimatedMinutes": 20,
+  "image": "cover.webp",
+  "vocabulary": [
+    { "de": "Ich spiele gern Fußball.", "en": "I like playing football.", "ur": "مجھے فٹ بال کھیلنا پسند ہے۔", "example_de": "Ich spiele gern Fußball und Tennis.", "example_en": "I like playing football and tennis.", "example_ur": "مجھے فٹ بال اور ٹینس کھیلنا پسند ہے۔", "image": "football.webp" },
+    { "de": "schwimmen", "en": "to swim", "ur": "تیرنا", "example_de": "Im Sommer schwimme ich gern.", "example_en": "In summer I like swimming.", "example_ur": "گرمیوں میں مجھے تیرنا پسند ہے۔", "image": "swim.webp" },
+    { "de": "lesen", "en": "to read", "ur": "پڑھنا", "example_de": "Ich lese abends gern Bücher.", "example_en": "I like reading books in the evening.", "example_ur": "مجھے شام کو کتابیں پڑھنا پسند ہے۔", "image": "read.webp" },
+    { "de": "kochen", "en": "to cook", "ur": "کھانا پکانا", "example_de": "Ich koche am Wochenende gern.", "example_en": "I like cooking at the weekend.", "example_ur": "مجھے ہفتے کے آخر میں کھانا پکانا پسند ہے۔", "image": "cook.webp" },
+    { "de": "Musik hören", "en": "to listen to music", "ur": "موسیقی سننا", "example_de": "Ich höre gern Musik.", "example_en": "I like listening to music.", "example_ur": "مجھے موسیقی سننا پسند ہے۔", "image": "music.webp" },
+    { "de": "reisen", "en": "to travel", "ur": "سفر کرنا", "example_de": "Ich reise sehr gern.", "example_en": "I really like travelling.", "example_ur": "مجھے سفر کرنا بہت پسند ہے۔", "image": "travel.webp" },
+    { "de": "fotografieren", "en": "to take photos", "ur": "تصویریں کھینچنا", "example_de": "Ich fotografiere gern in der Natur.", "example_en": "I like taking photos in nature.", "example_ur": "مجھے فطرت میں تصویریں کھینچنا پسند ہے۔" },
+    { "de": "tanzen", "en": "to dance", "ur": "ناچنا", "example_de": "Sie tanzt sehr gern.", "example_en": "She likes dancing very much.", "example_ur": "اسے ناچنا بہت پسند ہے۔", "image": "dance.webp" },
+    { "de": "spazieren gehen", "en": "to go for a walk", "ur": "سیر کرنا", "example_de": "Ich gehe am Wochenende gern spazieren.", "example_en": "I like going for a walk at the weekend.", "example_ur": "مجھے ہفتے کے آخر میں سیر کرنا پسند ہے۔" },
+    { "de": "einmal / zweimal pro Woche", "en": "once / twice per week", "ur": "ہفتے میں ایک بار / دو بار", "example_de": "Ich spiele zweimal pro Woche Tennis.", "example_en": "I play tennis twice per week.", "example_ur": "میں ہفتے میں دو بار ٹینس کھیلتا ہوں۔" },
+    { "de": "Was machst du in deiner Freizeit?", "en": "What do you do in your free time?", "ur": "تم اپنے فارغ وقت میں کیا کرتے ہو؟", "example_de": "Was machst du in deiner Freizeit? – Ich lese und spiele Fußball.", "example_en": "What do you do in your free time? – I read and play football.", "example_ur": "تم اپنے فارغ وقت میں کیا کرتے ہو؟ – میں پڑھتا ہوں اور فٹ بال کھیلتا ہوں۔" },
+    { "de": "lieber", "en": "prefer (comparative of gern)", "ur": "زیادہ پسند کرنا (gern کا موازنہ)", "example_de": "Ich spiele lieber Tennis als Fußball.", "example_en": "I prefer playing tennis to football.", "example_ur": "مجھے فٹ بال سے زیادہ ٹینس پسند ہے۔" },
+    { "de": "am liebsten", "en": "like the most (superlative of gern)", "ur": "سب سے زیادہ پسند کرنا", "example_de": "Am liebsten reise ich.", "example_en": "I like travelling the most.", "example_ur": "مجھے سب سے زیادہ سفر کرنا پسند ہے۔" },
+    { "de": "Ich habe keine Lust.", "en": "I do not feel like it.", "ur": "میرا دل نہیں کر رہا۔", "example_de": "Spielst du Tennis? – Heute habe ich keine Lust.", "example_en": "Are you playing tennis? – Today I do not feel like it.", "example_ur": "کیا تم ٹینس کھیل رہے ہو؟ – آج میرا دل نہیں کر رہا۔" }
+  ],
+  "grammar": [
+    {
+      "title": "gern, lieber, am liebsten",
+      "title_ur": "gern, lieber, am liebsten",
+      "explanation": "To say you like doing something, put 'gern' after the verb: 'Ich spiele gern Fußball.' To prefer one over another, use 'lieber ... als': 'Ich lese lieber als ich fernsehe.' To say what you like the most, use 'am liebsten': 'Am liebsten koche ich.' Note: 'gern' has irregular forms — it does not add -er like normal adjectives, it becomes 'lieber' (not 'gerner') and 'am liebsten'. When 'am liebsten' or another time expression starts the sentence, use inversion.",
+      "explanation_ur": "کچھ کرنا پسند ہونے کے لیے فعل کے بعد 'gern' لگائیں: 'Ich spiele gern Fußball.'۔ ایک کو دوسرے پر ترجیح دینے کے لیے 'lieber ... als' استعمال کریں: 'Ich lese lieber als ich fernsehe.'۔ سب سے زیادہ پسندیدہ بتانے کے لیے 'am liebsten': 'Am liebsten koche ich.'۔ نوٹ: 'gern' کی شکلیں بے قاعدہ ہیں — عام صفات کی طرح -er نہیں لگتا بلکہ 'lieber' (gerner نہیں) اور 'am liebsten' بنتا ہے۔ جب 'am liebsten' یا دوسرا وقت کا لفظ جملے کے شروع میں ہو تو inversion ہوتی ہے۔",
+      "examples": [
+        { "de": "Ich spiele gern Tennis.", "en": "gern: I like playing tennis", "ur": "gern: مجھے ٹینس کھیلنا پسند ہے" },
+        { "de": "Ich spiele lieber Tennis als Fußball.", "en": "lieber ... als: prefer", "ur": "lieber ... als: زیادہ پسند" },
+        { "de": "Am liebsten reise ich.", "en": "am liebsten + inversion", "ur": "am liebsten + inversion" }
+      ]
+    },
+    {
+      "title": "Frequency adverbs and 'pro'",
+      "title_ur": "تعدد کے الفاظ اور 'pro'",
+      "explanation": "Frequency adverbs say how often something happens. From most to least frequent: immer (always) → meistens / oft (mostly/often) → manchmal (sometimes) → selten (rarely) → nie (never). These usually come after the verb: 'Ich spiele oft Tennis.' For specific frequency, use 'mal' with a number: einmal (once), zweimal (twice), dreimal (three times) + 'pro' (per) + time period: pro Tag (per day), pro Woche (per week), pro Monat (per month). Example: 'Ich gehe dreimal pro Woche ins Fitnessstudio.'",
+      "explanation_ur": "تعدد کے الفاظ بتاتے ہیں کہ کوئی کام کتنی بار ہوتا ہے۔ سب سے زیادہ سے کم تک: immer (ہمیشہ) → meistens / oft (زیادہ تر/اکثر) → manchmal (کبھی کبھی) → selten (کم ہی) → nie (کبھی نہیں)۔ یہ عموماً فعل کے بعد آتے ہیں: 'Ich spiele oft Tennis.'۔ مخصوص تعداد کے لیے، عدد کے ساتھ 'mal' استعمال کریں: einmal (ایک بار)، zweimal (دو بار)، dreimal (تین بار) + 'pro' (فی) + وقت: pro Tag (فی دن)، pro Woche (فی ہفتہ)، pro Monat (فی ماہ)۔ مثال: 'Ich gehe dreimal pro Woche ins Fitnessstudio.'",
+      "examples": [
+        { "de": "Ich spiele oft Tennis.", "en": "oft after the verb", "ur": "oft فعل کے بعد" },
+        { "de": "Ich lese zweimal pro Woche.", "en": "zweimal pro Woche = twice per week", "ur": "zweimal pro Woche = ہفتے میں دو بار" },
+        { "de": "Ich gehe nie ins Kino.", "en": "nie = never", "ur": "nie = کبھی نہیں" }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Max", "de": "Was machst du in deiner Freizeit, Ayesha?", "en": "What do you do in your free time, Ayesha?", "ur": "عائشہ، تم اپنے فارغ وقت میں کیا کرتی ہو؟" },
+    { "speaker": "Ayesha", "de": "Ich lese sehr gern und ich fotografiere gern. Und du?", "en": "I like reading very much and I like taking photos. And you?", "ur": "مجھے پڑھنا بہت پسند ہے اور تصویریں کھینچنا بھی۔ اور تم؟" },
+    { "speaker": "Max", "de": "Ich spiele zweimal pro Woche Fußball. Am liebsten reise ich aber.", "en": "I play football twice per week. But I like travelling the most.", "ur": "میں ہفتے میں دو بار فٹ بال کھیلتا ہوں۔ لیکن مجھے سب سے زیادہ سفر کرنا پسند ہے۔" },
+    { "speaker": "Ayesha", "de": "Reist du lieber allein oder mit Freunden?", "en": "Do you prefer travelling alone or with friends?", "ur": "تمہیں اکیلے سفر کرنا پسند ہے یا دوستوں کے ساتھ؟" },
+    { "speaker": "Max", "de": "Lieber mit Freunden! Hast du Lust, am Wochenende spazieren zu gehen?", "en": "I prefer with friends! Do you feel like going for a walk at the weekend?", "ur": "دوستوں کے ساتھ زیادہ پسند ہے! کیا تمہارا ہفتے کے آخر میں سیر کرنے کا دل کرتا ہے؟" },
+    { "speaker": "Ayesha", "de": "Ja, sehr gern! Ich gehe selten spazieren, aber ich finde es schön.", "en": "Yes, gladly! I rarely go for walks, but I find it nice.", "ur": "جی ہاں، بہت خوشی سے! میں کم ہی سیر کرتی ہوں، لیکن مجھے اچھا لگتا ہے۔" },
+    { "speaker": "Max", "de": "Ich koche auch gern. Vielleicht kochen wir danach zusammen?", "en": "I also like cooking. Maybe we can cook together afterwards?", "ur": "مجھے کھانا پکانا بھی پسند ہے۔ شاید ہم بعد میں ساتھ مل کر پکائیں؟" },
+    { "speaker": "Ayesha", "de": "Abgemacht! Am liebsten esse ich pakistanisches Essen. Kannst du das kochen?", "en": "It is a deal! I like eating Pakistani food the most. Can you cook that?", "ur": "طے ہو گیا! مجھے پاکستانی کھانا سب سے زیادہ پسند ہے۔ کیا تم وہ پکا سکتے ہو؟" }
+  ],
+  "exercises": [
+    {
+      "type": "multiple-choice",
+      "question": "What is the correct comparative of 'gern'?",
+      "options": ["gerner", "lieber", "mehr gern", "am gern"],
+      "answer": "lieber",
+      "explanation": "gern → lieber (irregular, like gut → besser).",
+      "explanation_ur": "gern → lieber (بے قاعدہ، gut → besser کی طرح)۔",
+      "hint_ur": "بے قاعدہ موازنہ۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "Which sentence means 'I prefer reading to watching TV'?",
+      "options": ["Ich lese gern und fernsehen.", "Ich lese lieber als ich fernsehe.", "Ich lese am liebsten fernsehen.", "Ich lese mehr als fernsehen."],
+      "answer": "Ich lese lieber als ich fernsehe.",
+      "explanation": "'lieber ... als' expresses preference.",
+      "explanation_ur": "'lieber ... als' ترجیح ظاہر کرتا ہے۔",
+      "hint_ur": "ترجیح کے لیے lieber ... als۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'selten' mean?",
+      "options": ["always", "often", "never", "rarely"],
+      "answer": "rarely",
+      "explanation": "'selten' means rarely / not very often.",
+      "explanation_ur": "'selten' کا مطلب کم ہی / بہت کم ہے۔",
+      "hint_ur": "manchmal سے بھی کم بار۔"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "What does 'Ich habe keine Lust.' mean?",
+      "options": ["I am not hungry.", "I do not feel like it.", "I do not have time.", "I am tired."],
+      "answer": "I do not feel like it.",
+      "explanation": "'Keine Lust haben' means not to feel like doing something.",
+      "explanation_ur": "'Keine Lust haben' کا مطلب دل نہ کرنا ہے۔",
+      "hint_ur": "Lust = خواہش، دل۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Ich spiele dreimal ____ Woche Tennis.",
+      "answer": "pro",
+      "explanation": "'pro Woche' means per week.",
+      "explanation_ur": "'pro Woche' کا مطلب فی ہفتہ ہے۔",
+      "hint_ur": "انگریزی per کا جرمن ترجمہ۔"
+    },
+    {
+      "type": "fill-blank",
+      "sentence": "Am ____ reise ich. (most)",
+      "answer": "liebsten",
+      "explanation": "'Am liebsten' = like the most (superlative of gern).",
+      "explanation_ur": "'Am liebsten' = سب سے زیادہ پسند (gern کا superlative)۔",
+      "hint_ur": "gern کی تیسری شکل۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: I like reading very much.",
+      "answer": "Ich lese sehr gern",
+      "acceptable": ["ich lese sehr gern", "Ich lese sehr gern.", "Ich lese gern Bücher", "ich lese gern bücher"],
+      "explanation": "Put 'gern' after the verb: Ich lese gern / sehr gern.",
+      "explanation_ur": "فعل کے بعد 'gern' لگائیں: Ich lese gern / sehr gern۔",
+      "hint_ur": "Ich lese سے شروع، gern فعل کے بعد۔"
+    },
+    {
+      "type": "translate",
+      "prompt": "Translate into German: What do you do in your free time?",
+      "answer": "Was machst du in deiner Freizeit",
+      "acceptable": ["was machst du in deiner freizeit", "Was machst du in deiner Freizeit?"],
+      "explanation": "'in deiner Freizeit' uses dative feminine: deiner.",
+      "explanation_ur": "'in deiner Freizeit' مؤنث dative استعمال کرتا ہے: deiner۔",
+      "hint_ur": "Was machst du سے شروع کریں۔"
+    }
+  ]
+}
